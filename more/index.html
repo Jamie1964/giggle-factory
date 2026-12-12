@@ -1,10 +1,39 @@
-<!-- giggle-factory.com/more/index.html -->
+<!-- https://giggle-factory.com/more/index.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>More Comedy Categories & Videos | Giggle Factory</title>
+
+  <!-- SEO & Social Meta Tags -->
+  <meta name="description" content="Explore more comedy categories and videos on Giggle Factory, including instant karma fails, talking animals, funny cat videos, celebrity surprises, and TV news bloopers." />
+  <meta name="keywords" content="comedy categories, funny videos, instant karma fails, talking animals compilation, funny cat videos, TV news bloopers, clumsy people fails, funny baby videos, celebrity pranks" />
+  <link rel="canonical" href="https://giggle-factory.com/more/index.html" />
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="More Comedy Categories & Videos | Giggle Factory" />
+  <meta property="og:description" content="10 hilarious comedy and prank videos spanning instant karma fails, talking animals, funny cats, celebrity surprises, and news bloopers." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://giggle-factory.com/more/index.html" />
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.jpg" />
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "More Comedy Categories & Videos | Giggle Factory",
+    "description": "Curated comedy and prank videos featuring instant karma fails, talking animals, funny cats, celebrity surprises, and TV news bloopers.",
+    "url": "https://giggle-factory.com/more/index.html",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Giggle Factory",
+      "url": "https://giggle-factory.com/"
+    }
+  }
+  </script>
+
   <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -109,6 +138,12 @@
         margin: 0;
     }
 
+    .page-title-box .seo-summary {
+        font-size: 1rem;
+        color: #4a5568;
+        margin-top: 10px;
+    }
+
     .video-grid {
         display: grid;
         grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
@@ -178,6 +213,13 @@
         margin: 0;
     }
 
+    .last-updated {
+        text-align: center;
+        font-size: 0.9rem;
+        color: #555;
+        margin-top: 24px;
+    }
+
     #footer-container {
         margin-top: auto;
         display: flex;
@@ -189,19 +231,20 @@
 <body>
 
   <header>
-    <a href="/index.html" class="banner-container">
-      <img src="/images/giggle-factory-logo.jpg" alt="Giggle Factory Banner" />
+    <a href="https://giggle-factory.com/index.html" class="banner-container">
+      <img src="https://giggle-factory.com/images/giggle-factory-logo.jpg" alt="Giggle Factory Banner" />
     </a>
   </header>
 
   <div class="nav-container">
-    <a href="/index.html" class="btn-back">&larr; Back to Main Menu</a>
+    <a href="https://giggle-factory.com/index.html" class="btn-back">&larr; Back to Main Menu</a>
   </div>
 
   <main>
     <div class="page-title-box">
       <h1>More Comedy Categories</h1>
       <p>10 hilarious comedy and prank videos complete with descriptions and run times!</p>
+      <p class="seo-summary">Catch instant karma fails, talking animals, funny cat videos, clumsy bloopers, elevator surprises, and TV news bloopers all in one comic-style feed.</p>
     </div>
 
     <div class="video-grid">
@@ -319,6 +362,8 @@ Looney Goes Haywire! 😜 | Looney Tunes🐰</h3>
       </div>
 
     </div>
+
+    <p class="last-updated">Last updated: December 12, 2026</p>
   </main>
 
   <!-- Dynamic Footer Anchor -->
@@ -327,24 +372,10 @@ Looney Goes Haywire! 😜 | Looney Tunes🐰</h3>
   </div>
 
   <script>
-    fetch('/footer.html')
+    fetch('https://giggle-factory.com/footer.html')
       .then(r => r.text())
       .then(html => {
         document.getElementById('footer').innerHTML = html;
-
-        // Run the local storage page counter
-        const domain = window.location.hostname.replace(/\./g, "_");
-        const page = window.location.pathname.replace(/\//g, "_") || "home";
-        const counterKey = "pv_" + domain + "_" + page;
-
-        let views = localStorage.getItem(counterKey);
-        views = views ? parseInt(views) + 1 : 1;
-        localStorage.setItem(counterKey, views);
-
-        const counterElement = document.getElementById("viewCounter");
-        if (counterElement) {
-            counterElement.innerText = "Views: " + views;
-        }
       })
       .catch(err => console.error("Footer failed to load:", err));
   </script>
