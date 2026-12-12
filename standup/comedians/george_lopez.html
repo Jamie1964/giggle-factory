@@ -1,47 +1,102 @@
+<!-- https://giggle-factory.com/standup/comedians/george_lopez.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>George Lopez — Stand-Up Comedy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="George Lopez stand-up comedy, videos, biography, fun facts, and tour information.">
+  <meta charset="UTF-8">
+  <title>George Lopez | Stand-Up Comedians | Giggle Factory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="George Lopez stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, tour information, fun facts, and comedy highlights.">
+  <meta name="keywords" content="George Lopez, George Lopez comedian, George Lopez stand-up, George Lopez tour, Lopez Tonight, comedy clips, observational comedy">
+  <link rel="canonical" href="https://giggle-factory.com/standup/comedians/george_lopez.html">
 
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="George Lopez | Stand-Up Comedians | Giggle Factory">
+  <meta property="og:description" content="George Lopez stand-up comedy profile featuring biography, stand-up clip, tour information, and comedy highlights.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://giggle-factory.com/standup/comedians/george_lopez.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "George Lopez",
+    "description": "Stand-up comedian, actor, and television host known for observational comedy, the sitcom George Lopez, Lopez Tonight, and live comedy tours.",
+    "url": "https://giggle-factory.com/standup/comedians/george_lopez.html",
+    "sameAs": [
+      "https://www.georgelopez.com/",
+      "https://www.facebook.com/GeorgeLopez",
+      "https://x.com/georgelopez",
+      "https://www.instagram.com/georgelopez/",
+      "https://www.tiktok.com/@georgelopez"
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
-
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
-
-
-  <!-- SIDEBAR (FETCHED FROM ONE FILE) -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <!-- SIDEBAR -->
+  <div id="sidebar" class="gf-sidebar"></div>
 
   <script>
     fetch("https://giggle-factory.com/laughs/sidebar.html")
-      .then(response => response.text())
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
+      })
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
       .catch(error => console.error("Error loading sidebar:", error));
   </script>
 
-
-
-
-
-
+  <!-- PAGE CONTENT -->
+  <div class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
@@ -50,231 +105,210 @@
       </a>
     </div>
 
-
-
-
-
-
-<!-- BLUE TITLE BOX -->
-<div style="
-    max-width:900px;
-    margin:40px auto;
-    padding:20px;
-    background:#e8f3ff;
-    border-radius:12px;
-    border:2px solid #0096FF;
-    box-shadow:
+    <!-- BLUE TITLE BOX -->
+    <div style="
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+      background:#e8f3ff;
+      border-radius:12px;
+      border:2px solid #0096FF;
+      box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
         0 0 140px #0096FF;
-">
-    <p style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
-              font-family:'Times New Roman', Times, serif;
-              font-style:italic;font-weight:bold;">
+    ">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         George Lopez
-    </p>
-</div>
+      </h1>
+    </div>
 
-
-<!-- FEATURED VIDEO -->
-<div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-    <iframe 
-        width="100%"
-        height="500"
+    <!-- FEATURED VIDEO -->
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/ikr-QGhndz4?si=jH9UBq_X_6i6vIcx"
         title="George Lopez Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
-    </iframe>
-</div>
+        allowfullscreen>
+      </iframe>
+    </div>
 
+    <!-- BACK TO LIST BUTTON -->
+    <div style="text-align:center;margin:30px 0;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
+        &larr; Back to Comedians List
+      </a>
+    </div>
 
-<!-- BACK TO LIST BUTTON -->
-<div style="text-align:center;margin:30px 0;">
-    <a href="https://wepaythefreight.com/standup/standup.html"
-       style="display:inline-block;padding:12px 22px;background:#0096FF;
-              color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
-              text-decoration:none;box-shadow:0 0 12px #0096FF;">
-        ← Back to Comedians List
-    </a>
-</div>
+    <!-- TWO COLUMN WRAPPER -->
+    <div style="
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      max-width:900px;
+      margin:0 auto 40px;
+      padding:0 15px;
+    ">
 
-
-<!-- TWO COLUMN WRAPPER -->
-<div style="
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
-    max-width:900px;
-    margin:0 auto 40px;
-">
-
-    <!-- LEFT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- LEFT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Biography
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Biography
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                George Lopez is an American stand‑up comedian, actor, and television host known for his 
-                sharp observational humor, cultural commentary, and groundbreaking sitcom <em>George Lopez</em>. 
-                His comedy often explores family, identity, and the Latino experience, making him one of the 
-                most influential Latino comedians of all time.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            George Lopez is an American stand-up comedian, actor, and television host known for observational comedy, family stories, and cultural commentary. He is widely recognized for starring in the sitcom <em>George Lopez</em> and hosting <em>Lopez Tonight</em>.
+          </p>
         </div>
-
 
         <!-- TOUR INFO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Tour Information
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Tour Information
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Official Website:
-                <a href="https://www.georgelopez.com/" target="_blank" style="color:#0096FF;">
-                    georgelopez.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Official Website:
+            <a href="https://www.georgelopez.com/" target="_blank" style="color:#0096FF;">
+              georgelopez.com
+            </a>
+          </p>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Los Angeles, CA — July 30</li>
-                <li>San Antonio, TX — August 13</li>
-                <li>Phoenix, AZ — August 27</li>
-                <li>Miami, FL — September 10</li>
-                <li>Chicago, IL — September 24</li>
-            </ul>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Newly announced live tour dates, venues, and tickets are posted on George Lopez's official website.
+          </p>
 
-            <p style="color:#888;font-size:13px;font-style:italic;">
-                (Dates are approximate — check official site for updates.)
-            </p>
+          <p style="color:#888;font-size:13px;font-style:italic;">
+            (Check official site for upcoming dates, venues, and updates.)
+          </p>
         </div>
 
-    </div>
+      </div>
 
-
-    <!-- RIGHT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- RIGHT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Fun Facts
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Fun Facts
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Starred in the hit sitcom <em>George Lopez</em> for six seasons.</li>
-                <li>Known for his energetic storytelling and cultural humor.</li>
-                <li>Hosted <em>Lopez Tonight</em> on TBS.</li>
-                <li>One of the most successful Latino comedians in history.</li>
-                <li>Advocate for kidney disease awareness after receiving a transplant.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Starred in the sitcom <em>George Lopez</em> for six seasons.</li>
+            <li>Known for storytelling, family humor, and cultural observations.</li>
+            <li>Hosted the late-night talk show <em>Lopez Tonight</em> on TBS.</li>
+            <li>Has toured clubs, theaters, and casinos across North America.</li>
+            <li>Supports kidney disease awareness and organ donation advocacy.</li>
+          </ul>
         </div>
-
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
-                    border:2px solid:#0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Social Links
-            </h3>
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Social Links
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Website: <a href="https://www.georgelopez.com/" target="_blank" style="color:#0096FF;">
-                    georgelopez.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Website: <a href="https://www.georgelopez.com/" target="_blank" style="color:#0096FF;">
+              georgelopez.com
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Facebook: 
-                <a href="https://www.facebook.com/GeorgeLopez" target="_blank" style="color:#0096FF;">
-                    facebook.com/GeorgeLopez
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Facebook:
+            <a href="https://www.facebook.com/GeorgeLopez" target="_blank" style="color:#0096FF;">
+              facebook.com/GeorgeLopez
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                X (Twitter): 
-                <a href="https://x.com/georgelopez" target="_blank" style="color:#0096FF;">
-                    x.com/georgelopez
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            X (Twitter):
+            <a href="https://x.com/georgelopez" target="_blank" style="color:#0096FF;">
+              x.com/georgelopez
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Instagram: 
-                <a href="https://www.instagram.com/georgelopez/" target="_blank" style="color:#0096FF;">
-                    instagram.com/georgelopez
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Instagram:
+            <a href="https://www.instagram.com/georgelopez/" target="_blank" style="color:#0096FF;">
+              instagram.com/georgelopez
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                TikTok: 
-                <a href="https://www.tiktok.com/@georgelopez" target="_blank" style="color:#0096FF;">
-                    tiktok.com/@georgelopez
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            TikTok:
+            <a href="https://www.tiktok.com/@georgelopez" target="_blank" style="color:#0096FF;">
+              tiktok.com/@georgelopez
+            </a>
+          </p>
         </div>
 
+      </div>
+
+    </div> <!-- END TWO COLUMN WRAPPER -->
+
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">George Lopez Stand-Up &amp; Highlights</h2>
+
+      <p>
+        This page highlights searches for <strong>George Lopez comedian</strong>,
+        <strong>George Lopez stand-up</strong>, <strong>George Lopez tour</strong>,
+        <strong>Lopez Tonight</strong>, and <strong>George Lopez comedy clips</strong>.
+      </p>
+
+      <p>
+        Fans looking for <strong>George Lopez jokes</strong>,
+        <strong>George Lopez interviews</strong>, <strong>George Lopez full sets</strong>,
+        and <strong>George Lopez sitcom</strong> can jump right to his featured clip, tour info, and profile highlights above.
+      </p>
+
+      <p>
+        Long-tail keywords like <strong>George Lopez family comedy</strong>,
+        <strong>George Lopez live shows</strong>, and <strong>George Lopez classic bits</strong>
+        help connect his stage sets with his television work and clips.
+      </p>
     </div>
 
-</div> <!-- END TWO COLUMN WRAPPER -->
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 12, 2026
+    </div>
 
-
-<!-- SEO BLOCK -->
-<div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-            background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
-    <h2 style="color:#0096FF;font-size:26px;margin-top:0;">George Lopez SEO</h2>
-
-    <p>
-        This page is optimized for searches such as <strong>George Lopez comedian</strong>,
-        <strong>George Lopez stand-up</strong>, <strong>George Lopez tour dates</strong>,
-        <strong>George Lopez Netflix</strong>, and <strong>George Lopez comedy clips</strong>.
-    </p>
-
-    <p>
-        Fans looking for <strong>George Lopez jokes</strong>, 
-        <strong>George Lopez interviews</strong>, <strong>George Lopez full sets</strong>, 
-        and <strong>George Lopez sitcom</strong> will find everything they need here.
-    </p>
-
-    <p>
-        Long‑tail keywords like <strong>George Lopez Latino comedy</strong>, 
-        <strong>George Lopez stand-up 2024</strong>, <strong>George Lopez classic bits</strong>, 
-        and <strong>George Lopez cultural humor</strong> help improve search visibility.
-    </p>
-</div>
-<!-- TIMESTAMP -->
-<div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-    last updated: July 22, 2026 — 11:01 AM MDT
-</div>
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          document.getElementById('footer').innerHTML = html;
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
 
   </div>
-  
-<!-- FOOTER LOADER -->
-<footer id="footer"></footer>
-<script>
-  fetch("https://giggle-factory.com/footer.html") // Or "/footer.html" depending on where the file resides
-    .then(r => {
-      if (!r.ok) throw new Error("Footer file not found");
-      return r.text();
-    })
-    .then(html => {
-      document.getElementById('footer').innerHTML = html;
-    })
-    .catch(err => console.error("Error loading footer:", err));
-</script>
-
 
 </body>
 </html>
