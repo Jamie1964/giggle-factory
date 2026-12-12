@@ -1,4 +1,4 @@
-<!-- giggle-factory.com/homevideos/pz9Q6TorjhM.html -->
+<!-- https://giggle-factory.com/homevideos/pz9Q6TorjhM.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,7 +8,7 @@
     
     <!-- SEO & Social Meta Tags -->
     <meta name="description" content="Watch hilarious moments of toddlers reacting to sour lemons, messy ice cream cones, and family game nights. Complete video breakdown and trivia.">
-    <meta name="keywords" content="kids doing funny things, sour lemon toddler reaction, funny family bloopers, kids ice cream fail, AFV kids bloopers">
+    <meta name="keywords" content="kids doing funny things, sour lemon toddler reaction, funny family bloopers, kids ice cream fail, AFV kids bloopers, babies tasting lemons, kyoot kids bloopers">
     <link rel="canonical" href="https://giggle-factory.com/homevideos/pz9Q6TorjhM.html">
 
     <!-- Open Graph Meta Tags -->
@@ -16,6 +16,7 @@
     <meta property="og:description" content="Hilarious moments of toddlers reacting to sour lemons, messy ice cream cones, and game nights. Complete details and fun facts.">
     <meta property="og:type" content="video.other">
     <meta property="og:url" content="https://giggle-factory.com/homevideos/pz9Q6TorjhM.html">
+    <meta property="og:image" content="https://img.youtube.com/vi/pz9Q6TorjhM/hqdefault.jpg">
 
     <!-- Schema.org VideoObject Structured Data for Search Engines -->
     <script type="application/ld+json">
@@ -25,6 +26,7 @@
       "name": "Kids Doing the Funniest Things",
       "description": "Hilarious moments of toddlers reacting to sour lemons, messy ice cream cones, and game nights captured live on home video.",
       "thumbnailUrl": "https://img.youtube.com/vi/pz9Q6TorjhM/hqdefault.jpg",
+      "image": "https://img.youtube.com/vi/pz9Q6TorjhM/hqdefault.jpg",
       "uploadDate": "2023-11-02",
       "duration": "PT05M20S",
       "embedUrl": "https://www.youtube.com/embed/pz9Q6TorjhM",
@@ -210,6 +212,14 @@
         ul.fun-facts li {
             margin-bottom: 10px;
         }
+
+        .last-updated {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #555;
+            margin-top: 24px;
+            margin-bottom: 0;
+        }
     </style>
 </head>
 <body>
@@ -286,29 +296,20 @@
                     <li><strong>AFV All-Time Favorite:</strong> Kid blooper categories have won more grand prizes on home video shows than any other clip type!</li>
                 </ul>
             </div>
+
+            <p class="last-updated">Last updated: December 12, 2026</p>
         </article>
     </div>
 
     <!-- CONTAINER WHERE FOOTER.HTML WILL BE LOADED -->
     <div id="footer"></div>
 
-    <!-- SCRIPT TO FETCH FOOTER AND RUN LOCALSTORAGE COUNTER -->
+    <!-- SCRIPT TO FETCH SHARED FOOTER -->
     <script>
-      fetch('footer.html')
+      fetch('https://giggle-factory.com/footer.html')
         .then(r => r.text())
         .then(html => {
           document.getElementById('footer').innerHTML = html;
-
-          // NOW the footer exists — safe to run the counter
-          const domain = window.location.hostname.replace(/\./g, "_");
-          const page = window.location.pathname.replace(/\//g, "_") || "home";
-          const counterKey = "pv_" + domain + "_" + page;
-
-          let views = localStorage.getItem(counterKey);
-          views = views ? parseInt(views) + 1 : 1;
-          localStorage.setItem(counterKey, views);
-
-          document.getElementById("viewCounter").innerText = "Views: " + views;
         })
         .catch(err => console.error("Footer failed to load:", err));
     </script>
