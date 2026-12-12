@@ -144,7 +144,7 @@
     }
 
     .title-box h1 {
-      font-family: 'Bubblegum+Sans', cursive;
+      font-family: 'Bubblegum Sans', cursive;
       font-size: 3rem;
       color: #2980b9;
       margin: 0;
@@ -177,7 +177,7 @@
     }
 
     .left-column h2 {
-      font-family: 'Bubblegum+Sans', cursive;
+      font-family: 'Bubblegum Sans', cursive;
       color: #2980b9;
       font-size: 2rem;
       margin-top: 0;
@@ -222,7 +222,7 @@
     }
 
     .card-box h2 {
-      font-family: 'Bubblegum+Sans', cursive;
+      font-family: 'Bubblegum Sans', cursive;
       color: #2980b9;
       font-size: 2rem;
       margin-top: 0;
@@ -417,7 +417,7 @@
       <div class="card-box">
         <h2>Featured Stand-Up Clip</h2>
         <div class="video-wrapper">
-          <iframe src="https://www.youtube.com/embed/FrzB7sow6vY?si=62JPzO6jOtdhPYrt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <iframe loading="lazy" src="https://www.youtube.com/embed/FrzB7sow6vY?si=62JPzO6jOtdhPYrt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </div>
 
@@ -425,7 +425,7 @@
       <div class="card-box">
         <h2>Another Great Clip</h2>
         <div class="video-wrapper">
-          <iframe src="https://www.youtube.com/embed/LBq0EDop148?si=Z1InyijO1BEYnnIU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <iframe loading="lazy" src="https://www.youtube.com/embed/LBq0EDop148?si=Z1InyijO1BEYnnIU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </div>
 
@@ -433,7 +433,7 @@
       <div class="card-box">
         <h2>Classic Stand-Up Moment</h2>
         <div class="video-wrapper">
-          <iframe src="https://www.youtube.com/embed/LYfZ60ijd1Q?si=DRDaGOsoSH1c233w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <iframe loading="lazy" src="https://www.youtube.com/embed/LYfZ60ijd1Q?si=DRDaGOsoSH1c233w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </div>
 
@@ -441,7 +441,7 @@
       <div class="card-box">
         <h2>Crowd Favorite Clip</h2>
         <div class="video-wrapper">
-          <iframe src="https://www.youtube.com/embed/JHbgA38R1OM?si=G8q2h6UTPBYNQPxU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <iframe loading="lazy" src="https://www.youtube.com/embed/JHbgA38R1OM?si=G8q2h6UTPBYNQPxU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </div>
 
@@ -484,7 +484,10 @@
 
 <script>
   fetch('https://giggle-factory.com/footer.html')
-    .then(r => r.text())
+    .then(r => {
+      if (!r.ok) throw new Error("Footer file not found");
+      return r.text();
+    })
     .then(html => {
       document.getElementById('footer').innerHTML = html;
     })
