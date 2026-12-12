@@ -1,47 +1,103 @@
+<!-- https://giggle-factory.com/standup/comedians/jeff_allen.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Jeff Allen — Stand-Up Comedy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Jeff Allen stand-up comedy, videos, biography, fun facts, and tour information.">
+  <meta charset="UTF-8">
+  <title>Jeff Allen | Stand-Up Comedians | Giggle Factory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jeff Allen stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, tour info, fun facts, and comedy highlights.">
+  <meta name="keywords" content="Jeff Allen, Jeff Allen comedian, Jeff Allen stand-up, Happy Wife Happy Life, Jeff Allen tour, clean comedy, comedy clips">
+  <link rel="canonical" href="https://giggle-factory.com/standup/comedians/jeff_allen.html">
 
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Jeff Allen | Stand-Up Comedians | Giggle Factory">
+  <meta property="og:description" content="Jeff Allen stand-up comedy profile featuring biography, stand-up clip, tour info, and comedy highlights.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://giggle-factory.com/standup/comedians/jeff_allen.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jeff Allen",
+    "description": "Stand-up comedian, actor, and author known for clean comedy, marriage and family storytelling, and live tours.",
+    "url": "https://giggle-factory.com/standup/comedians/jeff_allen.html",
+    "sameAs": [
+      "https://www.jeffallencomedy.com/",
+      "https://www.youtube.com/@JeffAllenComedy",
+      "https://www.facebook.com/JeffAllenComedy",
+      "https://x.com/JeffAllenComedy",
+      "https://www.instagram.com/jallencomedy/",
+      "https://www.tiktok.com/@jeffallencomedy"
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
-
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
-
-
-  <!-- SIDEBAR (FETCHED FROM ONE FILE) -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <!-- SIDEBAR -->
+  <div id="sidebar" class="gf-sidebar"></div>
 
   <script>
     fetch("https://giggle-factory.com/laughs/sidebar.html")
-      .then(response => response.text())
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
+      })
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
       .catch(error => console.error("Error loading sidebar:", error));
   </script>
 
-
-
-
-
-
+  <!-- PAGE CONTENT -->
+  <div class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
@@ -50,249 +106,228 @@
       </a>
     </div>
 
-
-
-
-
-<!-- BLUE TITLE BOX -->
-<div style="
-    max-width:900px;
-    margin:40px auto;
-    padding:20px;
-    background:#e8f3ff;
-    border-radius:12px;
-    border:2px solid #0096FF;
-    box-shadow:
+    <!-- BLUE TITLE BOX -->
+    <div style="
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+      background:#e8f3ff;
+      border-radius:12px;
+      border:2px solid #0096FF;
+      box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
         0 0 140px #0096FF;
-">
-    <p style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
-              font-family:'Times New Roman', Times, serif;
-              font-style:italic;font-weight:bold;">
+    ">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Jeff Allen
-    </p>
-</div>
+      </h1>
+    </div>
 
-
-<!-- FEATURED VIDEO -->
-<div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-    <iframe 
-        width="100%"
-        height="500"
+    <!-- FEATURED VIDEO -->
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/5Grfqf5N4Iw?si=5iXY6GrWAHgr4W8p"
         title="Jeff Allen Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
-    </iframe>
-</div>
+        allowfullscreen>
+      </iframe>
+    </div>
 
+    <!-- BACK TO LIST BUTTON -->
+    <div style="text-align:center;margin:30px 0;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
+        &larr; Back to Comedians List
+      </a>
+    </div>
 
+    <!-- TWO COLUMN WRAPPER -->
+    <div style="
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      max-width:900px;
+      margin:0 auto 40px;
+      padding:0 15px;
+    ">
 
-<div style="text-align:center;margin:30px 0;">
-    <a href="https://wepaythefreight.com/standup/standup.html"
-       style="display:inline-block;padding:12px 22px;background:#0096FF;
-              color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
-              text-decoration:none;box-shadow:0 0 12px #0096FF;">
-        ← Back to Comedians List
-    </a>
-</div>
-
-
-
-
-<!-- TWO COLUMN WRAPPER -->
-<div style="
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
-    max-width:900px;
-    margin:0 auto 40px;
-">
-
-    <!-- LEFT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- LEFT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Biography
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Biography
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Jeff Allen is an American stand‑up comedian known for his clean, family‑friendly humor and deeply relatable storytelling. With a career spanning over four decades, Allen has become one of the most respected voices in comedy, performing on major stages, television specials, and national tours.
-                <br><br>
-                His comedy often focuses on marriage, parenting, everyday frustrations, and the absurdities of modern life. Allen’s signature bit, “Happy Wife, Happy Life,” became a cultural catchphrase and helped cement his place in comedy history.
-                <br><br>
-                With a loyal fanbase and a reputation for heartfelt, uplifting humor, Jeff Allen continues to inspire and entertain audiences across the country.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Jeff Allen is an American stand-up comedian known for clean comedy, family life stories, and relatable observations. Across more than four decades in comedy, he has performed in clubs, theaters, comedy specials, and live tours across the country.
+            <br><br>
+            His material frequently centers on marriage, parenting, aging, and everyday routines, including his well-known "Happy Wife, Happy Life" bit.
+            <br><br>
+            Alongside stand-up sets and specials, Allen reaches audiences through online clips, podcasts, and live events.
+          </p>
         </div>
-
 
         <!-- TOUR INFO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Tour Info
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Tour Info
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Official Page:
-                <a href="https://www.jeffallencomedy.com/" target="_blank" style="color:#0096FF;">
-                    jeffallencomedy.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Tour Schedule:
+            <a href="https://www.jeffallencomedy.com/tour" target="_blank" style="color:#0096FF;">
+              jeffallencomedy.com/tour
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Jeff Allen tours nationwide with a clean, uplifting, story‑driven stand‑up show.  
-                Here are rewritten highlights based on his publicly listed schedule:
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Scheduled live dates across his Christmas Tour, <em>Love &amp; Laughter</em> Tour, and <em>My Second "Final" Farewell Tour</em> include:
+          </p>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>June — Nashville, TN</li>
-                <li>July — Dallas, TX</li>
-                <li>August — Minneapolis, MN</li>
-                <li>September — Phoenix, AZ</li>
-                <li>October — Orlando, FL</li>
-                <li>November — Chicago, IL</li>
-                <li>December — Atlanta, GA</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Dec. 13, 2026 — Naples, FL</li>
+            <li>Jan. 6, 2027 — West Nyack, NY</li>
+            <li>Jan. 17, 2027 — Minneapolis, MN</li>
+            <li>Feb. 12, 2027 — Colorado Springs, CO</li>
+            <li>Feb. 13, 2027 — Greeley, CO</li>
+            <li>Apr. 16, 2027 — Jacksonville, FL</li>
+            <li>Apr. 17, 2027 — Pensacola, FL</li>
+          </ul>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                For exact venues, times, and newly added shows, visit his official website.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Visit his official website for full dates, venues, and tickets.
+          </p>
         </div>
 
-    </div>
+      </div>
 
-
-    <!-- RIGHT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- RIGHT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Fun Facts
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Fun Facts
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Known for clean, family‑friendly comedy.</li>
-                <li>Creator of the famous “Happy Wife, Happy Life” bit.</li>
-                <li>Over 40 years of stand‑up experience.</li>
-                <li>Performed on Comedy Central, Showtime, and VH1.</li>
-                <li>Popular speaker at corporate and faith‑based events.</li>
-                <li>Blends humor with heartfelt storytelling.</li>
-                <li>Massive online following for his relatable clips.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Known for clean, family-friendly stand-up comedy.</li>
+            <li>Popularized the "Happy Wife, Happy Life" routine.</li>
+            <li>Has performed stand-up for over 40 years.</li>
+            <li>Has appeared on Dry Bar Comedy, Showtime, Comedy Central, and VH1.</li>
+            <li>Speaks at live events, corporate gatherings, and theaters.</li>
+            <li>Focuses on marriage, family life, and everyday humor.</li>
+            <li>Shares stand-up clips and tour updates on YouTube and social media.</li>
+          </ul>
         </div>
-
-
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
-                    border:2px solid:#0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Social Links
-            </h3>
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Social Links
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Website: <a href="https://www.jeffallencomedy.com/" target="_blank" style="color:#0096FF;">
-                    jeffallencomedy.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Website: <a href="https://www.jeffallencomedy.com/" target="_blank" style="color:#0096FF;">
+              jeffallencomedy.com
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                YouTube: <a href="https://www.youtube.com/@JeffAllenComedy" target="_blank" style="color:#0096FF;">
-                    @JeffAllenComedy
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            YouTube: <a href="https://www.youtube.com/@JeffAllenComedy" target="_blank" style="color:#0096FF;">
+              @JeffAllenComedy
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Facebook: <a href="https://www.facebook.com/JeffAllenComedy" target="_blank" style="color:#0096FF;">
-                    facebook.com/JeffAllenComedy
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Facebook: <a href="https://www.facebook.com/JeffAllenComedy" target="_blank" style="color:#0096FF;">
+              facebook.com/JeffAllenComedy
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                X (Twitter): <a href="https://x.com/JeffAllenComedy" target="_blank" style="color:#0096FF;">
-                    @JeffAllenComedy
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            X (Twitter): <a href="https://x.com/JeffAllenComedy" target="_blank" style="color:#0096FF;">
+              @JeffAllenComedy
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Instagram: <a href="https://www.instagram.com/jallencomedy/" target="_blank" style="color:#0096FF;">
-                    @jallencomedy
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Instagram: <a href="https://www.instagram.com/jallencomedy/" target="_blank" style="color:#0096FF;">
+              @jallencomedy
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                TikTok: <a href="https://www.tiktok.com/@jeffallencomedy" target="_blank" style="color:#0096FF;">
-                    @jeffallencomedy
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            TikTok: <a href="https://www.tiktok.com/@jeffallencomedy" target="_blank" style="color:#0096FF;">
+              @jeffallencomedy
+            </a>
+          </p>
         </div>
 
-    </div>
+      </div>
 
-</div> <!-- END TWO COLUMN WRAPPER -->
+    </div> <!-- END TWO COLUMN WRAPPER -->
 
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Jeff Allen Stand-Up &amp; Highlights</h2>
 
-
-<!-- SEO BLOCK -->
-<div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-            background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
-    <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Jeff Allen SEO</h2>
-
-    <p>
-        This page is optimized for searches such as <strong>Jeff Allen comedian</strong>,
+      <p>
+        This page highlights searches for <strong>Jeff Allen comedian</strong>,
         <strong>Jeff Allen stand-up</strong>, <strong>Jeff Allen Happy Wife Happy Life</strong>,
         <strong>Jeff Allen clean comedy</strong>, and <strong>Jeff Allen comedy clips</strong>.
-    </p>
+      </p>
 
-    <p>
-        Fans looking for <strong>Jeff Allen jokes</strong>, 
-        <strong>Jeff Allen specials</strong>, <strong>Jeff Allen interviews</strong>, 
-        and <strong>Jeff Allen full sets</strong> will find everything they need here.
-    </p>
+      <p>
+        Fans looking for <strong>Jeff Allen jokes</strong>,
+        <strong>Jeff Allen specials</strong>, <strong>Jeff Allen interviews</strong>,
+        and <strong>Jeff Allen full sets</strong> can jump right to his featured clip, tour dates, and profile highlights above.
+      </p>
 
-    <p>
-        Long‑tail keywords like <strong>Jeff Allen stand-up 2024</strong>, 
-        <strong>Jeff Allen tour</strong>, 
-        <strong>Jeff Allen marriage comedy</strong>, 
-        and <strong>Jeff Allen inspirational comedy</strong> help improve discoverability across search engines.
-    </p>
-</div>
+      <p>
+        Long-tail keywords like <strong>Jeff Allen tour</strong>,
+        <strong>Jeff Allen marriage comedy</strong>, and <strong>Jeff Allen live shows</strong>
+        help connect his stage sets with his tour schedule and clips.
+      </p>
+    </div>
 
-<!-- TIMESTAMP -->
-<div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-    last updated: July 22, 2026 — 1:01 PM MDT
-</div>
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 12, 2026
+    </div>
+
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          document.getElementById('footer').innerHTML = html;
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
 
   </div>
-  
-<!-- FOOTER LOADER -->
-<footer id="footer"></footer>
-<script>
-  fetch("https://giggle-factory.com/footer.html") // Or "/footer.html" depending on where the file resides
-    .then(r => {
-      if (!r.ok) throw new Error("Footer file not found");
-      return r.text();
-    })
-    .then(html => {
-      document.getElementById('footer').innerHTML = html;
-    })
-    .catch(err => console.error("Error loading footer:", err));
-</script>
-
 
 </body>
 </html>
-
