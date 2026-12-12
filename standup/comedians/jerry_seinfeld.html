@@ -1,47 +1,103 @@
+<!-- https://giggle-factory.com/standup/comedians/jerry_seinfeld.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Jerry Seinfeld — Stand-Up Comedy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Jerry Seinfeld stand-up comedy, videos, biography, fun facts, and tour information.">
+  <meta charset="UTF-8">
+  <title>Jerry Seinfeld | Stand-Up Comedians | Giggle Factory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jerry Seinfeld stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, tour info, fun facts, and comedy highlights.">
+  <meta name="keywords" content="Jerry Seinfeld, Jerry Seinfeld comedian, Jerry Seinfeld stand-up, Seinfeld, Comedians in Cars Getting Coffee, Jerry Seinfeld tour, observational comedy">
+  <link rel="canonical" href="https://giggle-factory.com/standup/comedians/jerry_seinfeld.html">
 
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Jerry Seinfeld | Stand-Up Comedians | Giggle Factory">
+  <meta property="og:description" content="Jerry Seinfeld stand-up comedy profile featuring biography, stand-up clip, tour info, and comedy highlights.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://giggle-factory.com/standup/comedians/jerry_seinfeld.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jerry Seinfeld",
+    "description": "Stand-up comedian, writer, and actor known for observational stand-up comedy, the sitcom Seinfeld, Comedians in Cars Getting Coffee, and live tours.",
+    "url": "https://giggle-factory.com/standup/comedians/jerry_seinfeld.html",
+    "sameAs": [
+      "https://jerryseinfeld.com/",
+      "https://www.youtube.com/@SeinfeldTV",
+      "https://www.facebook.com/JerrySeinfeld",
+      "https://x.com/JerrySeinfeld",
+      "https://www.instagram.com/jerryseinfeld/",
+      "https://www.tiktok.com/@officialseinfeldtv"
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
-
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
-
-
-  <!-- SIDEBAR (FETCHED FROM ONE FILE) -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <!-- SIDEBAR -->
+  <div id="sidebar" class="gf-sidebar"></div>
 
   <script>
     fetch("https://giggle-factory.com/laughs/sidebar.html")
-      .then(response => response.text())
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
+      })
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
       .catch(error => console.error("Error loading sidebar:", error));
   </script>
 
-
-
-
-
-
+  <!-- PAGE CONTENT -->
+  <div class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
@@ -50,250 +106,227 @@
       </a>
     </div>
 
-
-
-
-
-
-<!-- BLUE TITLE BOX -->
-<div style="
-    max-width:900px;
-    margin:40px auto;
-    padding:20px;
-    background:#e8f3ff;
-    border-radius:12px;
-    border:2px solid #0096FF;
-    box-shadow:
+    <!-- BLUE TITLE BOX -->
+    <div style="
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+      background:#e8f3ff;
+      border-radius:12px;
+      border:2px solid #0096FF;
+      box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
         0 0 140px #0096FF;
-">
-    <p style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
-              font-family:'Times New Roman', Times, serif;
-              font-style:italic;font-weight:bold;">
+    ">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Jerry Seinfeld
-    </p>
-</div>
+      </h1>
+    </div>
 
-
-<!-- FEATURED VIDEO -->
-<div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-    <iframe 
-        width="100%"
-        height="500"
+    <!-- FEATURED VIDEO -->
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/ppR78fk1gHc?si=TwqGJNunlicv2tX6"
         title="Jerry Seinfeld Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
-    </iframe>
-</div>
+        allowfullscreen>
+      </iframe>
+    </div>
 
+    <!-- BACK TO LIST BUTTON -->
+    <div style="text-align:center;margin:30px 0;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
+        &larr; Back to Comedians List
+      </a>
+    </div>
 
+    <!-- TWO COLUMN WRAPPER -->
+    <div style="
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      max-width:900px;
+      margin:0 auto 40px;
+      padding:0 15px;
+    ">
 
-<div style="text-align:center;margin:30px 0;">
-    <a href="https://wepaythefreight.com/standup/standup.html"
-       style="display:inline-block;padding:12px 22px;background:#0096FF;
-              color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
-              text-decoration:none;box-shadow:0 0 12px #0096FF;">
-        ← Back to Comedians List
-    </a>
-</div>
-
-
-
-
-<!-- TWO COLUMN WRAPPER -->
-<div style="
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
-    max-width:900px;
-    margin:0 auto 40px;
-">
-
-    <!-- LEFT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- LEFT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Biography
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Biography
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Jerry Seinfeld is an American stand‑up comedian, actor, writer, and producer best known for co‑creating and starring in the legendary sitcom <em>Seinfeld</em>, often regarded as one of the greatest television shows of all time. His comedy is rooted in observational humor, focusing on the absurdities of everyday life.
-                <br><br>
-                Seinfeld began his stand‑up career in the late 1970s and quickly became a staple of the comedy circuit. His clean, precise delivery and sharp insights earned him a massive following. Beyond stand‑up, he created and hosted the hit series <em>Comedians in Cars Getting Coffee</em>.
-                <br><br>
-                With decades of influence and a reputation as one of the most iconic comedians in history, Jerry Seinfeld continues to perform, write, and shape the world of comedy.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Jerry Seinfeld is an American stand-up comedian, writer, and actor best known for observational comedy focused on everyday details and habits. He co-created and starred in the sitcom <em>Seinfeld</em> and later hosted <em>Comedians in Cars Getting Coffee</em>.
+            <br><br>
+            Starting his stand-up career in the late 1970s, Seinfeld built his routines around clean delivery, pacing, and sharp observations on daily life.
+            <br><br>
+            He continues to perform live stand-up dates in theaters and venues while sharing clips and specials.
+          </p>
         </div>
-
 
         <!-- TOUR INFO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Tour Info
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Tour Info
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Official Page:
-                <a href="https://jerryseinfeld.com/" target="_blank" style="color:#0096FF;">
-                    jerryseinfeld.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Official Website:
+            <a href="https://jerryseinfeld.com/" target="_blank" style="color:#0096FF;">
+              jerryseinfeld.com
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Jerry Seinfeld tours internationally with a polished, classic observational stand‑up show.  
-                Here are rewritten highlights based on his publicly listed schedule:
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Scheduled live stand-up dates include:
+          </p>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>June — New York, NY</li>
-                <li>July — Las Vegas, NV</li>
-                <li>August — Chicago, IL</li>
-                <li>September — Boston, MA</li>
-                <li>October — Los Angeles, CA</li>
-                <li>November — Miami, FL</li>
-                <li>December — Seattle, WA</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Dec. 12, 2026 — Beacon Theatre (New York, NY)</li>
+            <li>Dec. 18, 2026 — Miller High Life Theatre (Milwaukee, WI)</li>
+            <li>Dec. 19, 2026 — UIS Performing Arts Center (Springfield, IL)</li>
+            <li>Jan. 8–9, 2027 — Beacon Theatre (New York, NY)</li>
+            <li>Jan. 15, 2027 — Saenger Theatre (Pensacola, FL)</li>
+            <li>Jan. 16, 2027 — Smart Financial Centre (Sugar Land, TX)</li>
+            <li>Jan. 22–23, 2027 — Hard Rock Live (Hollywood, FL)</li>
+          </ul>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                For exact venues, times, and newly added shows, visit his official website.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Check his official website for full tour dates, venues, and tickets.
+          </p>
         </div>
 
-    </div>
+      </div>
 
-
-    <!-- RIGHT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- RIGHT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Fun Facts
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Fun Facts
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Co‑creator and star of <em>Seinfeld</em>.</li>
-                <li>Known as the master of observational comedy.</li>
-                <li>Creator and host of <em>Comedians in Cars Getting Coffee</em>.</li>
-                <li>One of the highest‑earning comedians of all time.</li>
-                <li>Massive influence on modern stand‑up structure and style.</li>
-                <li>Still performs regularly across the U.S.</li>
-                <li>Over 40 years of stand‑up experience.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Co-creator and star of <em>Seinfeld</em>.</li>
+            <li>Known for observational stand-up on everyday routines.</li>
+            <li>Created and hosted <em>Comedians in Cars Getting Coffee</em>.</li>
+            <li>Released specials including <em>23 Hours to Kill</em> and <em>Jerry Before Seinfeld</em>.</li>
+            <li>Performs live stand-up dates in New York and across the U.S.</li>
+            <li>Has performed stand-up for over four decades.</li>
+          </ul>
         </div>
-
-
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
-                    border:2px solid:#0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Social Links
-            </h3>
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Social Links
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Website: <a href="https://jerryseinfeld.com/" target="_blank" style="color:#0096FF;">
-                    jerryseinfeld.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Website: <a href="https://jerryseinfeld.com/" target="_blank" style="color:#0096FF;">
+              jerryseinfeld.com
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                YouTube: <a href="https://www.youtube.com/@SeinfeldTV" target="_blank" style="color:#0096FF;">
-                    @SeinfeldTV
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            YouTube: <a href="https://www.youtube.com/@SeinfeldTV" target="_blank" style="color:#0096FF;">
+              @SeinfeldTV
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Facebook: <a href="https://www.facebook.com/JerrySeinfeld" target="_blank" style="color:#0096FF;">
-                    facebook.com/JerrySeinfeld
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Facebook: <a href="https://www.facebook.com/JerrySeinfeld" target="_blank" style="color:#0096FF;">
+              facebook.com/JerrySeinfeld
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                X (Twitter): <a href="https://x.com/JerrySeinfeld" target="_blank" style="color:#0096FF;">
-                    @JerrySeinfeld
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            X (Twitter): <a href="https://x.com/JerrySeinfeld" target="_blank" style="color:#0096FF;">
+              @JerrySeinfeld
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Instagram: <a href="https://www.instagram.com/jerryseinfeld/" target="_blank" style="color:#0096FF;">
-                    @jerryseinfeld
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Instagram: <a href="https://www.instagram.com/jerryseinfeld/" target="_blank" style="color:#0096FF;">
+              @jerryseinfeld
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                TikTok: <a href="https://www.tiktok.com/@officialseinfeldtv" target="_blank" style="color:#0096FF;">
-                    @officialseinfeldtv
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            TikTok: <a href="https://www.tiktok.com/@officialseinfeldtv" target="_blank" style="color:#0096FF;">
+              @officialseinfeldtv
+            </a>
+          </p>
         </div>
 
+      </div>
+
+    </div> <!-- END TWO COLUMN WRAPPER -->
+
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Jerry Seinfeld Stand-Up &amp; Highlights</h2>
+
+      <p>
+        This page highlights searches for <strong>Jerry Seinfeld comedian</strong>,
+        <strong>Jerry Seinfeld stand-up</strong>, <strong>Jerry Seinfeld tour</strong>,
+        <strong>Seinfeld</strong>, and <strong>Jerry Seinfeld comedy clips</strong>.
+      </p>
+
+      <p>
+        Fans looking for <strong>Jerry Seinfeld jokes</strong>,
+        <strong>Jerry Seinfeld specials</strong>, <strong>Jerry Seinfeld interviews</strong>,
+        and <strong>Jerry Seinfeld full sets</strong> can jump right to his featured clip, tour dates, and profile highlights above.
+      </p>
+
+      <p>
+        Long-tail keywords like <strong>Jerry Seinfeld observational comedy</strong>,
+        <strong>Jerry Seinfeld live shows</strong>, and <strong>Comedians in Cars Getting Coffee</strong>
+        help connect his stage sets with his specials and clips.
+      </p>
     </div>
 
-</div> <!-- END TWO COLUMN WRAPPER -->
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 12, 2026
+    </div>
 
-
-
-<!-- SEO BLOCK -->
-<div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-            background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
-    <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Jerry Seinfeld SEO</h2>
-
-    <p>
-        This page is optimized for searches such as <strong>Jerry Seinfeld comedian</strong>,
-        <strong>Jerry Seinfeld stand-up</strong>, <strong>Jerry Seinfeld Seinfeld show</strong>,
-        <strong>Jerry Seinfeld observational comedy</strong>, and <strong>Jerry Seinfeld comedy clips</strong>.
-    </p>
-
-    <p>
-        Fans looking for <strong>Jerry Seinfeld jokes</strong>, 
-        <strong>Jerry Seinfeld specials</strong>, <strong>Jerry Seinfeld interviews</strong>, 
-        and <strong>Jerry Seinfeld full sets</strong> will find everything they need here.
-    </p>
-
-    <p>
-        Long‑tail keywords like <strong>Jerry Seinfeld stand-up 2024</strong>, 
-        <strong>Jerry Seinfeld tour</strong>, 
-        <strong>Jerry Seinfeld observational humor</strong>, 
-        and <strong>Jerry Seinfeld classic comedy</strong> help improve discoverability across search engines.
-    </p>
-</div>
-
-<!-- TIMESTAMP -->
-<div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-    last updated: July 22, 2026 — 1:01 PM MDT
-</div>
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          document.getElementById('footer').innerHTML = html;
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
 
   </div>
-  
-<!-- FOOTER LOADER -->
-<footer id="footer"></footer>
-<script>
-  fetch("https://giggle-factory.com/footer.html") // Or "/footer.html" depending on where the file resides
-    .then(r => {
-      if (!r.ok) throw new Error("Footer file not found");
-      return r.text();
-    })
-    .then(html => {
-      document.getElementById('footer').innerHTML = html;
-    })
-    .catch(err => console.error("Error loading footer:", err));
-</script>
-
 
 </body>
 </html>
-
