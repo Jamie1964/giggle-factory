@@ -1,4 +1,4 @@
-<!-- giggle-factory.com/index.html -->
+<!-- https://giggle-factory.com/index.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -143,11 +143,6 @@
         footer a:hover {
             text-decoration: underline;
         }
-
-        #view-counter {
-            font-weight: 600;
-            color: #e74c3c;
-        }
     </style>
 </head>
 <body>
@@ -160,7 +155,7 @@
 
     <main class="container">
         <!-- Standup Comedy -->
-        <a href="standup/" class="card">
+        <a href="https://giggle-factory.com/standup/" class="card">
             <div>
                 <h2>Standup Comedy</h2>
                 <p>Watch live standup shows and comedy clips.</p>
@@ -168,7 +163,7 @@
         </a>
 
         <!-- Dad Jokes -->
-        <a href="dad/" class="card">
+        <a href="https://giggle-factory.com/dad/" class="card">
             <div>
                 <h2>Dad Jokes</h2>
                 <p>The ultimate collection of groan-worthy dad jokes.</p>
@@ -176,7 +171,7 @@
         </a>
 
         <!-- Home Videos -->
-        <a href="homevideos/" class="card">
+        <a href="https://giggle-factory.com/homevideos/" class="card">
             <div>
                 <h2>Home Videos</h2>
                 <p>Funny home clips and caught-on-camera moments.</p>
@@ -184,7 +179,7 @@
         </a>
 
         <!-- Oops / Fails -->
-        <a href="oops/" class="card">
+        <a href="https://giggle-factory.com/oops/" class="card">
             <div>
                 <h2>Oops / Fails</h2>
                 <p>Bloopers, fails, and hilarious mistakes.</p>
@@ -192,7 +187,7 @@
         </a>
 
         <!-- Sports Bloopers -->
-        <a href="sports/" class="card">
+        <a href="https://giggle-factory.com/sports/" class="card">
             <div>
                 <h2>Sports Bloopers</h2>
                 <p>Funniest moments in sports history.</p>
@@ -200,7 +195,7 @@
         </a>
 
         <!-- More Categories -->
-        <a href="more/" class="card">
+        <a href="https://giggle-factory.com/more/" class="card">
             <div>
                 <h2>More Categories</h2>
                 <p>We are constantly adding new comedy sections.</p>
@@ -213,20 +208,28 @@
             <img src="https://giggle-factory.com/images/jamiespagessite-logo.png" alt="jamiespages.com">
         </div>
         <p>&copy; 2026 <a href="https://jamiespages.com">jamiespages.com</a> All Rights Reserved</p>
-        <p>Last update August 31, 7:35 am</p>
-        <p>Views: <span id="view-counter">34</span></p>
+        <p>Last update: December 12, 2026 — 12:44 PM MST</p>
     </footer>
 
+    <!-- Multi-Domain GoatCounter Tracker -->
     <script>
-        // Simple localStorage page view counter integration
-        let views = localStorage.getItem('giggle_factory_views');
-        if (!views) {
-            views = 34;
-        } else {
-            views = parseInt(views) + 1;
-        }
-        localStorage.setItem('giggle_factory_views', views);
-        document.getElementById('view-counter').textContent = views;
+      if (!window.__jpGoatLoaded) {
+        window.__jpGoatLoaded = true;
+        window.goatcounter = {
+          no_onload: true,
+          path: function(p) { return window.location.hostname.replace(/^www\./, '') + p; }
+        };
+        var gcScript = document.createElement('script');
+        gcScript.setAttribute('data-goatcounter', 'https://jamiespages.goatcounter.com/count');
+        gcScript.async = true;
+        gcScript.src = '//gc.zgo.at/count.js';
+        gcScript.onload = function() {
+          if (window.goatcounter && window.goatcounter.count) {
+            window.goatcounter.count();
+          }
+        };
+        document.body.appendChild(gcScript);
+      }
     </script>
 
 </body>
