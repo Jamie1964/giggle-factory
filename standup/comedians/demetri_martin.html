@@ -14,7 +14,7 @@
   <meta property="og:description" content="Demetri Martin stand-up comedy profile featuring biography, stand-up clip, 2026-2027 tour dates, and comedy highlights.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://giggle-factory.com/standup/comedians/demetri_martin.html">
-  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.jpg">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
 
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
@@ -35,23 +35,53 @@
   </script>
 
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
   <!-- SIDEBAR -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <div id="sidebar" class="gf-sidebar"></div>
 
   <script>
     fetch("https://giggle-factory.com/laughs/sidebar.html")
@@ -66,7 +96,7 @@
   </script>
 
   <!-- PAGE CONTENT -->
-  <div style="margin-left:260px;">
+  <div class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
@@ -96,17 +126,16 @@
     </div>
 
     <!-- FEATURED VIDEO -->
-    <div style="max-width:900px;margin:0 auto 40px;text-align:center;">
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
       <iframe
-        width="100%"
-        height="500"
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/eP0C8Duv_vs?si=pBGqgi_JjSBjNTvf"
         title="Demetri Martin Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
+        allowfullscreen>
       </iframe>
     </div>
 
@@ -128,13 +157,14 @@
       flex-wrap:wrap;
       max-width:900px;
       margin:0 auto 40px;
+      padding:0 15px;
     ">
 
       <!-- LEFT COLUMN -->
-      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Biography
@@ -150,7 +180,7 @@
         </div>
 
         <!-- TOUR INFO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Tour Info
@@ -183,10 +213,10 @@
       </div>
 
       <!-- RIGHT COLUMN -->
-      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Fun Facts
@@ -204,7 +234,7 @@
         </div>
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Social Links
