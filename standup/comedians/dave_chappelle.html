@@ -1,21 +1,44 @@
+<!-- https://giggle-factory.com/standup/comedians/dave_chappelle.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Dave Chappelle — Stand-Up Comedy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Dave Chappelle stand-up comedy, videos, biography, fun facts, and tour information.">
+  <meta charset="UTF-8">
+  <title>Dave Chappelle | Stand-Up Comedians | Giggle Factory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dave Chappelle stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, tour info, fun facts, and comedy highlights.">
+  <meta name="keywords" content="Dave Chappelle, Dave Chappelle comedian, Dave Chappelle stand-up, Chappelle's Show, Dave Chappelle tour, Netflix comedy specials, comedy clips">
+  <link rel="canonical" href="https://giggle-factory.com/standup/comedians/dave_chappelle.html">
 
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Dave Chappelle | Stand-Up Comedians | Giggle Factory">
+  <meta property="og:description" content="Dave Chappelle stand-up comedy profile featuring biography, stand-up clip, tour info, and comedy highlights.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://giggle-factory.com/standup/comedians/dave_chappelle.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.jpg">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dave Chappelle",
+    "description": "Stand-up comedian, writer, and actor known for Chappelle's Show, stand-up specials, and live arena and club performances.",
+    "url": "https://giggle-factory.com/standup/comedians/dave_chappelle.html",
+    "sameAs": [
+      "https://www.dave-chappelle.com/",
+      "https://www.facebook.com/chappelleradiocity",
+      "https://x.com/DaveChappelle",
+      "https://www.instagram.com/davechappelle/",
+      "https://www.tiktok.com/@bestofdavechappelle"
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
 </head>
-
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
-
-
-
-
-  <!-- SIDEBAR (FETCHED FROM ONE FILE) -->
+  <!-- SIDEBAR -->
   <div id="sidebar" style="
     width:260px;
     background:#e8f3ff;
@@ -32,18 +55,18 @@
 
   <script>
     fetch("https://giggle-factory.com/laughs/sidebar.html")
-      .then(response => response.text())
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
+      })
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
       .catch(error => console.error("Error loading sidebar:", error));
   </script>
 
-
-
-
-
-
+  <!-- PAGE CONTENT -->
+  <div style="margin-left:260px;">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
@@ -52,35 +75,29 @@
       </a>
     </div>
 
-
-
-
-
-
-<!-- BLUE TITLE BOX -->
-<div style="
-    max-width:900px;
-    margin:40px auto;
-    padding:20px;
-    background:#e8f3ff;
-    border-radius:12px;
-    border:2px solid #0096FF;
-    box-shadow:
+    <!-- BLUE TITLE BOX -->
+    <div style="
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+      background:#e8f3ff;
+      border-radius:12px;
+      border:2px solid #0096FF;
+      box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
         0 0 140px #0096FF;
-">
-    <p style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
-              font-family:'Times New Roman', Times, serif;
-              font-style:italic;font-weight:bold;">
+    ">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Dave Chappelle
-    </p>
-</div>
+      </h1>
+    </div>
 
-
-<!-- FEATURED VIDEO -->
-<div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-    <iframe 
+    <!-- FEATURED VIDEO -->
+    <div style="max-width:900px;margin:0 auto 40px;text-align:center;">
+      <iframe
         width="100%"
         height="500"
         src="https://www.youtube.com/embed/0qGd6KXh_ig?si=tEOHbjZ6ToCoKDn9"
@@ -90,202 +107,185 @@
         referrerpolicy="strict-origin-when-cross-origin"
         allowfullscreen
         style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
-    </iframe>
-</div>
+      </iframe>
+    </div>
 
+    <!-- BACK TO LIST BUTTON -->
+    <div style="text-align:center;margin:30px 0;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
+        &larr; Back to Comedians List
+      </a>
+    </div>
 
-<!-- BACK TO LIST BUTTON -->
-<div style="text-align:center;margin:30px 0;">
-    <a href="https://wepaythefreight.com/standup/standup.html"
-       style="display:inline-block;padding:12px 22px;background:#0096FF;
-              color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
-              text-decoration:none;box-shadow:0 0 12px #0096FF;">
-        ← Back to Comedians List
-    </a>
-</div>
+    <!-- TWO COLUMN WRAPPER -->
+    <div style="
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      max-width:900px;
+      margin:0 auto 40px;
+    ">
 
-
-<!-- TWO COLUMN WRAPPER -->
-<div style="
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
-    max-width:900px;
-    margin:0 auto 40px;
-">
-
-    <!-- LEFT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- LEFT COLUMN -->
+      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
         <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Biography
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Biography
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Dave Chappelle is one of the most influential stand‑up comedians of all time, known for his 
-                fearless social commentary, sharp wit, and groundbreaking sketch series <em>Chappelle’s Show</em>. 
-                His comedy blends cultural insight, storytelling, and bold honesty, making him a defining voice 
-                in modern stand‑up.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Dave Chappelle is an American stand-up comedian, writer, and actor known for his sharp social commentary, storytelling, and sketch series <em>Chappelle's Show</em>. His comedy blends cultural observations, rhythm, and candor across club sets, arena tours, and stand-up specials.
+          </p>
         </div>
-
 
         <!-- TOUR INFO CARD -->
         <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Tour Information
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Tour Information
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Official Website:
-                <a href="https://www.dave-chappelle.com/" target="_blank" style="color:#0096FF;">
-                    dave-chappelle.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Official Website:
+            <a href="https://www.dave-chappelle.com/" target="_blank" style="color:#0096FF;">
+              dave-chappelle.com
+            </a>
+          </p>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Washington, DC — July 29</li>
-                <li>Houston, TX — August 12</li>
-                <li>London, UK — August 26</li>
-                <li>San Francisco, CA — September 9</li>
-                <li>New York, NY — September 23</li>
-            </ul>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            No ongoing public tour run is currently listed following his summer and fall 2026 arena and festival appearances; newly announced dates, pop-up sets, and tickets are shared through his official channels.
+          </p>
 
-            <p style="color:#888;font-size:13px;font-style:italic;">
-                (Dates are approximate — check official site for updates.)
-            </p>
+          <p style="color:#888;font-size:13px;font-style:italic;">
+            (Check official site for newly announced dates and updates.)
+          </p>
         </div>
 
-    </div>
+      </div>
 
-
-    <!-- RIGHT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- RIGHT COLUMN -->
+      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
         <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Fun Facts
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Fun Facts
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Creator and star of the iconic <em>Chappelle’s Show</em>.</li>
-                <li>Won multiple Emmy and Grammy Awards.</li>
-                <li>Known for surprise pop‑up shows and unannounced sets.</li>
-                <li>One of the highest‑grossing touring comedians in history.</li>
-                <li>His Netflix specials are among the most watched ever released.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Creator and star of the sketch series <em>Chappelle's Show</em>.</li>
+            <li>Has won multiple Emmy and Grammy Awards.</li>
+            <li>Known for unannounced club appearances and pop-up shows.</li>
+            <li>Regularly headlines major arenas, theaters, and comedy festivals.</li>
+            <li>Has released multiple stand-up specials and concert films.</li>
+          </ul>
         </div>
-
 
         <!-- SOCIAL LINKS CARD -->
         <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
-                    border:2px solid:#0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Social Links
-            </h3>
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Social Links
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Website: <a href="https://www.dave-chappelle.com/" target="_blank" style="color:#0096FF;">
-                    dave-chappelle.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Website: <a href="https://www.dave-chappelle.com/" target="_blank" style="color:#0096FF;">
+              dave-chappelle.com
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                YouTube: 
-                <a href="https://www.youtube.com/results?search_query=dave+chappelle" target="_blank" style="color:#0096FF;">
-                    YouTube Search: Dave Chappelle
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            YouTube:
+            <a href="https://www.youtube.com/results?search_query=dave+chappelle" target="_blank" style="color:#0096FF;">
+              YouTube Search: Dave Chappelle
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Facebook: 
-                <a href="https://www.facebook.com/chappelleradiocity" target="_blank" style="color:#0096FF;">
-                    facebook.com/chappelleradiocity
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Facebook:
+            <a href="https://www.facebook.com/chappelleradiocity" target="_blank" style="color:#0096FF;">
+              facebook.com/chappelleradiocity
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                X (Twitter): 
-                <a href="https://x.com/DaveChappelle" target="_blank" style="color:#0096FF;">
-                    x.com/DaveChappelle
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            X (Twitter):
+            <a href="https://x.com/DaveChappelle" target="_blank" style="color:#0096FF;">
+              x.com/DaveChappelle
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Instagram: 
-                <a href="https://www.instagram.com/davechappelle/" target="_blank" style="color:#0096FF;">
-                    instagram.com/davechappelle
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Instagram:
+            <a href="https://www.instagram.com/davechappelle/" target="_blank" style="color:#0096FF;">
+              instagram.com/davechappelle
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                TikTok: 
-                <a href="https://www.tiktok.com/@bestofdavechappelle" target="_blank" style="color:#0096FF;">
-                    tiktok.com/@bestofdavechappelle
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            TikTok:
+            <a href="https://www.tiktok.com/@bestofdavechappelle" target="_blank" style="color:#0096FF;">
+              tiktok.com/@bestofdavechappelle
+            </a>
+          </p>
         </div>
 
+      </div>
+
+    </div> <!-- END TWO COLUMN WRAPPER -->
+
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Dave Chappelle Stand-Up &amp; Highlights</h2>
+
+      <p>
+        This page highlights searches for <strong>Dave Chappelle comedian</strong>,
+        <strong>Dave Chappelle stand-up</strong>, <strong>Chappelle's Show</strong>,
+        <strong>Dave Chappelle tour</strong>, and <strong>Dave Chappelle comedy clips</strong>.
+      </p>
+
+      <p>
+        Fans looking for <strong>Dave Chappelle jokes</strong>,
+        <strong>Dave Chappelle interviews</strong>, <strong>Dave Chappelle full sets</strong>,
+        and <strong>Dave Chappelle specials</strong> can jump right to his featured clip, tour info, and profile facts above.
+      </p>
+
+      <p>
+        Long-tail keywords like <strong>Dave Chappelle social commentary</strong>,
+        <strong>Dave Chappelle classic bits</strong>, and <strong>Dave Chappelle live shows</strong>
+        help connect his stage routines with his television work and comedy clips.
+      </p>
     </div>
 
-</div> <!-- END TWO COLUMN WRAPPER -->
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 12, 2026
+    </div>
 
-
-<!-- SEO BLOCK -->
-<div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-            background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
-    <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Dave Chappelle SEO</h2>
-
-    <p>
-        This page is optimized for searches such as <strong>Dave Chappelle comedian</strong>,
-        <strong>Dave Chappelle stand-up</strong>, <strong>Chappelle’s Show</strong>,
-        <strong>Dave Chappelle tour dates</strong>, and <strong>Dave Chappelle comedy clips</strong>.
-    </p>
-
-    <p>
-        Fans looking for <strong>Dave Chappelle jokes</strong>, 
-        <strong>Dave Chappelle interviews</strong>, <strong>Dave Chappelle full sets</strong>, 
-        and <strong>Dave Chappelle Netflix specials</strong> will find everything they need here.
-    </p>
-
-    <p>
-        Long‑tail keywords like <strong>Dave Chappelle social commentary</strong>, 
-        <strong>Dave Chappelle stand-up 2024</strong>, <strong>Dave Chappelle classic bits</strong>, 
-        and <strong>Dave Chappelle live shows</strong> help improve search visibility.
-    </p>
-</div>
-
-
-<!-- TIMESTAMP -->
-<div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-    last updated: July 21, 2026 — 1:01 AM MDT
-</div>
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          document.getElementById('footer').innerHTML = html;
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
 
   </div>
-  
-<!-- FOOTER LOADER -->
-<footer id="footer"></footer>
-<script>
-  fetch("https://giggle-factory.com/footer.html") // Or "/footer.html" depending on where the file resides
-    .then(r => {
-      if (!r.ok) throw new Error("Footer file not found");
-      return r.text();
-    })
-    .then(html => {
-      document.getElementById('footer').innerHTML = html;
-    })
-    .catch(err => console.error("Error loading footer:", err));
-</script>
-
 
 </body>
 </html>
