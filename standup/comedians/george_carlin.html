@@ -1,47 +1,102 @@
+<!-- https://giggle-factory.com/standup/comedians/george_carlin.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>George Carlin — Stand-Up Comedy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="George Carlin stand-up comedy, videos, biography, fun facts, and legacy.">
+  <meta charset="UTF-8">
+  <title>George Carlin | Stand-Up Comedians | Giggle Factory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="George Carlin stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, legacy, fun facts, and comedy highlights.">
+  <meta name="keywords" content="George Carlin, George Carlin comedian, George Carlin stand-up, HBO specials, language comedy, social commentary, comedy clips">
+  <link rel="canonical" href="https://giggle-factory.com/standup/comedians/george_carlin.html">
 
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="George Carlin | Stand-Up Comedians | Giggle Factory">
+  <meta property="og:description" content="George Carlin stand-up comedy profile featuring biography, stand-up clip, legacy, and comedy highlights.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://giggle-factory.com/standup/comedians/george_carlin.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "George Carlin",
+    "description": "Stand-up comedian, actor, and author known for observational comedy, language and wordplay, social commentary, and 14 HBO stand-up specials.",
+    "url": "https://giggle-factory.com/standup/comedians/george_carlin.html",
+    "sameAs": [
+      "https://georgecarlin.com/",
+      "https://www.youtube.com/@OfficialGeorgeCarlin",
+      "https://www.facebook.com/profile.php?id=100045610366825",
+      "https://www.instagram.com/officialgeorgecarlin/",
+      "https://www.tiktok.com/@georgecarlinclips"
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
-
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
-
-
-  <!-- SIDEBAR (FETCHED FROM ONE FILE) -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <!-- SIDEBAR -->
+  <div id="sidebar" class="gf-sidebar"></div>
 
   <script>
     fetch("https://giggle-factory.com/laughs/sidebar.html")
-      .then(response => response.text())
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
+      })
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
       .catch(error => console.error("Error loading sidebar:", error));
   </script>
 
-
-
-
-
-
+  <!-- PAGE CONTENT -->
+  <div class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
@@ -50,228 +105,210 @@
       </a>
     </div>
 
-
-
-
-
-
-<!-- BLUE TITLE BOX -->
-<div style="
-    max-width:900px;
-    margin:40px auto;
-    padding:20px;
-    background:#e8f3ff;
-    border-radius:12px;
-    border:2px solid #0096FF;
-    box-shadow:
+    <!-- BLUE TITLE BOX -->
+    <div style="
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+      background:#e8f3ff;
+      border-radius:12px;
+      border:2px solid #0096FF;
+      box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
         0 0 140px #0096FF;
-">
-    <p style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
-              font-family:'Times New Roman', Times, serif;
-              font-style:italic;font-weight:bold;">
+    ">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         George Carlin
-    </p>
-</div>
+      </h1>
+    </div>
 
-
-<!-- FEATURED VIDEO -->
-<div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-    <iframe 
-        width="100%"
-        height="500"
+    <!-- FEATURED VIDEO -->
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/OxmiSRD0ZqU?si=KJ40KxsgcXRx2wg4"
         title="George Carlin Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
-    </iframe>
-</div>
+        allowfullscreen>
+      </iframe>
+    </div>
 
+    <!-- BACK TO LIST BUTTON -->
+    <div style="text-align:center;margin:30px 0;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
+        &larr; Back to Comedians List
+      </a>
+    </div>
 
-<!-- BACK TO LIST BUTTON -->
-<div style="text-align:center;margin:30px 0;">
-    <a href="https://wepaythefreight.com/standup/standup.html"
-       style="display:inline-block;padding:12px 22px;background:#0096FF;
-              color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
-              text-decoration:none;box-shadow:0 0 12px #0096FF;">
-        ← Back to Comedians List
-    </a>
-</div>
+    <!-- TWO COLUMN WRAPPER -->
+    <div style="
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      max-width:900px;
+      margin:0 auto 40px;
+      padding:0 15px;
+    ">
 
-
-<!-- TWO COLUMN WRAPPER -->
-<div style="
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
-    max-width:900px;
-    margin:0 auto 40px;
-">
-
-    <!-- LEFT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- LEFT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Biography
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Biography
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                George Carlin was an American stand‑up comedian, actor, author, and social critic whose 
-                groundbreaking comedy reshaped the art form. Known for his sharp wit, fearless commentary, 
-                and legendary “Seven Dirty Words” routine, Carlin became one of the most influential and 
-                respected comedians in history. His work continues to inspire generations of performers.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            George Carlin was an American stand-up comedian, actor, author, and social critic known for his sharp observations on language, culture, and everyday life. Across a decades-long career, Carlin built a body of work ranging from early radio and television appearances to long-form HBO stand-up specials.
+          </p>
         </div>
-
 
         <!-- LEGACY CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Legacy
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Legacy
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Released 14 HBO stand‑up specials.</li>
-                <li>Known for his brilliant social and political commentary.</li>
-                <li>His “Seven Dirty Words” routine led to a Supreme Court case.</li>
-                <li>Influenced countless comedians including Louis C.K., Bill Burr, and Chris Rock.</li>
-                <li>Considered one of the greatest stand‑ups of all time.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Released 14 HBO stand-up specials.</li>
+            <li>Known for social commentary, wordplay, and critiques of language.</li>
+            <li>His "Seven Dirty Words" routine became part of a landmark FCC and Supreme Court case.</li>
+            <li>Influenced generations of stand-up comedians and writers.</li>
+            <li>Widely regarded as one of the defining voices in stand-up history.</li>
+          </ul>
         </div>
 
-    </div>
+      </div>
 
-
-    <!-- RIGHT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- RIGHT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Fun Facts
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Fun Facts
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Started his career as part of a comedy duo.</li>
-                <li>Hosted the very first episode of <em>Saturday Night Live</em>.</li>
-                <li>Published multiple bestselling books.</li>
-                <li>Known for his love of language and wordplay.</li>
-                <li>His routines remain culturally relevant decades later.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Began his career as part of a comedy duo before going solo.</li>
+            <li>Hosted the very first episode of <em>Saturday Night Live</em>.</li>
+            <li>Authored multiple books of comedy and essays.</li>
+            <li>Frequently examined euphemisms, idioms, and everyday habits.</li>
+            <li>His stand-up recordings and specials continue to reach new listeners.</li>
+          </ul>
         </div>
-
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
-                    border:2px solid:#0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Social Links
-            </h3>
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Social Links
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Website: <a href="https://georgecarlin.com/" target="_blank" style="color:#0096FF;">
-                    georgecarlin.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Website: <a href="https://georgecarlin.com/" target="_blank" style="color:#0096FF;">
+              georgecarlin.com
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                YouTube: 
-                <a href="https://www.youtube.com/@OfficialGeorgeCarlin" target="_blank" style="color:#0096FF;">
-                    youtube.com/@OfficialGeorgeCarlin
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            YouTube:
+            <a href="https://www.youtube.com/@OfficialGeorgeCarlin" target="_blank" style="color:#0096FF;">
+              youtube.com/@OfficialGeorgeCarlin
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Facebook: 
-                <a href="https://www.facebook.com/profile.php?id=100045610366825" target="_blank" style="color:#0096FF;">
-                    facebook.com/profile.php?id=100045610366825
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Facebook:
+            <a href="https://www.facebook.com/profile.php?id=100045610366825" target="_blank" style="color:#0096FF;">
+              facebook.com/profile.php?id=100045610366825
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                X (Twitter): 
-                <a href="https://x.com/search?q=george%20carlin&src=typed_query" target="_blank" style="color:#0096FF;">
-                    X Search: George Carlin
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            X (Twitter):
+            <a href="https://x.com/search?q=george%20carlin&src=typed_query" target="_blank" style="color:#0096FF;">
+              X Search: George Carlin
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Instagram: 
-                <a href="https://www.instagram.com/officialgeorgecarlin/" target="_blank" style="color:#0096FF;">
-                    instagram.com/officialgeorgecarlin
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Instagram:
+            <a href="https://www.instagram.com/officialgeorgecarlin/" target="_blank" style="color:#0096FF;">
+              instagram.com/officialgeorgecarlin
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                TikTok: 
-                <a href="https://www.tiktok.com/@georgecarlinclips" target="_blank" style="color:#0096FF;">
-                    tiktok.com/@georgecarlinclips
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            TikTok:
+            <a href="https://www.tiktok.com/@georgecarlinclips" target="_blank" style="color:#0096FF;">
+              tiktok.com/@georgecarlinclips
+            </a>
+          </p>
         </div>
 
+      </div>
+
+    </div> <!-- END TWO COLUMN WRAPPER -->
+
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">George Carlin Stand-Up &amp; Highlights</h2>
+
+      <p>
+        This page highlights searches for <strong>George Carlin comedian</strong>,
+        <strong>George Carlin stand-up</strong>, <strong>George Carlin HBO specials</strong>,
+        <strong>George Carlin wordplay</strong>, and <strong>George Carlin comedy clips</strong>.
+      </p>
+
+      <p>
+        Fans looking for <strong>George Carlin jokes</strong>,
+        <strong>George Carlin interviews</strong>, <strong>George Carlin full sets</strong>,
+        and <strong>George Carlin commentary</strong> can jump right to his featured clip, legacy highlights, and profile details above.
+      </p>
+
+      <p>
+        Long-tail keywords like <strong>George Carlin classic stand-up</strong>,
+        <strong>George Carlin legacy</strong>, and <strong>George Carlin iconic bits</strong>
+        help connect his stage specials with his comedy clips.
+      </p>
     </div>
 
-</div> <!-- END TWO COLUMN WRAPPER -->
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 12, 2026
+    </div>
 
-
-<!-- SEO BLOCK -->
-<div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-            background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
-    <h2 style="color:#0096FF;font-size:26px;margin-top:0;">George Carlin SEO</h2>
-
-    <p>
-        This page is optimized for searches such as <strong>George Carlin comedian</strong>,
-        <strong>George Carlin stand-up</strong>, <strong>George Carlin Seven Dirty Words</strong>,
-        <strong>George Carlin HBO specials</strong>, and <strong>George Carlin comedy clips</strong>.
-    </p>
-
-    <p>
-        Fans looking for <strong>George Carlin jokes</strong>, 
-        <strong>George Carlin interviews</strong>, <strong>George Carlin full sets</strong>, 
-        and <strong>George Carlin political commentary</strong> will find everything they need here.
-    </p>
-
-    <p>
-        Long‑tail keywords like <strong>George Carlin classic stand-up</strong>, 
-        <strong>George Carlin 70s comedy</strong>, <strong>George Carlin legacy</strong>, 
-        and <strong>George Carlin iconic bits</strong> help improve search visibility.
-    </p>
-</div>
-
-<!-- TIMESTAMP -->
-<div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-    last updated: July 22, 2026 — 11:01 AM MDT
-</div>
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          document.getElementById('footer').innerHTML = html;
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
 
   </div>
-  
-<!-- FOOTER LOADER -->
-<footer id="footer"></footer>
-<script>
-  fetch("https://giggle-factory.com/footer.html") // Or "/footer.html" depending on where the file resides
-    .then(r => {
-      if (!r.ok) throw new Error("Footer file not found");
-      return r.text();
-    })
-    .then(html => {
-      document.getElementById('footer').innerHTML = html;
-    })
-    .catch(err => console.error("Error loading footer:", err));
-</script>
-
 
 </body>
 </html>
