@@ -1,19 +1,45 @@
+<!-- https://giggle-factory.com/standup/comedians/cory_michaelis.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Cory Michaelis — Stand-Up Comedy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Cory Michaelis stand-up comedy, videos, biography, fun facts, and tour information.">
+  <meta charset="UTF-8">
+  <title>Cory Michaelis | Stand-Up Comedians | Giggle Factory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cory Michaelis stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, 2026-2027 tour dates, fun facts, and comedy highlights.">
+  <meta name="keywords" content="Cory Michaelis, Cory Michaelis comedian, Cory Michaelis stand-up, Cory Michaelis tour dates 2026 2027, Dry Bar Comedy, teacher comedy, comedy clips">
+  <link rel="canonical" href="https://giggle-factory.com/standup/comedians/cory_michaelis.html">
 
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Cory Michaelis | Stand-Up Comedians | Giggle Factory">
+  <meta property="og:description" content="Cory Michaelis stand-up comedy profile featuring biography, stand-up clip, 2026-2027 tour dates, and comedy highlights.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://giggle-factory.com/standup/comedians/cory_michaelis.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.jpg">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Cory Michaelis",
+    "description": "Stand-up comedian known for clean observational comedy, former high-school teacher stories, a Dry Bar Comedy special, and live shows across the Pacific Northwest and beyond.",
+    "url": "https://giggle-factory.com/standup/comedians/cory_michaelis.html",
+    "sameAs": [
+      "https://linktr.ee/corymichaeliscomedy",
+      "https://www.youtube.com/@corymichaeliscomedy",
+      "https://www.facebook.com/corymichaeliscomedian",
+      "https://x.com/MrCoryMichaelis",
+      "https://www.instagram.com/corymichaeliscomedy/",
+      "https://www.tiktok.com/@corymichaeliscomedy"
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
 </head>
-
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
-
-
-  <!-- SIDEBAR (FETCHED FROM ONE FILE) -->
+  <!-- SIDEBAR -->
   <div id="sidebar" style="
     width:260px;
     background:#e8f3ff;
@@ -30,18 +56,18 @@
 
   <script>
     fetch("https://giggle-factory.com/laughs/sidebar.html")
-      .then(response => response.text())
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
+      })
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
       .catch(error => console.error("Error loading sidebar:", error));
   </script>
 
-
-
-
-
-
+  <!-- PAGE CONTENT -->
+  <div style="margin-left:260px;">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
@@ -50,31 +76,29 @@
       </a>
     </div>
 
-
-<!-- BLUE TITLE BOX -->
-<div style="
-    max-width:900px;
-    margin:40px auto;
-    padding:20px;
-    background:#e8f3ff;
-    border-radius:12px;
-    border:2px solid #0096FF;
-    box-shadow:
+    <!-- BLUE TITLE BOX -->
+    <div style="
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+      background:#e8f3ff;
+      border-radius:12px;
+      border:2px solid #0096FF;
+      box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
         0 0 140px #0096FF;
-">
-    <p style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
-              font-family:'Times New Roman', Times, serif;
-              font-style:italic;font-weight:bold;">
+    ">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Cory Michaelis
-    </p>
-</div>
+      </h1>
+    </div>
 
-
-<!-- FEATURED VIDEO -->
-<div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-    <iframe 
+    <!-- FEATURED VIDEO -->
+    <div style="max-width:900px;margin:0 auto 40px;text-align:center;">
+      <iframe
         width="100%"
         height="500"
         src="https://www.youtube.com/embed/UXC8v6kNfXg?si=cTeMcxJKEMIr4vW_"
@@ -84,212 +108,192 @@
         referrerpolicy="strict-origin-when-cross-origin"
         allowfullscreen
         style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
-    </iframe>
-</div>
+      </iframe>
+    </div>
 
+    <!-- BACK TO LIST BUTTON -->
+    <div style="text-align:center;margin:30px 0;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
+        &larr; Back to Comedians List
+      </a>
+    </div>
 
+    <!-- TWO COLUMN WRAPPER -->
+    <div style="
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      max-width:900px;
+      margin:0 auto 40px;
+    ">
 
-<div style="text-align:center;margin:30px 0;">
-    <a href="https://wepaythefreight.com/standup/standup.html"
-       style="display:inline-block;padding:12px 22px;background:#0096FF;
-              color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
-              text-decoration:none;box-shadow:0 0 12px #0096FF;">
-        ← Back to Comedians List
-    </a>
-</div>
-
-
-
-
-<!-- TWO COLUMN WRAPPER -->
-<div style="
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
-    max-width:900px;
-    margin:0 auto 40px;
-">
-
-    <!-- LEFT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- LEFT COLUMN -->
+      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
         <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Biography
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Biography
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Cory Michaelis is an American stand‑up comedian known for his clean, clever, and relatable comedy rooted in his former career as a high‑school teacher. His storytelling style blends real‑life experiences, sharp observations, and a laid‑back delivery that resonates with audiences of all ages.
-                <br><br>
-                Cory has performed on major stages across the U.S., released a Dry Bar Comedy special with millions of views, and built a strong online following through his stand‑up clips and social media presence. His material often highlights the absurdities of teaching, relationships, and everyday life.
-                <br><br>
-                With a growing fanbase and a reputation for smart, accessible comedy, Cory continues to rise as a standout voice in the clean‑comedy scene.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Cory Michaelis is an American stand-up comedian known for his clean, clever, and relatable comedy rooted in his former career as a high-school teacher. His storytelling style blends real-life experiences, sharp observations, and a laid-back delivery that resonates with audiences of all ages.
+            <br><br>
+            Cory has performed on stages across the U.S., released a Dry Bar Comedy special with millions of views, and built a strong online following through his stand-up clips and social media presence. His material often highlights the absurdities of teaching, relationships, and everyday life.
+            <br><br>
+            With a growing fanbase and a reputation for smart, accessible comedy, Cory continues to perform at clubs, theaters, and comedy showcases.
+          </p>
         </div>
-
 
         <!-- TOUR INFO CARD -->
         <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Tour Info
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Tour Info
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Official Link Hub:
-                <a href="https://linktr.ee/corymichaeliscomedy" target="_blank" style="color:#0096FF;">
-                    linktr.ee/corymichaeliscomedy
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Official Link Hub:
+            <a href="https://linktr.ee/corymichaeliscomedy" target="_blank" style="color:#0096FF;">
+              linktr.ee/corymichaeliscomedy
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Cory tours nationwide, performing in clubs, theaters, and corporate events.  
-                Here are rewritten highlights based on his publicly listed schedule:
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Cory Michaelis has upcoming live dates scheduled into January 2027:
+          </p>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>June — Boise, ID</li>
-                <li>July — Spokane, WA</li>
-                <li>August — Salt Lake City, UT</li>
-                <li>September — Portland, OR</li>
-                <li>October — Phoenix, AZ</li>
-                <li>November — Denver, CO</li>
-                <li>December — Seattle, WA</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Dec 18, 2026 — Woodinville, WA (Warr-King Wines — A Funny Finish)</li>
+            <li>Dec 31, 2026 — Everett Comedy Night (with Sam Miller)</li>
+            <li>Jan 15–17, 2027 — Tacoma, WA (Tacoma Comedy Club)</li>
+          </ul>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                For exact dates, venues, and newly added shows, check his official link hub.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            For exact showtimes, newly added dates, and tickets, check his official link hub.
+          </p>
         </div>
 
-    </div>
+      </div>
 
-
-    <!-- RIGHT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- RIGHT COLUMN -->
+      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
         <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Fun Facts
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Fun Facts
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Former high‑school teacher turned full‑time comedian.</li>
-                <li>His Dry Bar Comedy special has millions of views.</li>
-                <li>Known for clean, clever, and relatable storytelling.</li>
-                <li>Hosts and produces comedy shows in the Pacific Northwest.</li>
-                <li>Often incorporates real classroom experiences into his act.</li>
-                <li>Strong social media presence with viral stand‑up clips.</li>
-                <li>Performs at clubs, theaters, and corporate events nationwide.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Former high-school teacher turned full-time stand-up comedian.</li>
+            <li>His Dry Bar Comedy special has millions of views.</li>
+            <li>Known for clean, clever, and relatable storytelling.</li>
+            <li>Hosts and produces comedy shows in the Pacific Northwest.</li>
+            <li>Often incorporates classroom experiences into his act.</li>
+            <li>Strong social media presence with stand-up clips and crowd work.</li>
+            <li>Performs at clubs, theaters, and live showcases.</li>
+          </ul>
         </div>
-
-
 
         <!-- SOCIAL LINKS CARD -->
         <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
-                    border:2px solid:#0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Social Links
-            </h3>
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Social Links
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Link Hub: <a href="https://linktr.ee/corymichaeliscomedy" target="_blank" style="color:#0096FF;">
-                    linktr.ee/corymichaeliscomedy
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Link Hub: <a href="https://linktr.ee/corymichaeliscomedy" target="_blank" style="color:#0096FF;">
+              linktr.ee/corymichaeliscomedy
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                YouTube: <a href="https://www.youtube.com/@corymichaeliscomedy" target="_blank" style="color:#0096FF;">
-                    @corymichaeliscomedy
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            YouTube: <a href="https://www.youtube.com/@corymichaeliscomedy" target="_blank" style="color:#0096FF;">
+              @corymichaeliscomedy
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Facebook: <a href="https://www.facebook.com/corymichaeliscomedian" target="_blank" style="color:#0096FF;">
-                    facebook.com/corymichaeliscomedian
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Facebook: <a href="https://www.facebook.com/corymichaeliscomedian" target="_blank" style="color:#0096FF;">
+              facebook.com/corymichaeliscomedian
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                X (Twitter): <a href="https://x.com/MrCoryMichaelis" target="_blank" style="color:#0096FF;">
-                    @MrCoryMichaelis
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            X (Twitter): <a href="https://x.com/MrCoryMichaelis" target="_blank" style="color:#0096FF;">
+              @MrCoryMichaelis
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Instagram: <a href="https://www.instagram.com/explore/search/keyword/?q=cory%20michaelis" target="_blank" style="color:#0096FF;">
-                    Instagram Search: Cory Michaelis
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Instagram: <a href="https://www.instagram.com/corymichaeliscomedy/" target="_blank" style="color:#0096FF;">
+              @corymichaeliscomedy
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                TikTok: <a href="https://www.tiktok.com/@corymichaeliscomedy?lang=en" target="_blank" style="color:#0096FF;">
-                    @corymichaeliscomedy
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            TikTok: <a href="https://www.tiktok.com/@corymichaeliscomedy" target="_blank" style="color:#0096FF;">
+              @corymichaeliscomedy
+            </a>
+          </p>
         </div>
 
-    </div>
+      </div>
 
-</div> <!-- END TWO COLUMN WRAPPER -->
+    </div> <!-- END TWO COLUMN WRAPPER -->
 
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Cory Michaelis Stand-Up &amp; Highlights</h2>
 
-
-<!-- SEO BLOCK -->
-<div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-            background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
-    <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Cory Michaelis SEO</h2>
-
-    <p>
-        This page is optimized for searches such as <strong>Cory Michaelis comedian</strong>,
+      <p>
+        This page highlights searches for <strong>Cory Michaelis comedian</strong>,
         <strong>Cory Michaelis stand-up</strong>, <strong>Cory Michaelis Dry Bar</strong>,
         <strong>Cory Michaelis teacher comedy</strong>, and <strong>Cory Michaelis clips</strong>.
-    </p>
+      </p>
 
-    <p>
-        Fans looking for <strong>Cory Michaelis jokes</strong>, 
-        <strong>Cory Michaelis specials</strong>, <strong>Cory Michaelis interviews</strong>, 
-        and <strong>Cory Michaelis full sets</strong> will find everything they need here.
-    </p>
+      <p>
+        Fans looking for <strong>Cory Michaelis jokes</strong>,
+        <strong>Cory Michaelis specials</strong>, <strong>Cory Michaelis tour dates 2027</strong>,
+        and <strong>Cory Michaelis full sets</strong> can jump right to his featured clip, upcoming dates, and profile highlights above.
+      </p>
 
-    <p>
-        Long‑tail keywords like <strong>Cory Michaelis clean comedy</strong>, 
-        <strong>Cory Michaelis stand-up 2024</strong>, 
-        <strong>Cory Michaelis tour</strong>, 
-        and <strong>Cory Michaelis teacher stories</strong> help improve discoverability across search engines.
-    </p>
-</div>
+      <p>
+        Long-tail keywords like <strong>Cory Michaelis clean comedy</strong>,
+        <strong>Cory Michaelis tour</strong>, and <strong>Cory Michaelis teacher stories</strong>
+        help connect his stage sets with his clips and live shows.
+      </p>
+    </div>
 
-<!-- TIMESTAMP -->
-<div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-    last updated: July 21, 2026 — 12:01 AM MDT
-</div>
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 12, 2026
+    </div>
+
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          document.getElementById('footer').innerHTML = html;
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
 
   </div>
-  
-<!-- FOOTER LOADER -->
-<footer id="footer"></footer>
-<script>
-  fetch("https://giggle-factory.com/footer.html") // Or "/footer.html" depending on where the file resides
-    .then(r => {
-      if (!r.ok) throw new Error("Footer file not found");
-      return r.text();
-    })
-    .then(html => {
-      document.getElementById('footer').innerHTML = html;
-    })
-    .catch(err => console.error("Error loading footer:", err));
-</script>
-
 
 </body>
 </html>
-
