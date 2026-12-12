@@ -181,6 +181,13 @@
         background-color: #e67e22;
     }
 
+    .last-updated {
+        text-align: center;
+        font-size: 0.9rem;
+        color: #555;
+        margin-top: 24px;
+    }
+
     #footer-container {
         margin-top: auto;
         display: flex;
@@ -278,6 +285,8 @@
         <a href="https://giggle-factory.com/homevideos/Dml0SmQ9WrA.html" class="watch-btn">Watch Video</a>
       </div>
     </div>
+
+    <p class="last-updated">Last updated: December 12, 2026</p>
   </main>
 
   <!-- Dynamic Footer Anchor -->
@@ -292,27 +301,6 @@
         document.getElementById('footer').innerHTML = html;
       })
       .catch(err => console.error("Footer failed to load:", err));
-  </script>
-
-  <!-- Multi-Domain GoatCounter Tracker -->
-  <script>
-    if (!window.__jpGoatLoaded) {
-      window.__jpGoatLoaded = true;
-      window.goatcounter = {
-        no_onload: true,
-        path: function(p) { return window.location.hostname.replace(/^www\./, '') + p; }
-      };
-      var gcScript = document.createElement('script');
-      gcScript.setAttribute('data-goatcounter', 'https://jamiespages.goatcounter.com/count');
-      gcScript.async = true;
-      gcScript.src = '//gc.zgo.at/count.js';
-      gcScript.onload = function() {
-        if (window.goatcounter && window.goatcounter.count) {
-          window.goatcounter.count();
-        }
-      };
-      document.body.appendChild(gcScript);
-    }
   </script>
 
 </body>
