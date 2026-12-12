@@ -1,47 +1,103 @@
+<!-- https://giggle-factory.com/standup/comedians/eddie_griffin.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Eddie Griffin — Stand-Up Comedy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Eddie Griffin stand-up comedy, videos, biography, fun facts, and tour information.">
+  <meta charset="UTF-8">
+  <title>Eddie Griffin | Stand-Up Comedians | Giggle Factory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Eddie Griffin stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, 2026-2027 tour dates, fun facts, and comedy highlights.">
+  <meta name="keywords" content="Eddie Griffin, Eddie Griffin comedian, Eddie Griffin stand-up, Eddie Griffin tour dates 2026 2027, Malcolm & Eddie, Undercover Brother, comedy clips">
+  <link rel="canonical" href="https://giggle-factory.com/standup/comedians/eddie_griffin.html">
 
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Eddie Griffin | Stand-Up Comedians | Giggle Factory">
+  <meta property="og:description" content="Eddie Griffin stand-up comedy profile featuring biography, stand-up clip, 2026-2027 tour dates, and comedy highlights.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://giggle-factory.com/standup/comedians/eddie_griffin.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Eddie Griffin",
+    "description": "Stand-up comedian, actor, and writer known for Malcolm & Eddie, film roles including Undercover Brother, stand-up specials, and live club and theater tours.",
+    "url": "https://giggle-factory.com/standup/comedians/eddie_griffin.html",
+    "sameAs": [
+      "https://eddiegriffin.org/",
+      "https://www.youtube.com/@EddieGriffinTV",
+      "https://www.facebook.com/EddieGriffinOfficial",
+      "https://x.com/EddieGriffinCom",
+      "https://www.instagram.com/eddiegriffin/",
+      "https://www.tiktok.com/@eddiegriffincomedy"
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
-
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
-
-
-  <!-- SIDEBAR (FETCHED FROM ONE FILE) -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <!-- SIDEBAR -->
+  <div id="sidebar" class="gf-sidebar"></div>
 
   <script>
     fetch("https://giggle-factory.com/laughs/sidebar.html")
-      .then(response => response.text())
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
+      })
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
       .catch(error => console.error("Error loading sidebar:", error));
   </script>
 
-
-
-
-
-
+  <!-- PAGE CONTENT -->
+  <div class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
@@ -50,247 +106,226 @@
       </a>
     </div>
 
-
-
-
-
-<!-- BLUE TITLE BOX -->
-<div style="
-    max-width:900px;
-    margin:40px auto;
-    padding:20px;
-    background:#e8f3ff;
-    border-radius:12px;
-    border:2px solid #0096FF;
-    box-shadow:
+    <!-- BLUE TITLE BOX -->
+    <div style="
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+      background:#e8f3ff;
+      border-radius:12px;
+      border:2px solid #0096FF;
+      box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
         0 0 140px #0096FF;
-">
-    <p style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
-              font-family:'Times New Roman', Times, serif;
-              font-style:italic;font-weight:bold;">
+    ">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Eddie Griffin
-    </p>
-</div>
+      </h1>
+    </div>
 
-
-<!-- FEATURED VIDEO -->
-<div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-    <iframe 
-        width="100%"
-        height="500"
+    <!-- FEATURED VIDEO -->
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/iFkeOZL41B8?si=5yolmttmXgGXeytU"
         title="Eddie Griffin Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
-    </iframe>
-</div>
+        allowfullscreen>
+      </iframe>
+    </div>
 
+    <!-- BACK TO LIST BUTTON -->
+    <div style="text-align:center;margin:30px 0;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
+        &larr; Back to Comedians List
+      </a>
+    </div>
 
+    <!-- TWO COLUMN WRAPPER -->
+    <div style="
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      max-width:900px;
+      margin:0 auto 40px;
+      padding:0 15px;
+    ">
 
-<div style="text-align:center;margin:30px 0;">
-    <a href="https://wepaythefreight.com/standup/standup.html"
-       style="display:inline-block;padding:12px 22px;background:#0096FF;
-              color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
-              text-decoration:none;box-shadow:0 0 12px #0096FF;">
-        ← Back to Comedians List
-    </a>
-</div>
-
-
-
-
-<!-- TWO COLUMN WRAPPER -->
-<div style="
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
-    max-width:900px;
-    margin:0 auto 40px;
-">
-
-    <!-- LEFT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- LEFT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Biography
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Biography
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Eddie Griffin is an American comedian, actor, and writer known for his fearless delivery, sharp social commentary, and explosive stage presence. Rising to fame in the 1990s, Griffin became a standout voice in comedy with his bold takes on culture, politics, and everyday life.
-                <br><br>
-                He starred in the hit sitcom <em>Malcolm & Eddie</em>, delivered iconic performances in films like <em>Undercover Brother</em> and <em>Deuce Bigalow</em>, and released multiple acclaimed stand‑up specials. His raw, unapologetic style has earned him a loyal global fanbase.
-                <br><br>
-                With decades of experience and a reputation as one of the most dynamic performers in comedy, Griffin continues to tour and create new material that pushes boundaries and keeps audiences laughing.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Eddie Griffin is an American comedian, actor, and writer known for his energetic delivery, social commentary, and stage presence. Rising in the 1990s, Griffin became a prominent voice in stand-up with material covering pop culture, relationships, and everyday life.
+            <br><br>
+            He starred in the sitcom <em>Malcolm &amp; Eddie</em>, appeared in films such as <em>Undercover Brother</em> and <em>Deuce Bigalow</em>, and released multiple stand-up specials.
+            <br><br>
+            With decades of touring and live sets, Griffin remains a regular headliner across clubs and theaters.
+          </p>
         </div>
-
 
         <!-- TOUR INFO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Tour Info
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Tour Info
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Official Page:
-                <a href="https://eddiegriffin.org/" target="_blank" style="color:#0096FF;">
-                    eddiegriffin.org
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Official Page:
+            <a href="https://eddiegriffin.org/" target="_blank" style="color:#0096FF;">
+              eddiegriffin.org
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Eddie Griffin tours across the U.S. with a high‑energy, no‑filter stand‑up show.  
-                Here are rewritten highlights based on his publicly listed schedule:
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Eddie Griffin has live stand-up dates scheduled through the end of 2026 and into early 2027:
+          </p>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>June — Las Vegas, NV</li>
-                <li>July — Detroit, MI</li>
-                <li>August — Atlanta, GA</li>
-                <li>September — Dallas, TX</li>
-                <li>October — Phoenix, AZ</li>
-                <li>November — New York, NY</li>
-                <li>December — Los Angeles, CA</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Dec 12–13, 2026 — Phoenix, AZ (Stand Up Live)</li>
+            <li>Dec 18–20, 2026 — Spokane, WA (Spokane Comedy Club)</li>
+            <li>Dec 26–27, 2026 — Orlando, FL (Funny Bone Orlando)</li>
+            <li>Dec 31, 2026 — New York, NY (Carolines)</li>
+            <li>Jan 8–10, 2027 — Pittsburgh, PA (Pittsburgh Improv)</li>
+          </ul>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                For exact venues, times, and newly added shows, visit his official website.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            For exact showtimes, newly added dates, and tickets, visit his official website.
+          </p>
         </div>
 
-    </div>
+      </div>
 
-
-    <!-- RIGHT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- RIGHT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Fun Facts
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Fun Facts
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Starred in the sitcom <em>Malcolm & Eddie</em>.</li>
-                <li>Known for his fearless, high‑energy delivery.</li>
-                <li>Starred in <em>Undercover Brother</em> and <em>Deuce Bigalow</em>.</li>
-                <li>Released multiple acclaimed stand‑up specials.</li>
-                <li>Often blends social commentary with outrageous humor.</li>
-                <li>Has been performing stand‑up for over 30 years.</li>
-                <li>Massive online following across platforms.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Co-starred in the sitcom <em>Malcolm &amp; Eddie</em>.</li>
+            <li>Known for high-energy stage delivery and crowd interaction.</li>
+            <li>Appeared in comedies including <em>Undercover Brother</em> and <em>Deuce Bigalow</em>.</li>
+            <li>Released multiple stand-up specials and concert recordings.</li>
+            <li>Blends social observations with punchlines and physicality.</li>
+            <li>Has performed stand-up comedy for over three decades.</li>
+            <li>Maintains an active following across YouTube and social channels.</li>
+          </ul>
         </div>
-
-
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
-                    border:2px solid:#0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Social Links
-            </h3>
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Social Links
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Website: <a href="https://eddiegriffin.org/" target="_blank" style="color:#0096FF;">
-                    eddiegriffin.org
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Website: <a href="https://eddiegriffin.org/" target="_blank" style="color:#0096FF;">
+              eddiegriffin.org
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                YouTube: <a href="https://www.youtube.com/@EddieGriffinTV" target="_blank" style="color:#0096FF;">
-                    @EddieGriffinTV
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            YouTube: <a href="https://www.youtube.com/@EddieGriffinTV" target="_blank" style="color:#0096FF;">
+              @EddieGriffinTV
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Facebook: <a href="https://www.facebook.com/EddieGriffinOfficial" target="_blank" style="color:#0096FF;">
-                    facebook.com/EddieGriffinOfficial
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Facebook: <a href="https://www.facebook.com/EddieGriffinOfficial" target="_blank" style="color:#0096FF;">
+              facebook.com/EddieGriffinOfficial
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                X (Twitter): <a href="https://x.com/EddieGriffinCom" target="_blank" style="color:#0096FF;">
-                    @EddieGriffinCom
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            X (Twitter): <a href="https://x.com/EddieGriffinCom" target="_blank" style="color:#0096FF;">
+              @EddieGriffinCom
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Instagram: <a href="https://www.instagram.com/eddiegriffin/" target="_blank" style="color:#0096FF;">
-                    @eddiegriffin
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Instagram: <a href="https://www.instagram.com/eddiegriffin/" target="_blank" style="color:#0096FF;">
+              @eddiegriffin
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                TikTok: <a href="https://www.tiktok.com/@eddiegriffincomedy" target="_blank" style="color:#0096FF;">
-                    @eddiegriffincomedy
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            TikTok: <a href="https://www.tiktok.com/@eddiegriffincomedy" target="_blank" style="color:#0096FF;">
+              @eddiegriffincomedy
+            </a>
+          </p>
         </div>
 
+      </div>
+
+    </div> <!-- END TWO COLUMN WRAPPER -->
+
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Eddie Griffin Stand-Up &amp; Highlights</h2>
+
+      <p>
+        This page highlights searches for <strong>Eddie Griffin comedian</strong>,
+        <strong>Eddie Griffin stand-up</strong>, <strong>Eddie Griffin Undercover Brother</strong>,
+        <strong>Eddie Griffin tour dates 2027</strong>, and <strong>Eddie Griffin comedy clips</strong>.
+      </p>
+
+      <p>
+        Fans looking for <strong>Eddie Griffin jokes</strong>,
+        <strong>Malcolm &amp; Eddie</strong>, <strong>Eddie Griffin specials</strong>,
+        and <strong>Eddie Griffin full sets</strong> can jump right to his featured clip, upcoming tour dates, and profile highlights above.
+      </p>
+
+      <p>
+        Long-tail keywords like <strong>Eddie Griffin tour</strong>,
+        <strong>Eddie Griffin social commentary</strong>, and <strong>Eddie Griffin live shows</strong>
+        help connect his stage sets with his film, television, and comedy clips.
+      </p>
     </div>
 
-</div> <!-- END TWO COLUMN WRAPPER -->
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 12, 2026
+    </div>
 
-
-
-<!-- SEO BLOCK -->
-<div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-            background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
-    <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Eddie Griffin SEO</h2>
-
-    <p>
-        This page is optimized for searches such as <strong>Eddie Griffin comedian</strong>,
-        <strong>Eddie Griffin stand-up</strong>, <strong>Eddie Griffin Undercover Brother</strong>,
-        <strong>Eddie Griffin Malcolm & Eddie</strong>, and <strong>Eddie Griffin comedy clips</strong>.
-    </p>
-
-    <p>
-        Fans looking for <strong>Eddie Griffin jokes</strong>, 
-        <strong>Eddie Griffin specials</strong>, <strong>Eddie Griffin interviews</strong>, 
-        and <strong>Eddie Griffin full sets</strong> will find everything they need here.
-    </p>
-
-    <p>
-        Long‑tail keywords like <strong>Eddie Griffin stand-up 2024</strong>, 
-        <strong>Eddie Griffin tour</strong>, 
-        <strong>Eddie Griffin raw comedy</strong>, 
-        and <strong>Eddie Griffin social commentary</strong> help improve discoverability across search engines.
-    </p>
-</div>
-<!-- TIMESTAMP -->
-<div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-    last updated: July 22, 2026 — 11:01 AM MDT
-</div>
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          document.getElementById('footer').innerHTML = html;
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
 
   </div>
-  
-<!-- FOOTER LOADER -->
-<footer id="footer"></footer>
-<script>
-  fetch("https://giggle-factory.com/footer.html") // Or "/footer.html" depending on where the file resides
-    .then(r => {
-      if (!r.ok) throw new Error("Footer file not found");
-      return r.text();
-    })
-    .then(html => {
-      document.getElementById('footer').innerHTML = html;
-    })
-    .catch(err => console.error("Error loading footer:", err));
-</script>
-
 
 </body>
 </html>
