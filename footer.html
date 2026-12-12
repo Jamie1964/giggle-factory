@@ -1,4 +1,4 @@
-<!-- UNIVERSAL FOOTER -->
+<!-- https://giggle-factory.com/footer.html -->
 <footer style="text-align: center; margin-top: 40px; padding-bottom: 30px;"> 
 
     <!-- JAMIESPAGES LOGO BANNER -->
@@ -18,10 +18,28 @@
     </div>
 
     <div style="color: #666; font-size: 12px; margin-top: 5px;">
-        Last update: August 31, 7:35 am
+        Last update: December 12, 2026 — 12:43 PM MST
     </div>
 
-    <!-- PAGE VIEW COUNTER -->
-    <div id="viewCounter" style="font-size: 18px; color: gold; margin-top: 10px;"></div>
+    <!-- Multi-Domain GoatCounter Tracker -->
+    <script>
+      if (!window.__jpGoatLoaded) {
+        window.__jpGoatLoaded = true;
+        window.goatcounter = {
+          no_onload: true,
+          path: function(p) { return window.location.hostname.replace(/^www\./, '') + p; }
+        };
+        var gcScript = document.createElement('script');
+        gcScript.setAttribute('data-goatcounter', 'https://jamiespages.goatcounter.com/count');
+        gcScript.async = true;
+        gcScript.src = '//gc.zgo.at/count.js';
+        gcScript.onload = function() {
+          if (window.goatcounter && window.goatcounter.count) {
+            window.goatcounter.count();
+          }
+        };
+        document.body.appendChild(gcScript);
+      }
+    </script>
 
 </footer>
