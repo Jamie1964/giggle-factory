@@ -1,6 +1,6 @@
-<!-- giggle-factory.com/homevideos/Dml0SmQ9WrA.html -->
 <!DOCTYPE html>
 <html lang="en">
+<!-- https://giggle-factory.com/homevideos/Dml0SmQ9WrA.html -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -210,6 +210,14 @@
         ul.fun-facts li {
             margin-bottom: 10px;
         }
+
+        .last-updated {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #555;
+            margin-top: 24px;
+            margin-bottom: 0;
+        }
     </style>
 </head>
 <body>
@@ -282,29 +290,20 @@
                     <li><strong>Camera Culture:</strong> With backyard security cameras and smartphones rolling everywhere, outdoor comedy is captured instantly.</li>
                 </ul>
             </div>
+
+            <p class="last-updated">Last updated: December 12, 2026</p>
         </article>
     </div>
 
     <!-- CONTAINER WHERE FOOTER.HTML WILL BE LOADED -->
     <div id="footer"></div>
 
-    <!-- SCRIPT TO FETCH FOOTER AND RUN LOCALSTORAGE COUNTER -->
+    <!-- SCRIPT TO FETCH SHARED FOOTER -->
     <script>
-      fetch('footer.html')
+      fetch('https://giggle-factory.com/footer.html')
         .then(r => r.text())
         .then(html => {
           document.getElementById('footer').innerHTML = html;
-
-          // NOW the footer exists — safe to run the counter
-          const domain = window.location.hostname.replace(/\./g, "_");
-          const page = window.location.pathname.replace(/\//g, "_") || "home";
-          const counterKey = "pv_" + domain + "_" + page;
-
-          let views = localStorage.getItem(counterKey);
-          views = views ? parseInt(views) + 1 : 1;
-          localStorage.setItem(counterKey, views);
-
-          document.getElementById("viewCounter").innerText = "Views: " + views;
         })
         .catch(err => console.error("Footer failed to load:", err));
     </script>
