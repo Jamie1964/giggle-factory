@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<!-- giggle-factory.com/dad/puns/index.html -->
+<!-- https://giggle-factory.com/dad/puns/index.html -->
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -181,13 +181,13 @@
 <body>
 
   <header>
-    <a href="/index.html" class="banner-container">
+    <a href="https://giggle-factory.com/index.html" class="banner-container">
       <img src="https://giggle-factory.com/images/giggle-factory-logo.jpg" alt="Giggle Factory Banner" />
     </a>
   </header>
 
   <div class="nav-container">
-    <a href="/dad/index.html" class="btn-back">&larr; Back to Dad Jokes Menu</a>
+    <a href="https://giggle-factory.com/dad/index.html" class="btn-back">&larr; Back to Dad Jokes Menu</a>
   </div>
 
   <main>
@@ -503,26 +503,33 @@
   </div>
 
   <script>
-    fetch('/footer.html')
+    fetch('https://giggle-factory.com/footer.html')
       .then(r => r.text())
       .then(html => {
         document.getElementById('footer').innerHTML = html;
-
-        // Run the local storage page counter
-        const domain = window.location.hostname.replace(/\./g, "_");
-        const page = window.location.pathname.replace(/\//g, "_") || "home";
-        const counterKey = "pv_" + domain + "_" + page;
-
-        let views = localStorage.getItem(counterKey);
-        views = views ? parseInt(views) + 1 : 1;
-        localStorage.setItem(counterKey, views);
-
-        const counterElement = document.getElementById("viewCounter");
-        if (counterElement) {
-            counterElement.innerText = "Views: " + views;
-        }
       })
       .catch(err => console.error("Footer failed to load:", err));
+  </script>
+
+  <!-- Multi-Domain GoatCounter Tracker -->
+  <script>
+    if (!window.__jpGoatLoaded) {
+      window.__jpGoatLoaded = true;
+      window.goatcounter = {
+        no_onload: true,
+        path: function(p) { return window.location.hostname.replace(/^www\./, '') + p; }
+      };
+      var gcScript = document.createElement('script');
+      gcScript.setAttribute('data-goatcounter', 'https://jamiespages.goatcounter.com/count');
+      gcScript.async = true;
+      gcScript.src = '//gc.zgo.at/count.js';
+      gcScript.onload = function() {
+        if (window.goatcounter && window.goatcounter.count) {
+          window.goatcounter.count();
+        }
+      };
+      document.body.appendChild(gcScript);
+    }
   </script>
 
 </body>
