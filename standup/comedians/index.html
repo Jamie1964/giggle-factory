@@ -1,7 +1,43 @@
+<!-- https://giggle-factory.com/standup/comedians/index.html -->
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta http-equiv="refresh" content="0; url=/laughs/standup/standup.html">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Redirecting to Stand-Up Comedy Directory | Giggle Factory</title>
+
+  <!-- SEO & Social Meta Tags -->
+  <meta name="description" content="Redirecting to the main Stand-Up Comedy Directory on Giggle Factory featuring stand-up comedians, comedian profiles, and comedy clips." />
+  <meta name="keywords" content="stand-up comedians, comedian profiles, stand-up comedy directory, comedy clips, giggle factory" />
+  <link rel="canonical" href="https://giggle-factory.com/standup/index.html" />
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Stand-Up Comedy Directory | Giggle Factory" />
+  <meta property="og:description" content="Browse comedian profiles, stand-up comedy clips, and comedy trivia in the Giggle Factory Stand-Up Comedy Directory." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://giggle-factory.com/standup/index.html" />
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.jpg" />
+
+  <!-- Immediate Refresh Redirect -->
+  <meta http-equiv="refresh" content="0; url=https://giggle-factory.com/standup/index.html" />
+  <script>
+    window.location.replace("https://giggle-factory.com/standup/index.html");
+  </script>
 </head>
-<body></body>
+<body>
+  <p>Redirecting to the <a href="https://giggle-factory.com/standup/index.html">Stand-Up Comedy Directory</a> for stand-up comedians and comedian profiles...</p>
+  <p>Last updated: December 12, 2026</p>
+
+  <!-- Dynamic Footer Anchor -->
+  <div id="footer"></div>
+
+  <script>
+    fetch('https://giggle-factory.com/footer.html')
+      .then(r => r.text())
+      .then(html => {
+        document.getElementById('footer').innerHTML = html;
+      })
+      .catch(err => console.error("Footer failed to load:", err));
+  </script>
+</body>
 </html>
