@@ -233,4 +233,58 @@
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
             TikTok: <a href="https://www.tiktok.com/@thealisiddiq" target="_blank" style="color:#0096FF;">
-              tiktok.com/@thealisidd
+              tiktok.com/@thealisiddiq
+            </a>
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Ali Siddiq Stand-Up &amp; Highlights</h2>
+
+      <p>
+        This page highlights searches for <strong>Ali Siddiq comedian</strong>,
+        <strong>Ali Siddiq stand-up</strong>, <strong>Ali Siddiq Custom Fit Tour</strong>,
+        <strong>Ali Siddiq prison stories</strong>, and <strong>Ali Siddiq comedy clips</strong>.
+      </p>
+
+      <p>
+        Fans looking for <strong>Ali Siddiq jokes</strong>,
+        <strong>Ali Siddiq specials</strong>, <strong>Ali Siddiq interviews</strong>,
+        and <strong>Ali Siddiq full sets</strong> can jump right to his featured clip, upcoming tour stops, and background notes above.
+      </p>
+
+      <p>
+        Storytelling comedy fans searching for <strong>Ali Siddiq storytelling comedy</strong>,
+        <strong>Ali Siddiq tour dates</strong>, and <strong>Ali Siddiq viral stories</strong> will find his official links and profile overview right on this page.
+      </p>
+    </div>
+
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 12, 2026
+    </div>
+
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          document.getElementById('footer').innerHTML = html;
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
+
+  </div>
+
+</body>
+</html>
