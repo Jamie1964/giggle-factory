@@ -1,298 +1,336 @@
+<!-- https://giggle-factory.com/standup/comedians/phil_wang.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Phil Wang — Stand-Up Comedy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Phil Wang stand-up comedy, videos, biography, fun facts, and tour information.">
+  <meta charset="UTF-8">
+  <title>Phil Wang | Stand-Up Comedians | Giggle Factory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Phil Wang stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, tour info, fun facts, and comedy highlights.">
+  <meta name="keywords" content="Phil Wang, Phil Wang comedian, Phil Wang stand-up, Phil Wang tour, Taskmaster, comedy clips">
+  <link rel="canonical" href="https://giggle-factory.com/standup/comedians/phil_wang.html">
 
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Phil Wang | Stand-Up Comedians | Giggle Factory">
+  <meta property="og:description" content="Phil Wang stand-up comedy profile featuring biography, stand-up clip, tour info, and comedy highlights.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://giggle-factory.com/standup/comedians/phil_wang.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Phil Wang",
+    "description": "Stand-up comedian, writer, and television panelist known for deadpan humor, comedy specials, and international live tours.",
+    "url": "https://giggle-factory.com/standup/comedians/phil_wang.html",
+    "sameAs": [
+      "https://www.philwang.co.uk/",
+      "https://www.youtube.com/@philwang",
+      "https://www.facebook.com/PhilWangComedian",
+      "https://x.com/PhilNWang",
+      "https://www.instagram.com/wangpix/",
+      "https://www.tiktok.com/@phily_wang"
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+      box-sizing: border-box;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
-
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
-
-
-
-  <!-- SIDEBAR (FETCHED FROM ONE FILE) -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <!-- SIDEBAR -->
+  <aside id="sidebar" class="gf-sidebar" aria-label="Comedians Sidebar"></aside>
 
   <script>
-    fetch("https://giggle-factory.com/laughs/sidebar.html")
-      .then(response => response.text())
+    fetch("https://giggle-factory.com/standup/sidebar.html")
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
+      })
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
-      .catch(error => console.error("Error loading sidebar:", error));
+      .catch(error => {
+        console.error("Error loading sidebar:", error);
+        const sb = document.getElementById("sidebar");
+        if (sb && !sb.innerHTML.trim()) {
+          sb.innerHTML = '<p style="color:#0096FF;font-size:14px;"><a href="https://giggle-factory.com/standup/index.html" style="color:#0096FF;">Browse Comedians</a></p>';
+        }
+      });
   </script>
 
-
-
-
-
-
+  <!-- PAGE CONTENT -->
+  <main class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
       <a href="https://giggle-factory.com/">
-        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
+        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" width="900" height="160" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
       </a>
     </div>
 
-
-
-
-<!-- BLUE TITLE BOX -->
-<div style="
-    max-width:900px;
-    margin:40px auto;
-    padding:20px;
-    background:#e8f3ff;
-    border-radius:12px;
-    border:2px solid #0096FF;
-    box-shadow:
+    <!-- BLUE TITLE BOX -->
+    <div style="
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+      background:#e8f3ff;
+      border-radius:12px;
+      border:2px solid #0096FF;
+      box-sizing:border-box;
+      box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
         0 0 140px #0096FF;
-">
-    <p style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
-              font-family:'Times New Roman', Times, serif;
-              font-style:italic;font-weight:bold;">
+    ">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Phil Wang
-    </p>
-</div>
+      </h1>
+    </div>
 
-
-<!-- FEATURED VIDEO -->
-<div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-    <iframe 
-        width="100%"
-        height="500"
+    <!-- FEATURED VIDEO -->
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/-fs4LgKzz1g?si=gHypyNDiMuT-BC0m"
         title="Phil Wang Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
-    </iframe>
-</div>
+        allowfullscreen>
+      </iframe>
+    </div>
 
+    <!-- BACK TO LIST BUTTON -->
+    <div style="text-align:center;margin:30px 0;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
+        &larr; Back to Comedians List
+      </a>
+    </div>
 
+    <!-- TWO COLUMN WRAPPER -->
+    <div style="
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      max-width:900px;
+      margin:0 auto 40px;
+      padding:0 15px;
+    ">
 
-<div style="text-align:center;margin:30px 0;">
-    <a href="https://wepaythefreight.com/standup/standup.html"
-       style="display:inline-block;padding:12px 22px;background:#0096FF;
-              color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
-              text-decoration:none;box-shadow:0 0 12px #0096FF;">
-        ← Back to Comedians List
-    </a>
-</div>
-
-
-
-
-<!-- TWO COLUMN WRAPPER -->
-<div style="
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
-    max-width:900px;
-    margin:0 auto 40px;
-">
-
-    <!-- LEFT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- LEFT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Biography
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Biography
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Phil Wang is a British-Malaysian stand‑up comedian known for his sharp writing, intellectual humor, and uniquely charming blend of cultural commentary and absurdity. His comedy often explores identity, heritage, relationships, and the quirks of modern life.
-                <br><br>
-                Wang has released acclaimed specials, including <em>Philly Philly Wang Wang</em> on Netflix, and is a regular on major UK panel shows such as <em>Taskmaster</em>, <em>Live at the Apollo</em>, and <em>Would I Lie to You?</em>
-                <br><br>
-                With a growing international fanbase and a reputation as one of the smartest voices in modern stand‑up, Phil Wang continues to tour globally and release new work across platforms.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Phil Wang is a stand-up comedian, writer, and television panelist known for deadpan delivery, cultural observations, and comedy specials including <em>Philly Philly Wang Wang</em>.
+            <br><br>
+            Alongside stand-up sets and touring, he has appeared on television panel shows and authored writing projects.
+            <br><br>
+            He continues to perform live comedy shows and share stand-up clips and updates.
+          </p>
         </div>
-
 
         <!-- TOUR INFO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Tour Info
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Tour Info
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Official Page:
-                <a href="https://www.philwang.co.uk/" target="_blank" style="color:#0096FF;">
-                    philwang.co.uk
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Official Page:
+            <a href="https://www.philwang.co.uk/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              philwang.co.uk
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Phil Wang tours internationally with a clever, thoughtful, joke‑dense stand‑up show.  
-                Here are rewritten highlights based on his publicly listed schedule:
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Check his official website for current live tour dates, venues, and ticket information.
+          </p>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>June — London, UK</li>
-                <li>July — Manchester, UK</li>
-                <li>August — Edinburgh, Scotland</li>
-                <li>September — Toronto, Canada</li>
-                <li>October — New York, NY</li>
-                <li>November — Los Angeles, CA</li>
-                <li>December — Melbourne, Australia</li>
-            </ul>
-
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                For exact venues, times, and newly added shows, visit his official website.
-            </p>
+          <p style="color:#888;font-size:13px;font-style:italic;">
+            (Tour dates update periodically — verify venues and times on his official site.)
+          </p>
         </div>
 
-    </div>
+      </div>
 
-
-    <!-- RIGHT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- RIGHT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Fun Facts
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Fun Facts
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Star of Netflix’s <em>Philly Philly Wang Wang</em>.</li>
-                <li>Fan favorite on <em>Taskmaster</em>.</li>
-                <li>Known for clever, intellectual humor.</li>
-                <li>British-Malaysian heritage influences his comedy.</li>
-                <li>Massive online following for his stand‑up clips.</li>
-                <li>Author of the memoir <em>Side Splitter</em>.</li>
-                <li>Over 15 years of stand‑up experience.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Released the comedy special <em>Philly Philly Wang Wang</em>.</li>
+            <li>Known for deadpan delivery and observational humor.</li>
+            <li>Has appeared on major television panel shows and comedy lineups.</li>
+            <li>Authored the book <em>Side Splitter</em>.</li>
+            <li>Has performed stand-up comedy for over fifteen years.</li>
+          </ul>
         </div>
-
-
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
-                    border:2px solid:#0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Social Links
-            </h3>
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Social Links
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Website: <a href="https://www.philwang.co.uk/" target="_blank" style="color:#0096FF;">
-                    philwang.co.uk
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Website: <a href="https://www.philwang.co.uk/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              philwang.co.uk
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                YouTube: <a href="https://www.youtube.com/@philwang" target="_blank" style="color:#0096FF;">
-                    @philwang
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            YouTube: <a href="https://www.youtube.com/@philwang" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              @philwang
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Facebook: <a href="https://www.facebook.com/PhilWangComedian" target="_blank" style="color:#0096FF;">
-                    facebook.com/PhilWangComedian
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Facebook: <a href="https://www.facebook.com/PhilWangComedian" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              facebook.com/PhilWangComedian
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                X (Twitter): <a href="https://x.com/PhilNWang" target="_blank" style="color:#0096FF;">
-                    @PhilNWang
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            X (Twitter): <a href="https://x.com/PhilNWang" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              @PhilNWang
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Instagram: <a href="https://www.instagram.com/wangpix/" target="_blank" style="color:#0096FF;">
-                    @wangpix
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Instagram: <a href="https://www.instagram.com/wangpix/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              @wangpix
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                TikTok: <a href="https://www.tiktok.com/@phily_wang" target="_blank" style="color:#0096FF;">
-                    @phily_wang
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            TikTok: <a href="https://www.tiktok.com/@phily_wang" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              @phily_wang
+            </a>
+          </p>
         </div>
 
+      </div>
+
+    </div> <!-- END TWO COLUMN WRAPPER -->
+
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;box-sizing:border-box;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Phil Wang Stand-Up &amp; Highlights</h2>
+
+      <p>
+        This page highlights searches for <strong>Phil Wang comedian</strong>,
+        <strong>Phil Wang stand-up</strong>, <strong>Phil Wang specials</strong>,
+        <strong>Phil Wang tour dates</strong>, and <strong>Phil Wang comedy clips</strong>.
+      </p>
+
+      <p>
+        Fans looking for <strong>Phil Wang jokes</strong>,
+        <strong>Phil Wang interviews</strong>, <strong>Phil Wang full sets</strong>,
+        and <strong>Phil Wang live shows</strong> can jump right to his featured clip, tour info, and profile highlights above.
+      </p>
+
+      <p>
+        Long-tail keywords like <strong>Phil Wang tour</strong>,
+        <strong>Phil Wang comedy clips</strong>, and <strong>Phil Wang live shows</strong>
+        help connect his stage sets with his specials and clips.
+      </p>
     </div>
 
-</div> <!-- END TWO COLUMN WRAPPER -->
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 13, 2026 — 12:51 AM MST
+    </div>
 
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          const container = document.getElementById('footer');
+          container.innerHTML = html;
+          container.querySelectorAll('script').forEach(oldScript => {
+            const s = document.createElement('script');
+            Array.from(oldScript.attributes).forEach(attr => s.setAttribute(attr.name, attr.value));
+            s.textContent = oldScript.textContent;
+            document.body.appendChild(s);
+          });
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
 
-
-<!-- SEO BLOCK -->
-<div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-            background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
-    <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Phil Wang SEO</h2>
-
-    <p>
-        This page is optimized for searches such as <strong>Phil Wang comedian</strong>,
-        <strong>Phil Wang stand-up</strong>, <strong>Phil Wang Taskmaster</strong>,
-        <strong>Phil Wang Netflix</strong>, and <strong>Phil Wang comedy clips</strong>.
-    </p>
-
-    <p>
-        Fans looking for <strong>Phil Wang jokes</strong>, 
-        <strong>Phil Wang specials</strong>, <strong>Phil Wang interviews</strong>, 
-        and <strong>Phil Wang full sets</strong> will find everything they need here.
-    </p>
-
-    <p>
-        Long‑tail keywords like <strong>Phil Wang stand-up 2024</strong>, 
-        <strong>Phil Wang tour</strong>, 
-        <strong>Phil Wang British comedy</strong>, 
-        and <strong>Phil Wang cultural humor</strong> help improve discoverability across search engines.
-    </p>
-</div>
-
-<!-- TIMESTAMP -->
-<div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-    last updated: July 22, 2026 — 1:01 PM MDT
-</div>
-
-  </div>
-  
-<!-- FOOTER LOADER -->
-<footer id="footer"></footer>
-<script>
-  fetch("https://giggle-factory.com/footer.html") // Or "/footer.html" depending on where the file resides
-    .then(r => {
-      if (!r.ok) throw new Error("Footer file not found");
-      return r.text();
-    })
-    .then(html => {
-      document.getElementById('footer').innerHTML = html;
-    })
-    .catch(err => console.error("Error loading footer:", err));
-</script>
-
+  </main>
 
 </body>
 </html>
-
