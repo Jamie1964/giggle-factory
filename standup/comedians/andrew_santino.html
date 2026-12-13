@@ -5,16 +5,15 @@
   <meta charset="UTF-8">
   <title>Andrew Santino | Stand-Up Comedians | Giggle Factory</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Andrew Santino stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, 2027 tour dates, fun facts, and comedy highlights.">
-  <meta name="keywords" content="Andrew Santino, Andrew Santino comedian, Andrew Santino stand-up, Andrew Santino tour dates 2027, Whiskey Ginger, Bad Friends, Andrew Santino comedy clips, STEPDADS tour">
+  <meta name="description" content="Andrew Santino stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, tour info, fun facts, and comedy highlights.">
   <link rel="canonical" href="https://giggle-factory.com/standup/comedians/andrew_santino.html">
 
   <!-- Open Graph Meta Tags -->
   <meta property="og:title" content="Andrew Santino | Stand-Up Comedians | Giggle Factory">
-  <meta property="og:description" content="Andrew Santino stand-up comedy profile featuring biography, stand-up clip, 2027 tour dates, and comedy highlights.">
+  <meta property="og:description" content="Andrew Santino stand-up comedy profile featuring biography, stand-up clip, tour info, and comedy highlights.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://giggle-factory.com/standup/comedians/andrew_santino.html">
-  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.jpg">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
 
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
@@ -22,7 +21,7 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Andrew Santino",
-    "description": "Stand-up comedian, actor, and podcaster known for Whiskey Ginger, Bad Friends, Dave, and live comedy tours.",
+    "description": "Stand-up comedian, actor, and podcaster known for stand-up specials, Whiskey Ginger, Bad Friends, television roles including Dave, and live tours.",
     "url": "https://giggle-factory.com/standup/comedians/andrew_santino.html",
     "sameAs": [
       "https://www.andrewsantino.com/",
@@ -36,41 +35,80 @@
   </script>
 
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+      box-sizing: border-box;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
   <!-- SIDEBAR -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e0f2fe;
-    color:#1e3a8a;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <aside id="sidebar" class="gf-sidebar" aria-label="Comedians Sidebar"></aside>
 
   <script>
     fetch("https://giggle-factory.com/standup/sidebar.html")
-      .then(r => {
-        if (!r.ok) throw new Error("Sidebar file not found");
-        return r.text();
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
       })
-      .then(html => document.getElementById("sidebar").innerHTML = html)
-      .catch(err => console.error("Error loading sidebar:", err));
+      .then(data => {
+        document.getElementById("sidebar").innerHTML = data;
+      })
+      .catch(error => {
+        console.error("Error loading sidebar:", error);
+        const sb = document.getElementById("sidebar");
+        if (sb && !sb.innerHTML.trim()) {
+          sb.innerHTML = '<p style="color:#0096FF;font-size:14px;"><a href="https://giggle-factory.com/standup/index.html" style="color:#0096FF;">Browse Comedians</a></p>';
+        }
+      });
   </script>
 
   <!-- PAGE CONTENT -->
-  <div style="margin-left:260px;">
+  <main class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
       <a href="https://giggle-factory.com/">
-        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
+        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" width="900" height="160" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
       </a>
     </div>
 
@@ -82,22 +120,39 @@
       background:#e8f3ff;
       border-radius:12px;
       border:2px solid #0096FF;
-      box-shadow: 0 0 40px #0096FF, 0 0 80px #0096FF, 0 0 140px #0096FF;
+      box-sizing:border-box;
+      box-shadow:
+        0 0 40px #0096FF,
+        0 0 80px #0096FF,
+        0 0 140px #0096FF;
     ">
-      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center; font-family:'Times New Roman', Times, serif; font-style:italic;font-weight:bold;margin:0;">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Andrew Santino
       </h1>
     </div>
 
     <!-- FEATURED VIDEO -->
-    <div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-      <iframe width="100%" height="500" src="https://www.youtube.com/embed/LOFvDCflKig" title="Andrew Santino Stand-Up" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
+        src="https://www.youtube.com/embed/LOFvDCflKig"
+        title="Andrew Santino Stand-Up"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
       </iframe>
     </div>
 
     <!-- BACK TO LIST BUTTON -->
     <div style="text-align:center;margin:30px 0;">
-      <a href="https://giggle-factory.com/standup/index.html" style="display:inline-block;padding:12px 22px;background:#0096FF; color:#fff;font-size:20px;font-weight:bold;border-radius:8px; text-decoration:none;box-shadow:0 0 12px #0096FF;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
         &larr; Back to Comedians List
       </a>
     </div>
@@ -110,23 +165,30 @@
       flex-wrap:wrap;
       max-width:900px;
       margin:0 auto 40px;
+      padding:0 15px;
     ">
 
       <!-- LEFT COLUMN -->
-      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px; border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Biography
           </h2>
+
           <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-            Andrew Santino is an American stand-up comedian, actor, and podcaster known for his roles in <em>Dave</em>, <em>I'm Dying Up Here</em>, and his hit podcasts <em>Whiskey Ginger</em> and <em>Bad Friends</em> with Bobby Lee.
+            Andrew Santino is an American stand-up comedian, actor, and podcaster known for high-energy stand-up comedy, <em>Whiskey Ginger</em>, <em>Bad Friends</em>, and television roles including <em>Dave</em>.
+            <br><br>
+            He has released stand-up specials and tours live stand-up dates as well as co-headlining comedy shows.
+            <br><br>
+            His stage sets pair rapid-fire storytelling and crowd banter with sharp observational humor.
           </p>
         </div>
 
         <!-- TOUR INFO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Tour Info
@@ -134,92 +196,80 @@
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
             Official Tour Page:
-            <a href="https://www.andrewsantino.com/" target="_blank" style="color:#0096FF;">
+            <a href="https://www.andrewsantino.com/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               andrewsantino.com
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-            Andrew Santino has live stand-up dates and co-headlining <em>STEPDADS</em> shows with Adam Ray scheduled in 2027. Upcoming listed stops include:
+            Check his official website for upcoming live tour dates, venues, and ticket information.
           </p>
 
-          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-            <li>Feb 5–6, 2027 — Brookfield, WI (Milwaukee Improv)</li>
-            <li>Feb 19–20, 2027 — West Palm Beach, FL (Palm Beach Improv)</li>
-            <li>Feb 26–27, 2027 — Miami, FL (Miami Improv)</li>
-            <li>Mar 12–13, 2027 — Columbus, OH (Funny Bone Comedy Club)</li>
-            <li>Mar 27, 2027 — Las Vegas, NV (The Chelsea at The Cosmopolitan)</li>
-            <li>Apr 2, 2027 — Boston, MA (MGM Music Hall at Fenway — <em>STEPDADS</em>)</li>
-            <li>Apr 3, 2027 — Washington, DC (The Anthem — <em>STEPDADS</em>)</li>
-            <li>May 21, 2027 — Grand Prairie, TX (Texas Trust CU Theatre — <em>STEPDADS</em>)</li>
-            <li>May 22, 2027 — Sugar Land, TX (Smart Financial Centre — <em>STEPDADS</em>)</li>
-            <li>Jun 4, 2027 — Atlanta, GA (Fox Theatre — <em>STEPDADS</em>)</li>
-            <li>Jun 5, 2027 — Denver, CO (Bellco Theatre — <em>STEPDADS</em>)</li>
-            <li>Jun 18, 2027 — Bend, OR (Hayden Homes Amphitheater — <em>STEPDADS</em>)</li>
-            <li>Jun 19, 2027 — Seattle, WA (Paramount Theatre — <em>STEPDADS</em>)</li>
-          </ul>
-
-          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-            For exact showtimes, newly added dates, and tickets, check his official website.
+          <p style="color:#888;font-size:13px;font-style:italic;">
+            (Tour dates update periodically — verify venues and times on his official site.)
           </p>
         </div>
 
       </div>
 
       <!-- RIGHT COLUMN -->
-      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px; border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Fun Facts
           </h2>
+
           <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-            <li>Co-hosts the popular comedy podcast <em>Bad Friends</em> alongside Bobby Lee.</li>
-            <li>Played Mike in the acclaimed FX series <em>Dave</em> created by Lil Dicky.</li>
-            <li>Filmed his special <em>Homefield Advantage</em> in his hometown of Chicago.</li>
+            <li>Hosts <em>Whiskey Ginger</em> and co-hosts <em>Bad Friends</em>.</li>
+            <li>Known for stand-up specials and acting roles including <em>Dave</em>.</li>
+            <li>Tours live comedy shows across comedy clubs, theaters, and arenas.</li>
+            <li>Blends fast-paced storytelling, crowd work, and podcast banter.</li>
+            <li>Shares stand-up clips, podcast episodes, and tour dates online.</li>
           </ul>
         </div>
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Social Links
           </h2>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Website: <a href="https://www.andrewsantino.com/" target="_blank" style="color:#0096FF;">
+            Website: <a href="https://www.andrewsantino.com/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               andrewsantino.com
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            YouTube: <a href="https://www.youtube.com/@AndrewSantinoWhiskeyGinger" target="_blank" style="color:#0096FF;">
+            YouTube: <a href="https://www.youtube.com/@AndrewSantinoWhiskeyGinger" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               @AndrewSantinoWhiskeyGinger
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Facebook: <a href="https://www.facebook.com/profile.php?id=61563856742539" target="_blank" style="color:#0096FF;">
+            Facebook: <a href="https://www.facebook.com/profile.php?id=61563856742539" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               facebook.com/andrew.santino
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            X (Twitter): <a href="https://x.com/search?q=andrew%20santino" target="_blank" style="color:#0096FF;">
+            X (Twitter): <a href="https://x.com/search?q=andrew%20santino" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               X Search: Andrew Santino
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Instagram: <a href="https://www.instagram.com/cheetosantino/" target="_blank" style="color:#0096FF;">
+            Instagram: <a href="https://www.instagram.com/cheetosantino/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               @cheetosantino
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            TikTok: <a href="https://www.tiktok.com/@cheetosantino" target="_blank" style="color:#0096FF;">
+            TikTok: <a href="https://www.tiktok.com/@cheetosantino" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               @cheetosantino
             </a>
           </p>
@@ -227,34 +277,25 @@
 
       </div>
 
-    </div>
+    </div> <!-- END TWO COLUMN WRAPPER -->
 
     <!-- SEO BLOCK -->
     <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;box-sizing:border-box;">
       <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Andrew Santino Stand-Up &amp; Highlights</h2>
 
       <p>
-        This page highlights searches for <strong>Andrew Santino comedian</strong>,
-        <strong>Andrew Santino stand-up</strong>, <strong>Andrew Santino Whiskey Ginger</strong>,
-        <strong>Andrew Santino Bad Friends</strong>, and <strong>Andrew Santino comedy clips</strong>.
+        Explore Andrew Santino stand-up clips, tour info, and comedy highlights covering his stage sets, podcasts, and television roles.
       </p>
 
       <p>
-        Fans looking for <strong>Andrew Santino jokes</strong>,
-        <strong>Andrew Santino specials</strong>, <strong>Andrew Santino interviews</strong>,
-        and <strong>Andrew Santino full sets</strong> can jump right to his featured clip, upcoming tour stops, and background notes above.
-      </p>
-
-      <p>
-        Podcast and stand-up fans searching for <strong>Andrew Santino Dave</strong>,
-        <strong>Andrew Santino tour dates 2027</strong>, and <strong>Andrew Santino podcast</strong> episodes will find his official links and profile overview right on this page.
+        Visitors looking for his comedy routines, live tour updates, or official links can use the featured clip, links, and profile cards on this page.
       </p>
     </div>
 
     <!-- TIMESTAMP -->
     <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-      Last updated: December 12, 2026 — 6:00 PM MST
+      Last updated: December 13, 2026 — 1:56 AM MST
     </div>
 
     <!-- FOOTER LOADER -->
@@ -278,7 +319,7 @@
         .catch(err => console.error("Error loading footer:", err));
     </script>
 
-  </div>
+  </main>
 
 </body>
 </html>
