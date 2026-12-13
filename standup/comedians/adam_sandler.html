@@ -5,16 +5,15 @@
   <meta charset="UTF-8">
   <title>Adam Sandler | Stand-Up Comedians | Giggle Factory</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Stand-up comedy profile for Adam Sandler on Giggle Factory, featuring biography, stand-up clip, tour info, fun facts, and comedy highlights.">
-  <meta name="keywords" content="Adam Sandler, Adam Sandler comedian, Adam Sandler stand-up, Adam Sandler SNL, Adam Sandler tour dates, Adam Sandler comedy clips, Adam Sandler jokes, Adam Sandler Netflix specials">
+  <meta name="description" content="Adam Sandler stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, tour info, fun facts, and comedy highlights.">
   <link rel="canonical" href="https://giggle-factory.com/standup/comedians/adam_sandler.html">
 
   <!-- Open Graph Meta Tags -->
   <meta property="og:title" content="Adam Sandler | Stand-Up Comedians | Giggle Factory">
-  <meta property="og:description" content="Stand-up comedy profile for Adam Sandler featuring biography, stand-up clip, tour info, and comedy highlights.">
+  <meta property="og:description" content="Adam Sandler stand-up comedy profile featuring biography, stand-up clip, tour info, and comedy highlights.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://giggle-factory.com/standup/comedians/adam_sandler.html">
-  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.jpg">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
 
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
@@ -22,7 +21,7 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Adam Sandler",
-    "description": "American comedian, actor, writer, and musician known for energetic stand-up comedy, characters, and hit comedy films.",
+    "description": "American comedian, actor, writer, and musician known for stand-up comedy, comedy music, Saturday Night Live, and hit comedy films.",
     "url": "https://giggle-factory.com/standup/comedians/adam_sandler.html",
     "sameAs": [
       "https://facebook.com/Sandler",
@@ -34,41 +33,80 @@
   </script>
 
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+      box-sizing: border-box;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
   <!-- SIDEBAR -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e0f2fe;
-    color:#1e3a8a;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <aside id="sidebar" class="gf-sidebar" aria-label="Comedians Sidebar"></aside>
 
   <script>
     fetch("https://giggle-factory.com/standup/sidebar.html")
-      .then(r => {
-        if (!r.ok) throw new Error("Sidebar file not found");
-        return r.text();
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
       })
-      .then(html => document.getElementById("sidebar").innerHTML = html)
-      .catch(err => console.error("Error loading sidebar:", err));
+      .then(data => {
+        document.getElementById("sidebar").innerHTML = data;
+      })
+      .catch(error => {
+        console.error("Error loading sidebar:", error);
+        const sb = document.getElementById("sidebar");
+        if (sb && !sb.innerHTML.trim()) {
+          sb.innerHTML = '<p style="color:#0096FF;font-size:14px;"><a href="https://giggle-factory.com/standup/index.html" style="color:#0096FF;">Browse Comedians</a></p>';
+        }
+      });
   </script>
 
   <!-- PAGE CONTENT -->
-  <div style="margin-left:260px;">
+  <main class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
       <a href="https://giggle-factory.com/">
-        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
+        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" width="900" height="160" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
       </a>
     </div>
 
@@ -80,22 +118,39 @@
       background:#e8f3ff;
       border-radius:12px;
       border:2px solid #0096FF;
-      box-shadow: 0 0 40px #0096FF, 0 0 80px #0096FF, 0 0 140px #0096FF;
+      box-sizing:border-box;
+      box-shadow:
+        0 0 40px #0096FF,
+        0 0 80px #0096FF,
+        0 0 140px #0096FF;
     ">
-      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center; font-family:'Times New Roman', Times, serif; font-style:italic;font-weight:bold;margin:0;">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Adam Sandler
       </h1>
     </div>
 
     <!-- FEATURED VIDEO -->
-    <div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-      <iframe width="100%" height="500" src="https://www.youtube.com/embed/TUpF4GG44uU?si=s1bJRVMU_AIPDuOS" title="Adam Sandler Stand-Up" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
+        src="https://www.youtube.com/embed/TUpF4GG44uU?si=s1bJRVMU_AIPDuOS"
+        title="Adam Sandler Stand-Up"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
       </iframe>
     </div>
 
     <!-- BACK TO LIST BUTTON -->
     <div style="text-align:center;margin:30px 0;">
-      <a href="https://giggle-factory.com/standup/index.html" style="display:inline-block;padding:12px 22px;background:#0096FF; color:#fff;font-size:20px;font-weight:bold;border-radius:8px; text-decoration:none;box-shadow:0 0 12px #0096FF;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
         &larr; Back to Comedians List
       </a>
     </div>
@@ -108,94 +163,111 @@
       flex-wrap:wrap;
       max-width:900px;
       margin:0 auto 40px;
+      padding:0 15px;
     ">
 
       <!-- LEFT COLUMN -->
-      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px; border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Biography
           </h2>
+
           <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-            Adam Sandler is an American comedian, actor, writer, and musician known for his energetic stand-up, unforgettable characters, and a long career of hit comedy films. From his early days on <em>Saturday Night Live</em> to blockbuster movies and Netflix specials, Sandler remains one of the most recognizable and influential comedic entertainers of his generation.
+            Adam Sandler is an American comedian, actor, writer, and musician known for energetic stand-up routines, novelty comedy songs, and memorable characters.
+            <br><br>
+            After rising to prominence on <em>Saturday Night Live</em> and releasing stand-up albums and specials, he starred in comedy films including <em>Billy Madison</em> and <em>Happy Gilmore</em> while continuing to perform live comedy shows.
+            <br><br>
+            His stage sets blend musical bits, character voices, and high-energy crowd interaction.
           </p>
         </div>
 
         <!-- TOUR INFO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px; border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-            Tour Information
+            Tour Info
           </h2>
+
           <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-            No full 2026–2027 stand-up tour schedule is currently posted publicly following his arena run; check official ticket and venue listings for any newly announced shows.
+            Check official live event and venue listings for any newly announced stand-up or comedy dates.
           </p>
+
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Official Tour Search:
-            <a href="https://www.google.com/search?q=Adam+Sandler+Official+Site" target="_blank" style="color:#0096FF;">
+            Official Search:
+            <a href="https://www.google.com/search?q=Adam+Sandler+Official+Site" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               Google: Adam Sandler Official Site
             </a>
+          </p>
+
+          <p style="color:#888;font-size:13px;font-style:italic;">
+            (Tour dates update periodically — verify venues and times through official listings.)
           </p>
         </div>
 
       </div>
 
       <!-- RIGHT COLUMN -->
-      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px; border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Fun Facts
           </h2>
+
           <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-            <li>Joined <em>SNL</em> in 1990 and became a breakout star.</li>
-            <li>Known for iconic comedy films like <em>Happy Gilmore</em> and <em>Billy Madison</em>.</li>
-            <li>Has released multiple comedy music albums.</li>
-            <li>Runs his own production company, Happy Madison Productions.</li>
-            <li>Still performs stand-up and tours internationally.</li>
+            <li>Performed stand-up and comedy songs before joining <em>Saturday Night Live</em>.</li>
+            <li>Released comedy albums and stand-up specials alongside film and television roles.</li>
+            <li>Starred in comedy films including <em>Billy Madison</em> and <em>Happy Gilmore</em>.</li>
+            <li>Known for musical bits, character voices, and live stage shows.</li>
+            <li>Shares comedy clips, tour announcements, and updates online.</li>
           </ul>
         </div>
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px; border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Social Links
           </h2>
+
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Website (Search):
-            <a href="https://www.google.com/search?q=Adam+Sandler" target="_blank" style="color:#0096FF;">
+            Website (Search): <a href="https://www.google.com/search?q=Adam+Sandler" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               Google Search: Adam Sandler
             </a>
           </p>
+
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            YouTube:
-            <a href="https://www.youtube.com/results?search_query=Adam+Sandler" target="_blank" style="color:#0096FF;">
+            YouTube: <a href="https://www.youtube.com/results?search_query=Adam+Sandler" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               YouTube Search: Adam Sandler
             </a>
           </p>
+
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Facebook:
-            <a href="https://facebook.com/Sandler" target="_blank" style="color:#0096FF;">
+            Facebook: <a href="https://facebook.com/Sandler" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               facebook.com/Sandler
             </a>
           </p>
+
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            X (Twitter):
-            <a href="https://x.com/AdamSandler" target="_blank" style="color:#0096FF;">
+            X (Twitter): <a href="https://x.com/AdamSandler" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               x.com/AdamSandler
             </a>
           </p>
+
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Instagram:
-            <a href="https://instagram.com/adamsandler" target="_blank" style="color:#0096FF;">
+            Instagram: <a href="https://instagram.com/adamsandler" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               instagram.com/adamsandler
             </a>
           </p>
+
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            TikTok:
-            <a href="https://tiktok.com/@adamsandler__official" target="_blank" style="color:#0096FF;">
+            TikTok: <a href="https://tiktok.com/@adamsandler__official" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               tiktok.com/@adamsandler__official
             </a>
           </p>
@@ -203,35 +275,25 @@
 
       </div>
 
-    </div>
+    </div> <!-- END TWO COLUMN WRAPPER -->
 
     <!-- SEO BLOCK -->
     <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;box-sizing:border-box;">
       <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Adam Sandler Stand-Up &amp; Highlights</h2>
 
       <p>
-        This page highlights searches for <strong>Adam Sandler comedian</strong>,
-        <strong>Adam Sandler stand-up</strong>, <strong>Adam Sandler SNL</strong>,
-        <strong>Adam Sandler tour dates</strong>, and <strong>Adam Sandler comedy clips</strong>.
+        Explore Adam Sandler stand-up clips, comedy highlights, and live show info covering his musical bits, stand-up sets, and screen comedy.
       </p>
 
       <p>
-        Fans exploring <strong>Adam Sandler jokes</strong>,
-        <strong>Adam Sandler interviews</strong>, <strong>Adam Sandler full sets</strong>,
-        and <strong>Adam Sandler Netflix specials</strong> can jump straight to his video clip, tour notes, and quick facts above.
-      </p>
-
-      <p>
-        Classic favorites like <strong>Adam Sandler Happy Gilmore</strong>,
-        <strong>Adam Sandler Billy Madison</strong>, <strong>Adam Sandler stand-up</strong> sets,
-        and <strong>Adam Sandler comedy songs</strong> are all part of what makes his stage and screen run memorable.
+        Visitors looking for his comedy routines, live updates, or official social links can use the featured clip, links, and profile cards on this page.
       </p>
     </div>
 
     <!-- TIMESTAMP -->
     <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-      Last updated: December 12, 2026 — 5:55 PM MST
+      Last updated: December 13, 2026 — 1:51 AM MST
     </div>
 
     <!-- FOOTER LOADER -->
@@ -255,7 +317,7 @@
         .catch(err => console.error("Error loading footer:", err));
     </script>
 
-  </div>
+  </main>
 
 </body>
 </html>
