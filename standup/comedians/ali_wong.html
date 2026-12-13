@@ -5,16 +5,15 @@
   <meta charset="UTF-8">
   <title>Ali Wong | Stand-Up Comedians | Giggle Factory</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Ali Wong stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, 2026-2027 tour dates, fun facts, and comedy highlights.">
-  <meta name="keywords" content="Ali Wong, Ali Wong comedian, Ali Wong stand-up, Ali Wong tour dates 2026 2027, Ali Wong Netflix, Ali Wong Baby Cobra, Ali Wong Hard Knock Wife, Ali Wong Beef">
+  <meta name="description" content="Ali Wong stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, tour info, fun facts, and comedy highlights.">
   <link rel="canonical" href="https://giggle-factory.com/standup/comedians/ali_wong.html">
 
   <!-- Open Graph Meta Tags -->
   <meta property="og:title" content="Ali Wong | Stand-Up Comedians | Giggle Factory">
-  <meta property="og:description" content="Ali Wong stand-up comedy profile featuring biography, stand-up clip, 2026-2027 tour dates, and comedy highlights.">
+  <meta property="og:description" content="Ali Wong stand-up comedy profile featuring biography, stand-up clip, tour info, and comedy highlights.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://giggle-factory.com/standup/comedians/ali_wong.html">
-  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.jpg">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
 
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
@@ -22,7 +21,7 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Ali Wong",
-    "description": "Stand-up comedian, actress, and writer known for Netflix comedy specials including Baby Cobra, Hard Knock Wife, and Don Wong, as well as Beef.",
+    "description": "Stand-up comedian, actress, and writer known for stand-up specials including Baby Cobra, Hard Knock Wife, and Don Wong, television roles including Beef, and live tours.",
     "url": "https://giggle-factory.com/standup/comedians/ali_wong.html",
     "sameAs": [
       "https://www.aliwong.com/",
@@ -35,41 +34,80 @@
   </script>
 
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+      box-sizing: border-box;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
   <!-- SIDEBAR -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e0f2fe;
-    color:#1e3a8a;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <aside id="sidebar" class="gf-sidebar" aria-label="Comedians Sidebar"></aside>
 
   <script>
     fetch("https://giggle-factory.com/standup/sidebar.html")
-      .then(r => {
-        if (!r.ok) throw new Error("Sidebar file not found");
-        return r.text();
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
       })
-      .then(html => document.getElementById("sidebar").innerHTML = html)
-      .catch(err => console.error("Error loading sidebar:", err));
+      .then(data => {
+        document.getElementById("sidebar").innerHTML = data;
+      })
+      .catch(error => {
+        console.error("Error loading sidebar:", error);
+        const sb = document.getElementById("sidebar");
+        if (sb && !sb.innerHTML.trim()) {
+          sb.innerHTML = '<p style="color:#0096FF;font-size:14px;"><a href="https://giggle-factory.com/standup/index.html" style="color:#0096FF;">Browse Comedians</a></p>';
+        }
+      });
   </script>
 
   <!-- PAGE CONTENT -->
-  <div style="margin-left:260px;">
+  <main class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
       <a href="https://giggle-factory.com/">
-        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
+        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" width="900" height="160" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
       </a>
     </div>
 
@@ -81,22 +119,39 @@
       background:#e8f3ff;
       border-radius:12px;
       border:2px solid #0096FF;
-      box-shadow: 0 0 40px #0096FF, 0 0 80px #0096FF, 0 0 140px #0096FF;
+      box-sizing:border-box;
+      box-shadow:
+        0 0 40px #0096FF,
+        0 0 80px #0096FF,
+        0 0 140px #0096FF;
     ">
-      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center; font-family:'Times New Roman', Times, serif; font-style:italic;font-weight:bold;margin:0;">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Ali Wong
       </h1>
     </div>
 
     <!-- FEATURED VIDEO -->
-    <div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-      <iframe width="100%" height="500" src="https://www.youtube.com/embed/nSVv42sQOMA" title="Ali Wong Stand-Up" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
+        src="https://www.youtube.com/embed/nSVv42sQOMA"
+        title="Ali Wong Stand-Up"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
       </iframe>
     </div>
 
     <!-- BACK TO LIST BUTTON -->
     <div style="text-align:center;margin:30px 0;">
-      <a href="https://giggle-factory.com/standup/index.html" style="display:inline-block;padding:12px 22px;background:#0096FF; color:#fff;font-size:20px;font-weight:bold;border-radius:8px; text-decoration:none;box-shadow:0 0 12px #0096FF;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
         &larr; Back to Comedians List
       </a>
     </div>
@@ -109,23 +164,30 @@
       flex-wrap:wrap;
       max-width:900px;
       margin:0 auto 40px;
+      padding:0 15px;
     ">
 
       <!-- LEFT COLUMN -->
-      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px; border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Biography
           </h2>
+
           <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-            Ali Wong is an American stand-up comedian, actress, and writer known for her breakout Netflix stand-up specials <em>Baby Cobra</em>, <em>Hard Knock Wife</em>, and <em>Don Wong</em>, as well as her starring role in the award-winning series <em>Beef</em>.
+            Ali Wong is an American stand-up comedian, actress, and writer known for unapologetic stand-up specials including <em>Baby Cobra</em>, <em>Hard Knock Wife</em>, and <em>Don Wong</em>, as well as television roles including <em>Beef</em>.
+            <br><br>
+            Her stand-up routines blend candid observations on relationships, family life, and cultural expectations with bold punchlines and expressive stage delivery.
+            <br><br>
+            She tours live stand-up dates across theaters and international stages.
           </p>
         </div>
 
         <!-- TOUR INFO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Tour Info
@@ -133,130 +195,106 @@
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
             Official Tour Page:
-            <a href="https://www.aliwong.com/" target="_blank" style="color:#0096FF;">
+            <a href="https://www.aliwong.com/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               aliwong.com
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-            Ali Wong has live comedy dates scheduled across North America and overseas. Upcoming listed dates include:
+            Check her official website for upcoming live tour dates, venues, and ticket information.
           </p>
 
-          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-            <li>Dec 18–26, 2026 — San Francisco, CA (The Masonic)</li>
-            <li>Jan 15–17, 2027 — San Diego, CA (San Diego Civic Theatre)</li>
-            <li>Jan 23, 2027 — Long Beach, CA (Long Beach Terrace Theater)</li>
-            <li>Feb 11, 2027 — Nashville, TN (Ryman Auditorium)</li>
-            <li>Feb 12–13, 2027 — Durham, NC (Durham Performing Arts Center)</li>
-            <li>Feb 27, 2027 — Santa Barbara, CA (Arlington Theatre)</li>
-            <li>Mar 19–20, 2027 — Chicago, IL (The Chicago Theatre)</li>
-            <li>Mar 23, 2027 — Grand Rapids, MI (DeVos Performance Hall)</li>
-            <li>Mar 25, 2027 — Detroit, MI (The Fillmore Detroit)</li>
-            <li>Mar 26, 2027 — Cleveland, OH (Playhouse Square)</li>
-            <li>Mar 27, 2027 — Pittsburgh, PA (Citizens Live at The Wylie)</li>
-            <li>Mar 31–Apr 3, 2027 — Toronto, ON (Meridian Hall)</li>
-            <li>Apr 30–May 1, 2027 — Las Vegas, NV (Encore Theater at Wynn Las Vegas)</li>
-            <li>May 15, 2027 — Philadelphia, PA (The Met Philadelphia)</li>
-            <li>Jun 13–29, 2027 — Auckland, NZ &amp; Australia (Melbourne, Sydney, Brisbane, Perth)</li>
-          </ul>
-
-          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-            For exact showtimes, newly added dates, and tickets, visit her official website.
+          <p style="color:#888;font-size:13px;font-style:italic;">
+            (Tour dates update periodically — verify venues and times on her official site.)
           </p>
         </div>
 
       </div>
 
       <!-- RIGHT COLUMN -->
-      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px; border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Fun Facts
           </h2>
+
           <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-            <li>Filmed two of her hit stand-up specials while heavily pregnant.</li>
-            <li>Won Emmy and Golden Globe awards for her lead performance in <em>Beef</em>.</li>
-            <li>Wrote for the popular sitcom <em>Fresh Off the Boat</em>.</li>
+            <li>Released stand-up specials including <em>Baby Cobra</em>, <em>Hard Knock Wife</em>, and <em>Don Wong</em>.</li>
+            <li>Known for candid, high-energy stand-up routines and sharp comedic timing.</li>
+            <li>Has worked across stand-up comedy, television writing, and acting, including <em>Beef</em>.</li>
+            <li>Tours live comedy shows across North American and international venues.</li>
+            <li>Shares stand-up clips, specials, and tour announcements online.</li>
           </ul>
         </div>
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Social Links
           </h2>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Website: <a href="https://www.aliwong.com/" target="_blank" style="color:#0096FF;">
+            Website: <a href="https://www.aliwong.com/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               aliwong.com
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            YouTube: <a href="https://www.youtube.com/results?search_query=ali+wong" target="_blank" style="color:#0096FF;">
+            YouTube: <a href="https://www.youtube.com/results?search_query=ali+wong" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               YouTube Search: Ali Wong
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Facebook: <a href="https://www.facebook.com/aliwong" target="_blank" style="color:#0096FF;">
+            Facebook: <a href="https://www.facebook.com/aliwong" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               facebook.com/aliwong
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            X (Twitter): <a href="https://x.com/aliwong" target="_blank" style="color:#0096FF;">
+            X (Twitter): <a href="https://x.com/aliwong" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               @aliwong
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Instagram: <a href="https://www.instagram.com/aliwong/" target="_blank" style="color:#0096FF;">
-              instagram.com/aliwong
+            Instagram: <a href="https://www.instagram.com/aliwong/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              @aliwong
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            TikTok: <a href="https://www.tiktok.com/@aliwongfan" target="_blank" style="color:#0096FF;">
-              tiktok.com/@aliwongfan
+            TikTok: <a href="https://www.tiktok.com/@aliwongfan" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              @aliwongfan
             </a>
           </p>
         </div>
 
       </div>
 
-    </div>
+    </div> <!-- END TWO COLUMN WRAPPER -->
 
     <!-- SEO BLOCK -->
     <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;box-sizing:border-box;">
       <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Ali Wong Stand-Up &amp; Highlights</h2>
 
       <p>
-        This page highlights searches for <strong>Ali Wong comedian</strong>,
-        <strong>Ali Wong stand-up</strong>, <strong>Ali Wong Netflix</strong>,
-        <strong>Ali Wong Baby Cobra</strong>, and <strong>Ali Wong comedy clips</strong>.
+        Explore Ali Wong stand-up clips, tour info, and comedy highlights covering her specials, stage sets, and screen appearances.
       </p>
 
       <p>
-        Fans looking for <strong>Ali Wong jokes</strong>,
-        <strong>Ali Wong specials</strong>, <strong>Ali Wong interviews</strong>,
-        and <strong>Ali Wong full sets</strong> can jump straight to her featured clip, upcoming tour schedule, and profile highlights above.
-      </p>
-
-      <p>
-        Popular favorites like <strong>Ali Wong Hard Knock Wife</strong>,
-        <strong>Ali Wong Don Wong</strong>, <strong>Ali Wong Beef</strong>,
-        and <strong>Ali Wong tour dates</strong> connect her stand-up career with her stage and screen work.
+        Visitors looking for her comedy routines, live tour updates, or official links can use the featured clip, links, and profile cards on this page.
       </p>
     </div>
 
     <!-- TIMESTAMP -->
     <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-      Last updated: December 12, 2026 — 5:59 PM MST
+      Last updated: December 13, 2026 — 1:54 AM MST
     </div>
 
     <!-- FOOTER LOADER -->
@@ -280,7 +318,7 @@
         .catch(err => console.error("Error loading footer:", err));
     </script>
 
-  </div>
+  </main>
 
 </body>
 </html>
