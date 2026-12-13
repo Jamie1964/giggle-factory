@@ -1,47 +1,103 @@
+<!-- https://giggle-factory.com/standup/comedians/matt_rife.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Matt Rife — Stand-Up Comedy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Matt Rife stand-up comedy, videos, biography, fun facts, and tour dates.">
+  <meta charset="UTF-8">
+  <title>Matt Rife | Stand-Up Comedians | Giggle Factory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Matt Rife stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, tour dates, fun facts, and comedy highlights.">
+  <meta name="keywords" content="Matt Rife, Matt Rife comedian, Matt Rife stand-up, Matt Rife crowd work, Matt Rife tour, comedy clips">
+  <link rel="canonical" href="https://giggle-factory.com/standup/comedians/matt_rife.html">
 
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Matt Rife | Stand-Up Comedians | Giggle Factory">
+  <meta property="og:description" content="Matt Rife stand-up comedy profile featuring biography, stand-up clip, tour info, and comedy highlights.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://giggle-factory.com/standup/comedians/matt_rife.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Matt Rife",
+    "description": "American stand-up comedian and actor known for crowd work, improvisation, comedy specials, and live tours.",
+    "url": "https://giggle-factory.com/standup/comedians/matt_rife.html",
+    "sameAs": [
+      "https://mattrifeofficial.com/",
+      "https://www.youtube.com/@MattRifeComedy",
+      "https://www.facebook.com/ItsMattRife",
+      "https://x.com/mattrife",
+      "https://www.instagram.com/mattrife/",
+      "https://www.tiktok.com/@matt_rife"
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
-
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
-
-
-  <!-- SIDEBAR (FETCHED FROM ONE FILE) -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <!-- SIDEBAR -->
+  <div id="sidebar" class="gf-sidebar"></div>
 
   <script>
-    fetch("https://giggle-factory.com/laughs/sidebar.html")
-      .then(response => response.text())
+    fetch("https://giggle-factory.com/standup/sidebar.html")
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
+      })
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
       .catch(error => console.error("Error loading sidebar:", error));
   </script>
 
-
-
-
-
-
+  <!-- PAGE CONTENT -->
+  <div class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
@@ -50,243 +106,223 @@
       </a>
     </div>
 
-
-
-
-
-
-
-<!-- BLUE TITLE BOX -->
-<div style="
-    max-width:900px;
-    margin:40px auto;
-    padding:20px;
-    background:#e8f3ff;
-    border-radius:12px;
-    border:2px solid #0096FF;
-    box-shadow:
+    <!-- BLUE TITLE BOX -->
+    <div style="
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+      background:#e8f3ff;
+      border-radius:12px;
+      border:2px solid #0096FF;
+      box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
         0 0 140px #0096FF;
-">
-    <p style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
-              font-family:'Times New Roman', Times, serif;
-              font-style:italic;font-weight:bold;">
+    ">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Matt Rife
-    </p>
-</div>
+      </h1>
+    </div>
 
-
-<!-- FEATURED VIDEO -->
-<div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-    <iframe 
-        width="100%"
-        height="500"
+    <!-- FEATURED VIDEO -->
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/Dh-_J1b_OLY?si=YewMSVyO5C9LfrEv"
         title="Matt Rife Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
-    </iframe>
-</div>
+        allowfullscreen>
+      </iframe>
+    </div>
 
+    <!-- BACK TO LIST BUTTON -->
+    <div style="text-align:center;margin:30px 0;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
+        &larr; Back to Comedians List
+      </a>
+    </div>
 
+    <!-- TWO COLUMN WRAPPER -->
+    <div style="
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      max-width:900px;
+      margin:0 auto 40px;
+      padding:0 15px;
+    ">
 
-
-<div style="text-align:center;margin:30px 0;">
-    <a href="https://wepaythefreight.com/standup/standup.html"
-       style="display:inline-block;padding:12px 22px;background:#0096FF;
-              color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
-              text-decoration:none;box-shadow:0 0 12px #0096FF;">
-        ← Back to Comedians List
-    </a>
-</div>
-
-
-
-
-
-
-
-
-<!-- TWO COLUMN WRAPPER -->
-<div style="
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
-    max-width:900px;
-    margin:0 auto 40px;
-">
-
-    <!-- LEFT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- LEFT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Biography
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Biography
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Matt Rife is an American stand‑up comedian and actor known for his high‑energy crowd work, 
-                sharp improvisation, and viral comedy clips. His explosive rise on social media has made him 
-                one of the most in‑demand touring comedians in the world, selling out theaters and arenas 
-                across multiple continents.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Matt Rife is an American stand-up comedian and actor known for crowd work, quick improvisation, and short-form comedy clips.
+            <br><br>
+            His live shows and social media clips have reached wide audiences across theaters, arenas, and streaming specials.
+            <br><br>
+            He continues to tour live dates and share stand-up clips and routines online.
+          </p>
         </div>
 
-
-        <!-- TOUR DATES CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <!-- TOUR INFO CARD -->
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Tour Dates
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Tour Info
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Official Tour Page:
-                <a href="https://mattrifeofficial.com/" target="_blank" style="color:#0096FF;">
-                    mattrifeofficial.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Official Tour Page:
+            <a href="https://mattrifeofficial.com/" target="_blank" style="color:#0096FF;">
+              mattrifeofficial.com
+            </a>
+          </p>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Los Angeles, CA — July 18</li>
-                <li>Chicago, IL — August 2</li>
-                <li>Toronto, ON — August 16</li>
-                <li>London, UK — September 5</li>
-                <li>Sydney, AUS — September 22</li>
-            </ul>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Check his official tour page for upcoming live dates, venues, and ticket information.
+          </p>
 
-            <p style="color:#888;font-size:13px;font-style:italic;">
-                (Dates subject to change — check official site for updates.)
-            </p>
+          <p style="color:#888;font-size:13px;font-style:italic;">
+            (Tour dates are updated periodically — verify venues and times on his official site.)
+          </p>
         </div>
 
-    </div>
+      </div>
 
-
-    <!-- RIGHT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- RIGHT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Fun Facts
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Fun Facts
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Gained massive popularity through viral TikTok and YouTube clips.</li>
-                <li>Known for fearless crowd work and lightning‑fast comebacks.</li>
-                <li>Released multiple stand‑up specials including <em>Natural Selection</em>.</li>
-                <li>Started performing stand‑up at age 15.</li>
-                <li>Has a global fanbase spanning millions across social media.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Built a large online audience through TikTok, Reels, and YouTube clips.</li>
+            <li>Known for audience interaction and quick crowd-work riffs.</li>
+            <li>Has released stand-up specials including <em>Natural Selection</em>.</li>
+            <li>Began performing stand-up in his teens.</li>
+            <li>Tours theaters and arenas across multiple countries.</li>
+          </ul>
         </div>
-
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
-                    border:2px solid:#0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Social Links
-            </h3>
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Social Links
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Website: <a href="https://mattrifeofficial.com/" target="_blank" style="color:#0096FF;">
-                    mattrifeofficial.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Website: <a href="https://mattrifeofficial.com/" target="_blank" style="color:#0096FF;">
+              mattrifeofficial.com
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                YouTube: <a href="https://www.youtube.com/@MattRifeComedy" target="_blank" style="color:#0096FF;">
-                    youtube.com/@MattRifeComedy
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            YouTube: <a href="https://www.youtube.com/@MattRifeComedy" target="_blank" style="color:#0096FF;">
+              @MattRifeComedy
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Facebook: <a href="https://www.facebook.com/ItsMattRife" target="_blank" style="color:#0096FF;">
-                    facebook.com/ItsMattRife
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Facebook: <a href="https://www.facebook.com/ItsMattRife" target="_blank" style="color:#0096FF;">
+              facebook.com/ItsMattRife
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                X (Twitter): <a href="https://x.com/mattrife" target="_blank" style="color:#0096FF;">
-                    x.com/mattrife
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            X (Twitter): <a href="https://x.com/mattrife" target="_blank" style="color:#0096FF;">
+              @mattrife
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Instagram: <a href="https://www.instagram.com/mattrife/" target="_blank" style="color:#0096FF;">
-                    instagram.com/mattrife
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Instagram: <a href="https://www.instagram.com/mattrife/" target="_blank" style="color:#0096FF;">
+              @mattrife
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                TikTok: <a href="https://www.tiktok.com/@matt_rife" target="_blank" style="color:#0096FF;">
-                    tiktok.com/@matt_rife
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            TikTok: <a href="https://www.tiktok.com/@matt_rife" target="_blank" style="color:#0096FF;">
+              @matt_rife
+            </a>
+          </p>
         </div>
 
-    </div>
+      </div>
 
-</div> <!-- END TWO COLUMN WRAPPER -->
+    </div> <!-- END TWO COLUMN WRAPPER -->
 
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Matt Rife Stand-Up &amp; Highlights</h2>
 
-<!-- SEO BLOCK -->
-<div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-            background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
-    <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Matt Rife SEO</h2>
-
-    <p>
-        This page is optimized for searches such as <strong>Matt Rife comedian</strong>,
+      <p>
+        This page highlights searches for <strong>Matt Rife comedian</strong>,
         <strong>Matt Rife stand-up</strong>, <strong>Matt Rife crowd work</strong>,
         <strong>Matt Rife tour dates</strong>, and <strong>Matt Rife comedy clips</strong>.
-    </p>
+      </p>
 
-    <p>
-        Fans looking for <strong>Matt Rife viral videos</strong>, 
-        <strong>Matt Rife TikTok clips</strong>, <strong>Matt Rife specials</strong>, 
-        and <strong>Matt Rife live shows</strong> will find everything they need here.
-    </p>
+      <p>
+        Fans looking for <strong>Matt Rife jokes</strong>,
+        <strong>Matt Rife specials</strong>, <strong>Matt Rife interviews</strong>,
+        and <strong>Matt Rife live shows</strong> can jump right to his featured clip, tour info, and profile highlights above.
+      </p>
 
-    <p>
-        Long‑tail keywords like <strong>Matt Rife jokes</strong>, 
-        <strong>Matt Rife Natural Selection</strong>, <strong>Matt Rife crowd interactions</strong>, 
-        and <strong>Matt Rife stand-up full set</strong> help improve discoverability across search engines.
-    </p>
-</div>
+      <p>
+        Long-tail keywords like <strong>Matt Rife tour</strong>,
+        <strong>Matt Rife crowd interactions</strong>, and <strong>Matt Rife stand-up clips</strong>
+        help connect his stage sets with his specials and clips.
+      </p>
+    </div>
 
-<!-- TIMESTAMP -->
-<div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-    last updated: July 22, 2026 — 1:01 PM MDT
-</div>
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 13, 2026 — 12:25 AM MST
+    </div>
+
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          const container = document.getElementById('footer');
+          container.innerHTML = html;
+          container.querySelectorAll('script').forEach(oldScript => {
+            const s = document.createElement('script');
+            Array.from(oldScript.attributes).forEach(attr => s.setAttribute(attr.name, attr.value));
+            s.textContent = oldScript.textContent;
+            document.body.appendChild(s);
+          });
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
 
   </div>
-  
-<!-- FOOTER LOADER -->
-<footer id="footer"></footer>
-<script>
-  fetch("https://giggle-factory.com/footer.html") // Or "/footer.html" depending on where the file resides
-    .then(r => {
-      if (!r.ok) throw new Error("Footer file not found");
-      return r.text();
-    })
-    .then(html => {
-      document.getElementById('footer').innerHTML = html;
-    })
-    .catch(err => console.error("Error loading footer:", err));
-</script>
-
 
 </body>
 </html>
-
