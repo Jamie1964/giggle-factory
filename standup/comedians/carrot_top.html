@@ -5,16 +5,15 @@
   <meta charset="UTF-8">
   <title>Carrot Top | Stand-Up Comedians | Giggle Factory</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Carrot Top stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, Las Vegas residency and tour info, fun facts, and comedy highlights.">
-  <meta name="keywords" content="Carrot Top, Carrot Top comedian, Carrot Top stand-up, Carrot Top Las Vegas, Luxor, prop comedy, 2027 tour, comedy clips">
+  <meta name="description" content="Carrot Top stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, tour info, fun facts, and comedy highlights.">
   <link rel="canonical" href="https://giggle-factory.com/standup/comedians/carrot_top.html">
 
   <!-- Open Graph Meta Tags -->
   <meta property="og:title" content="Carrot Top | Stand-Up Comedians | Giggle Factory">
-  <meta property="og:description" content="Carrot Top stand-up comedy profile featuring biography, stand-up clip, Las Vegas residency info, and comedy highlights.">
+  <meta property="og:description" content="Carrot Top stand-up comedy profile featuring biography, stand-up clip, tour info, and comedy highlights.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://giggle-factory.com/standup/comedians/carrot_top.html">
-  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.jpg">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
 
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
@@ -36,23 +35,54 @@
   </script>
 
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+      box-sizing: border-box;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
   <!-- SIDEBAR -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <aside id="sidebar" class="gf-sidebar" aria-label="Comedians Sidebar"></aside>
 
   <script>
     fetch("https://giggle-factory.com/standup/sidebar.html")
@@ -63,16 +93,22 @@
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
-      .catch(error => console.error("Error loading sidebar:", error));
+      .catch(error => {
+        console.error("Error loading sidebar:", error);
+        const sb = document.getElementById("sidebar");
+        if (sb && !sb.innerHTML.trim()) {
+          sb.innerHTML = '<p style="color:#0096FF;font-size:14px;"><a href="https://giggle-factory.com/standup/index.html" style="color:#0096FF;">Browse Comedians</a></p>';
+        }
+      });
   </script>
 
   <!-- PAGE CONTENT -->
-  <div style="margin-left:260px;">
+  <main class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
       <a href="https://giggle-factory.com/">
-        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
+        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" width="900" height="160" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
       </a>
     </div>
 
@@ -84,6 +120,7 @@
       background:#e8f3ff;
       border-radius:12px;
       border:2px solid #0096FF;
+      box-sizing:border-box;
       box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
@@ -97,17 +134,16 @@
     </div>
 
     <!-- FEATURED VIDEO -->
-    <div style="max-width:900px;margin:0 auto 40px;text-align:center;">
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
       <iframe
-        width="100%"
-        height="500"
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/EGV6A1J8sfY?si=3q61WChsGqwkpngS"
         title="Carrot Top Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
+        allowfullscreen>
       </iframe>
     </div>
 
@@ -129,118 +165,111 @@
       flex-wrap:wrap;
       max-width:900px;
       margin:0 auto 40px;
+      padding:0 15px;
     ">
 
       <!-- LEFT COLUMN -->
-      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Biography
           </h2>
 
           <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-            Carrot Top (Scott Thompson) is an American stand-up comedian known for his high-energy performances, prop-based comedy, and unmistakable bright red hair. Rising to fame in the 1990s, he became one of the most recognizable comedians in the world thanks to his inventive visual gags and energetic stage presence.
+            Carrot Top (Scott Thompson) is an American stand-up comedian known for high-energy prop comedy, custom trunks and visual gags, and his long-running Las Vegas show at the Luxor.
             <br><br>
-            He has maintained a long-running comedy show in Las Vegas at the Luxor Hotel and Casino, blending physical comedy, rapid-fire jokes, and a massive rotating collection of custom props.
+            Rising to prominence in the 1990s, he became recognized for fast-paced visual bits, inventive props, and lively stage energy.
             <br><br>
-            With a career spanning decades, Carrot Top remains a distinctive figure in live comedy and visual humor.
+            His live performances blend quick visual humor, audience interaction, and custom stage props.
           </p>
         </div>
 
         <!-- TOUR INFO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Tour Info
           </h2>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Official Page:
-            <a href="https://carrottop.com/" target="_blank" style="color:#0096FF;">
+            Official Tour Page:
+            <a href="https://carrottop.com/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               carrottop.com
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-            Carrot Top headlines in Las Vegas and announces additional 2027 tour dates on his official site:
+            Check his official website for upcoming Las Vegas showtimes, tour dates, and ticket information.
           </p>
 
-          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-            <li>Las Vegas, NV — Atrium Showroom at Luxor Hotel &amp; Casino (typically Monday–Saturday at 8:00 PM, plus select Sunday dates such as Jan 3, Feb 7, and Mar 14, 2027; check schedule for dark dates)</li>
-            <li>Additional 2027 tour stops and dates are listed via his official site and tour links</li>
-          </ul>
-
-          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-            For exact showtimes, dark dates, and newly added tour stops, visit his official website.
+          <p style="color:#888;font-size:13px;font-style:italic;">
+            (Tour dates and show schedules update periodically — verify venues and times on his official site.)
           </p>
         </div>
 
       </div>
 
       <!-- RIGHT COLUMN -->
-      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Fun Facts
           </h2>
 
           <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-            <li>Known for his large collection of custom-built props stored on stage.</li>
-            <li>Headlines a long-running Las Vegas residency at the Luxor Hotel &amp; Casino.</li>
-            <li>Appeared in numerous TV shows, films, and commercials.</li>
-            <li>Known for fast-paced visual gags and energetic stage delivery.</li>
-            <li>Frequently updates material with jokes tied to current events.</li>
-            <li>Instantly recognizable by his bright red hair.</li>
-            <li>Has been performing stand-up comedy since the late 1980s / 1990s.</li>
+            <li>Known for prop comedy, visual gags, and custom trunks on stage.</li>
+            <li>Performs a long-running Las Vegas residency at the Luxor.</li>
+            <li>Combines physical props, quick timing, and high-energy delivery.</li>
+            <li>Shares comedy clips, show updates, and tour details online.</li>
           </ul>
         </div>
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Social Links
           </h2>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Website: <a href="https://carrottop.com/" target="_blank" style="color:#0096FF;">
+            Website: <a href="https://carrottop.com/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               carrottop.com
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            YouTube: <a href="https://www.youtube.com/@CarrotTopLive" target="_blank" style="color:#0096FF;">
-              @CarrotTopLive
+            YouTube: <a href="https://www.youtube.com/@CarrotTopLive" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              youtube.com/@CarrotTopLive
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Facebook: <a href="https://www.facebook.com/CarrotTopLive" target="_blank" style="color:#0096FF;">
+            Facebook: <a href="https://www.facebook.com/CarrotTopLive" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               facebook.com/CarrotTopLive
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            X (Twitter): <a href="https://x.com/RealCarrotTop" target="_blank" style="color:#0096FF;">
-              @RealCarrotTop
+            X (Twitter): <a href="https://x.com/RealCarrotTop" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              x.com/RealCarrotTop
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Instagram: <a href="https://www.instagram.com/carrottoplive/" target="_blank" style="color:#0096FF;">
-              @carrottoplive
+            Instagram: <a href="https://www.instagram.com/carrottoplive/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              instagram.com/carrottoplive
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            TikTok: <a href="https://www.tiktok.com/@carrott0pp1" target="_blank" style="color:#0096FF;">
-              @carrott0pp1
+            TikTok: <a href="https://www.tiktok.com/@carrott0pp1" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              tiktok.com/@carrott0pp1
             </a>
           </p>
         </div>
@@ -251,31 +280,21 @@
 
     <!-- SEO BLOCK -->
     <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;box-sizing:border-box;">
       <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Carrot Top Stand-Up &amp; Highlights</h2>
 
       <p>
-        This page highlights searches for <strong>Carrot Top comedian</strong>,
-        <strong>Carrot Top stand-up</strong>, <strong>Carrot Top Las Vegas</strong>,
-        <strong>Carrot Top props</strong>, and <strong>Carrot Top comedy clips</strong>.
+        Explore Carrot Top stand-up clips, tour info, and comedy highlights covering his prop routines, Las Vegas residency, and live shows.
       </p>
 
       <p>
-        Fans looking for <strong>Carrot Top jokes</strong>,
-        <strong>Carrot Top specials</strong>, <strong>Carrot Top interviews</strong>,
-        and <strong>Carrot Top live shows</strong> can jump right to his featured clip, Las Vegas residency details, and profile highlights above.
-      </p>
-
-      <p>
-        Long-tail keywords like <strong>Carrot Top Luxor</strong>,
-        <strong>Carrot Top Vegas show</strong>, and <strong>Carrot Top 2027 tour</strong>
-        help connect his stage performances with his clips and official channels.
+        Visitors looking for his comedy routines, live show updates, or official links can use the featured clip, links, and profile cards on this page.
       </p>
     </div>
 
     <!-- TIMESTAMP -->
     <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-      Last updated: December 12, 2026 — 6:10 PM MST
+      Last updated: December 13, 2026 — 2:09 AM MST
     </div>
 
     <!-- FOOTER LOADER -->
@@ -299,7 +318,7 @@
         .catch(err => console.error("Error loading footer:", err));
     </script>
 
-  </div>
+  </main>
 
 </body>
 </html>
