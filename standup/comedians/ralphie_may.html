@@ -1,287 +1,343 @@
+<!-- https://giggle-factory.com/standup/comedians/ralphie_may.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Ralphie May — Stand-Up Comedy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Ralphie May stand-up comedy, videos, biography, fun facts, and tour information.">
+  <meta charset="UTF-8">
+  <title>Ralphie May | Stand-Up Comedians | Giggle Factory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ralphie May stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, legacy specials, fun facts, and comedy highlights.">
+  <meta name="keywords" content="Ralphie May, Ralphie May comedian, Ralphie May stand-up, Ralphie May specials, Last Comic Standing, comedy clips">
+  <link rel="canonical" href="https://giggle-factory.com/standup/comedians/ralphie_may.html">
 
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Ralphie May | Stand-Up Comedians | Giggle Factory">
+  <meta property="og:description" content="Ralphie May stand-up comedy profile featuring biography, stand-up clip, specials, and comedy highlights.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://giggle-factory.com/standup/comedians/ralphie_may.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ralphie May",
+    "description": "American stand-up comedian known for bold stage presence, storytelling, comedy specials, and televised stand-up appearances.",
+    "url": "https://giggle-factory.com/standup/comedians/ralphie_may.html",
+    "sameAs": [
+      "https://www.ralphiemay.com/",
+      "https://www.youtube.com/@TheRealRalphieMay",
+      "https://www.facebook.com/RalphieMay",
+      "https://x.com/Ralphie_May",
+      "https://www.instagram.com/therealralphiemay/",
+      "https://www.tiktok.com/@realralphiemay"
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+      box-sizing: border-box;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
-
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
-
-
-  <!-- SIDEBAR (FETCHED FROM ONE FILE) -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <!-- SIDEBAR -->
+  <aside id="sidebar" class="gf-sidebar" aria-label="Comedians Sidebar"></aside>
 
   <script>
-    fetch("https://giggle-factory.com/laughs/sidebar.html")
-      .then(response => response.text())
+    fetch("https://giggle-factory.com/standup/sidebar.html")
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
+      })
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
-      .catch(error => console.error("Error loading sidebar:", error));
+      .catch(error => {
+        console.error("Error loading sidebar:", error);
+        const sb = document.getElementById("sidebar");
+        if (sb && !sb.innerHTML.trim()) {
+          sb.innerHTML = '<p style="color:#0096FF;font-size:14px;"><a href="https://giggle-factory.com/standup/index.html" style="color:#0096FF;">Browse Comedians</a></p>';
+        }
+      });
   </script>
 
-
-
-
-
-
+  <!-- PAGE CONTENT -->
+  <main class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
       <a href="https://giggle-factory.com/">
-        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
+        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" width="900" height="160" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
       </a>
     </div>
 
-
-
-
-
-<!-- BLUE TITLE BOX -->
-<div style="
-    max-width:900px;
-    margin:40px auto;
-    padding:20px;
-    background:#e8f3ff;
-    border-radius:12px;
-    border:2px solid #0096FF;
-    box-shadow:
+    <!-- BLUE TITLE BOX -->
+    <div style="
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+      background:#e8f3ff;
+      border-radius:12px;
+      border:2px solid #0096FF;
+      box-sizing:border-box;
+      box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
         0 0 140px #0096FF;
-">
-    <p style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
-              font-family:'Times New Roman', Times, serif;
-              font-style:italic;font-weight:bold;">
+    ">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Ralphie May
-    </p>
-</div>
+      </h1>
+    </div>
 
-
-<!-- FEATURED VIDEO -->
-<div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-    <iframe 
-        width="100%"
-        height="500"
+    <!-- FEATURED VIDEO -->
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/vTcA1kEDjNQ?si=Usr6L7hF-pbbXjuP"
         title="Ralphie May Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
-    </iframe>
-</div>
+        allowfullscreen>
+      </iframe>
+    </div>
 
+    <!-- BACK TO LIST BUTTON -->
+    <div style="text-align:center;margin:30px 0;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
+        &larr; Back to Comedians List
+      </a>
+    </div>
 
+    <!-- TWO COLUMN WRAPPER -->
+    <div style="
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      max-width:900px;
+      margin:0 auto 40px;
+      padding:0 15px;
+    ">
 
-<div style="text-align:center;margin:30px 0;">
-    <a href="https://wepaythefreight.com/standup/standup.html"
-       style="display:inline-block;padding:12px 22px;background:#0096FF;
-              color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
-              text-decoration:none;box-shadow:0 0 12px #0096FF;">
-        ← Back to Comedians List
-    </a>
-</div>
-
-
-
-
-<!-- TWO COLUMN WRAPPER -->
-<div style="
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
-    max-width:900px;
-    margin:0 auto 40px;
-">
-
-    <!-- LEFT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- LEFT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Biography
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Biography
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Ralphie May was an American stand‑up comedian known for his fearless honesty, massive stage presence, and ability to tackle taboo topics with warmth, charm, and razor‑sharp timing. His breakout came on <em>Last Comic Standing</em>, launching a career filled with specials, tours, and a devoted fanbase.
-                <br><br>
-                May’s comedy blended Southern storytelling, cultural commentary, and personal vulnerability, making him one of the most beloved and influential comedians of his generation.
-                <br><br>
-                His legacy continues through his specials, recordings, and the millions of fans who still revisit his work today.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Ralphie May was an American stand-up comedian known for bold stage presence, storytelling, and candid comedy specials.
+            <br><br>
+            He rose to national prominence after appearing on <em>Last Comic Standing</em> and released multiple comedy specials and albums throughout his career.
+            <br><br>
+            His recorded sets, specials, and stand-up clips continue to be shared and rewatched by comedy fans.
+          </p>
         </div>
 
-
-        <!-- TOUR INFO CARD (LEGACY) -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <!-- TOUR INFO / LEGACY CARD -->
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Legacy & Specials
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Legacy &amp; Specials
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Ralphie May released numerous specials, including:
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Official Site:
+            <a href="https://www.ralphiemay.com/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              ralphiemay.com
+            </a>
+          </p>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li><em>Girth of a Nation</em></li>
-                <li><em>Too Big to Ignore</em></li>
-                <li><em>Unruly</em></li>
-                <li><em>Imperfectly Yours</em></li>
-            </ul>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Notable comedy specials include:
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                His work remains widely streamed and continues to influence new generations of comedians.
-            </p>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li><em>Girth of a Nation</em></li>
+            <li><em>Too Big to Ignore</em></li>
+            <li><em>Unruly</em></li>
+            <li><em>Imperfectly Yours</em></li>
+          </ul>
+
+          <p style="color:#888;font-size:13px;font-style:italic;">
+            (No live tour dates — legacy comedy archive.)
+          </p>
         </div>
 
-    </div>
+      </div>
 
-
-    <!-- RIGHT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- RIGHT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Fun Facts
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Fun Facts
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Breakout star of <em>Last Comic Standing</em>.</li>
-                <li>Known for bold, fearless comedy.</li>
-                <li>Massive influence on modern stand‑up.</li>
-                <li>Performed internationally for decades.</li>
-                <li>Beloved for his warmth and storytelling.</li>
-                <li>Left behind a powerful comedic legacy.</li>
-                <li>Over 25 years of stand‑up experience.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Gained national recognition on <em>Last Comic Standing</em>.</li>
+            <li>Known for energetic stage delivery and crowd storytelling.</li>
+            <li>Released several stand-up specials and comedy recordings.</li>
+            <li>Performed in comedy clubs and theaters worldwide.</li>
+            <li>Performed stand-up comedy for over twenty-five years.</li>
+          </ul>
         </div>
-
-
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
-                    border:2px solid:#0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Social Links
-            </h3>
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Social Links
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Website: <a href="https://www.ralphiemay.com/" target="_blank" style="color:#0096FF;">
-                    ralphiemay.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Website: <a href="https://www.ralphiemay.com/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              ralphiemay.com
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                YouTube: <a href="https://www.youtube.com/@TheRealRalphieMay" target="_blank" style="color:#0096FF;">
-                    @TheRealRalphieMay
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            YouTube: <a href="https://www.youtube.com/@TheRealRalphieMay" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              @TheRealRalphieMay
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Facebook: <a href="https://www.facebook.com/RalphieMay" target="_blank" style="color:#0096FF;">
-                    facebook.com/RalphieMay
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Facebook: <a href="https://www.facebook.com/RalphieMay" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              facebook.com/RalphieMay
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                X (Twitter): <a href="https://x.com/Ralphie_May" target="_blank" style="color:#0096FF;">
-                    @Ralphie_May
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            X (Twitter): <a href="https://x.com/Ralphie_May" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              @Ralphie_May
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Instagram: <a href="https://www.instagram.com/therealralphiemay/" target="_blank" style="color:#0096FF;">
-                    @therealralphiemay
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Instagram: <a href="https://www.instagram.com/therealralphiemay/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              @therealralphiemay
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                TikTok: <a href="https://www.tiktok.com/@realralphiemay" target="_blank" style="color:#0096FF;">
-                    @realralphiemay
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            TikTok: <a href="https://www.tiktok.com/@realralphiemay" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              @realralphiemay
+            </a>
+          </p>
         </div>
 
-    </div>
+      </div>
 
-</div> <!-- END TWO COLUMN WRAPPER -->
+    </div> <!-- END TWO COLUMN WRAPPER -->
 
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;box-sizing:border-box;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Ralphie May Stand-Up &amp; Highlights</h2>
 
-
-<!-- SEO BLOCK -->
-<div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-            background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
-    <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Ralphie May SEO</h2>
-
-    <p>
-        This page is optimized for searches such as <strong>Ralphie May comedian</strong>,
+      <p>
+        This page highlights searches for <strong>Ralphie May comedian</strong>,
         <strong>Ralphie May stand-up</strong>, <strong>Ralphie May specials</strong>,
         <strong>Ralphie May Last Comic Standing</strong>, and <strong>Ralphie May comedy clips</strong>.
-    </p>
+      </p>
 
-    <p>
-        Fans looking for <strong>Ralphie May jokes</strong>, 
-        <strong>Ralphie May full sets</strong>, <strong>Ralphie May interviews</strong>, 
-        and <strong>Ralphie May classic bits</strong> will find everything they need here.
-    </p>
+      <p>
+        Fans looking for <strong>Ralphie May jokes</strong>,
+        <strong>Ralphie May full sets</strong>, <strong>Ralphie May interviews</strong>,
+        and <strong>Ralphie May comedy specials</strong> can jump right to his featured clip, specials list, and profile highlights above.
+      </p>
 
-    <p>
-        Long‑tail keywords like <strong>Ralphie May stand-up 2024</strong>, 
-        <strong>Ralphie May legacy</strong>, 
-        <strong>Ralphie May storytelling</strong>, 
-        and <strong>Ralphie May comedy specials</strong> help improve discoverability across search engines.
-    </p>
-</div>
+      <p>
+        Long-tail keywords like <strong>Ralphie May stand-up clips</strong>,
+        <strong>Ralphie May storytelling</strong>, and <strong>Ralphie May comedy legacy</strong>
+        help connect his stage sets with his specials and clips.
+      </p>
+    </div>
 
-<!-- TIMESTAMP -->
-<div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-    last updated: July 22, 2026 — 1:01 PM MDT
-</div>
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 13, 2026 — 12:56 AM MST
+    </div>
 
-  </div>
-  
-<!-- FOOTER LOADER -->
-<footer id="footer"></footer>
-<script>
-  fetch("https://giggle-factory.com/footer.html") // Or "/footer.html" depending on where the file resides
-    .then(r => {
-      if (!r.ok) throw new Error("Footer file not found");
-      return r.text();
-    })
-    .then(html => {
-      document.getElementById('footer').innerHTML = html;
-    })
-    .catch(err => console.error("Error loading footer:", err));
-</script>
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          const container = document.getElementById('footer');
+          container.innerHTML = html;
+          container.querySelectorAll('script').forEach(oldScript => {
+            const s = document.createElement('script');
+            Array.from(oldScript.attributes).forEach(attr => s.setAttribute(attr.name, attr.value));
+            s.textContent = oldScript.textContent;
+            document.body.appendChild(s);
+          });
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
 
+  </main>
 
 </body>
 </html>
-
