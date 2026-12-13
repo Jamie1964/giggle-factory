@@ -406,4 +406,92 @@
         <li><a href="https://giggle-factory.com/standup/comedians/tony_hinchcliffe.html">Tony Hinchcliffe</a></li>
         <li><a href="https://giggle-factory.com/standup/comedians/trevor_noah.html">Trevor Noah</a></li>
         <li><a href="https://giggle-factory.com/standup/comedians/wanda_sykes.html">Wanda Sykes</a></li>
-        <li><a href="
+        <li><a href="https://giggle-factory.com/standup/comedians/whitney_cummings.html">Whitney Cummings</a></li>
+      </ul>
+    </div>
+
+    <!-- RIGHT COLUMN: VIDEOS & FUN FACTS -->
+    <div class="right-column">
+      
+      <!-- VIDEO 1 -->
+      <div class="card-box">
+        <h2>Another Great Clip</h2>
+        <div class="video-wrapper">
+          <iframe loading="lazy" src="https://www.youtube.com/embed/LBq0EDop148?si=Z1InyijO1BEYnnIU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <!-- VIDEO 2 -->
+      <div class="card-box">
+        <h2>Classic Stand-Up Moment</h2>
+        <div class="video-wrapper">
+          <iframe loading="lazy" src="https://www.youtube.com/embed/LYfZ60ijd1Q?si=DRDaGOsoSH1c233w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <!-- VIDEO 3 -->
+      <div class="card-box">
+        <h2>Crowd Favorite Clip</h2>
+        <div class="video-wrapper">
+          <iframe loading="lazy" src="https://www.youtube.com/embed/JHbgA38R1OM?si=G8q2h6UTPBYNQPxU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <!-- FUN FACTS -->
+      <div class="card-box fun-facts-box">
+        <h2>Comedy Fun Facts</h2>
+        <ul>
+          <li>George Carlin performed over <b>14 HBO specials</b>.</li>
+          <li>Gabriel Iglesias owns <b>800+ Volkswagen buses</b>.</li>
+          <li>Kevin Hart’s “Laugh at My Pain” sold out in <b>90 cities</b>.</li>
+          <li>Robin Williams improvised so much directors used <b>multiple cameras</b>.</li>
+          <li>Dave Chappelle walked away from <b>$50 million</b>.</li>
+          <li>Jo Koy started at a Las Vegas coffee shop open mic.</li>
+          <li>Jim Carrey performed his first stand‑up set at age 15 — and bombed so hard he didn’t return for two years.</li>
+          <li>Kevin Hart’s first comedy club paycheck was $45 — and he spent $40 of it on gas to get home.</li>
+          <li>Jo Koy once sold out an arena in Hawaii faster than Bruno Mars.</li>
+          <li>Bill Burr recorded his famous “Philadelphia Rant” after being booed for 10 minutes straight — and won the crowd back.</li>
+          <li>Robin Williams improvised so much during “Aladdin” that the script doubled in size.</li>
+          <li>Dave Chappelle once walked onstage in Ohio and performed for over 4 hours with no material prepared.</li>
+          <li>Ali Wong wrote most of “Baby Cobra” while actually pregnant — and filmed it at 7½ months.</li>
+          <li>George Lopez was the first Latino comedian to headline a sold‑out show at the Staples Center.</li>
+          <li>John Mulaney originally wanted to be a writer only — he didn’t plan to perform stand‑up at all.</li>
+          <li>Ralphie May lost a comedy competition to Sam Kinison — who then mentored him for years.</li>
+          <li>Hasan Minhaj’s “Homecoming King” was rejected by multiple networks before Netflix picked it up.</li>
+          <li>Fluffy (Gabriel Iglesias) owns so many Hawaiian shirts he has a warehouse section dedicated just to them.</li>
+        </ul>
+      </div>
+
+      <p class="last-updated">Last updated: December 12, 2026</p>
+
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER CONTAINER -->
+<div id="footer-container">
+  <div id="footer"></div>
+</div>
+
+<script>
+  fetch('https://giggle-factory.com/footer.html')
+    .then(r => {
+      if (!r.ok) throw new Error("Footer file not found");
+      return r.text();
+    })
+    .then(html => {
+      const container = document.getElementById('footer');
+      container.innerHTML = html;
+      container.querySelectorAll('script').forEach(oldScript => {
+        const s = document.createElement('script');
+        Array.from(oldScript.attributes).forEach(attr => s.setAttribute(attr.name, attr.value));
+        s.textContent = oldScript.textContent;
+        document.body.appendChild(s);
+      });
+    })
+    .catch(err => console.error("Footer failed to load:", err));
+</script>
+
+</body>
+</html>
