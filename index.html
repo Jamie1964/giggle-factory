@@ -215,7 +215,10 @@
         window.__jpGoatLoaded = true;
         window.goatcounter = {
           no_onload: true,
-          path: function(p) { return window.location.hostname.replace(/^www\./, '') + p; }
+          path: function(p) {
+            var host = window.location.hostname.replace(/^www\./, '');
+            return host + (p.startsWith('/') ? p : '/' + p);
+          }
         };
         var gcScript = document.createElement('script');
         gcScript.setAttribute('data-goatcounter', 'https://jamiespages.goatcounter.com/count');
