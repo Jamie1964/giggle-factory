@@ -7,16 +7,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- SEO & Social Meta Tags -->
-  <meta name="description" content="Explore the Stand-Up Comedy Directory on Giggle Factory featuring 90+ comedians, profile pages, stand-up comedy clips, and comedy fun facts." />
-  <meta name="keywords" content="stand-up comedy directory, stand-up comedians, comedy clips, standup comedy specials, comedian profiles, funny stand-up moments, comedy trivia" />
-  <link rel="canonical" href="https://giggle-factory.com/standup/index.html" />
+  <meta name="description" content="Explore the Stand-Up Comedy Directory on Giggle Factory featuring 90+ comedians, profile pages, stand-up comedy clips, and comedy fun facts.">
+  <meta name="keywords" content="stand-up comedy directory, stand-up comedians, comedy clips, standup comedy specials, comedian profiles, funny stand-up moments, comedy trivia">
+  <link rel="canonical" href="https://giggle-factory.com/standup/index.html">
 
   <!-- Open Graph Meta Tags -->
-  <meta property="og:title" content="Stand-Up Comedy Directory | Giggle Factory" />
-  <meta property="og:description" content="Browse comedian profiles, stand-up comedy clips, and comedy trivia in the Giggle Factory Stand-Up Comedy Directory." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://giggle-factory.com/standup/index.html" />
-  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.jpg" />
+  <meta property="og:title" content="Stand-Up Comedy Directory | Giggle Factory">
+  <meta property="og:description" content="Browse comedian profiles, stand-up comedy clips, and comedy trivia in the Giggle Factory Stand-Up Comedy Directory.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://giggle-factory.com/standup/index.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
 
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
@@ -69,12 +69,15 @@
       padding: 15px;
       border-right: 4px solid var(--comic-border);
       box-shadow: 4px 0px 0px rgba(0,0,0,0.1);
+      box-sizing: border-box;
       z-index: 9999;
     }
 
     .main-wrapper {
       margin-left: 280px;
+      margin-right: auto;
       max-width: 1200px;
+      box-sizing: border-box;
     }
 
     @media (max-width: 900px) {
@@ -140,6 +143,7 @@
       border-radius: 24px;
       border: 4px solid var(--card-border);
       box-shadow: 6px 6px 0px var(--comic-border);
+      box-sizing: border-box;
       text-align: center;
     }
 
@@ -174,6 +178,7 @@
       border-radius: 24px;
       padding: 25px;
       box-shadow: 6px 6px 0px var(--comic-border);
+      box-sizing: border-box;
     }
 
     .left-column h2 {
@@ -219,6 +224,7 @@
       border-radius: 24px;
       padding: 25px;
       box-shadow: 6px 6px 0px var(--comic-border);
+      box-sizing: border-box;
     }
 
     .card-box h2 {
@@ -275,25 +281,33 @@
 <body>
 
 <!-- SIDEBAR -->
-<div id="sidebar"></div>
+<aside id="sidebar" aria-label="Comedy Directory Sidebar"></aside>
 
 <script>
-  fetch("https://giggle-factory.com/laughs/sidebar.html")
+  fetch("https://giggle-factory.com/standup/sidebar.html")
     .then(r => {
       if (!r.ok) throw new Error("Sidebar file not found");
       return r.text();
     })
-    .then(html => document.getElementById("sidebar").innerHTML = html)
-    .catch(err => console.error("Error loading sidebar:", err));
+    .then(html => {
+      document.getElementById("sidebar").innerHTML = html;
+    })
+    .catch(err => {
+      console.error("Error loading sidebar:", err);
+      const sb = document.getElementById("sidebar");
+      if (sb && !sb.innerHTML.trim()) {
+        sb.innerHTML = '<p style="font-size:14px;"><a href="https://giggle-factory.com/">Back to Giggle Factory</a></p>';
+      }
+    });
 </script>
 
 <!-- PAGE CONTENT -->
-<div class="main-wrapper">
+<main class="main-wrapper">
 
   <!-- TOP BANNER -->
   <div style="text-align:center;">
     <a href="https://giggle-factory.com/" class="banner-container">
-      <img src="https://giggle-factory.com/images/giggle-factory-logo.jpg" alt="giggle-factory.com Logo">
+      <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" width="900" height="140">
     </a>
   </div>
 
@@ -441,36 +455,31 @@
         <h2>Comedy Fun Facts</h2>
         <ul>
           <li>George Carlin performed over <b>14 HBO specials</b>.</li>
-          <li>Gabriel Iglesias owns <b>800+ Volkswagen buses</b>.</li>
-          <li>Kevin Hart’s “Laugh at My Pain” sold out in <b>90 cities</b>.</li>
-          <li>Robin Williams improvised so much directors used <b>multiple cameras</b>.</li>
-          <li>Dave Chappelle walked away from <b>$50 million</b>.</li>
-          <li>Jo Koy started at a Las Vegas coffee shop open mic.</li>
-          <li>Jim Carrey performed his first stand‑up set at age 15 — and bombed so hard he didn’t return for two years.</li>
-          <li>Kevin Hart’s first comedy club paycheck was $45 — and he spent $40 of it on gas to get home.</li>
-          <li>Jo Koy once sold out an arena in Hawaii faster than Bruno Mars.</li>
-          <li>Bill Burr recorded his famous “Philadelphia Rant” after being booed for 10 minutes straight — and won the crowd back.</li>
-          <li>Robin Williams improvised so much during “Aladdin” that the script doubled in size.</li>
-          <li>Dave Chappelle once walked onstage in Ohio and performed for over 4 hours with no material prepared.</li>
-          <li>Ali Wong wrote most of “Baby Cobra” while actually pregnant — and filmed it at 7½ months.</li>
-          <li>George Lopez was the first Latino comedian to headline a sold‑out show at the Staples Center.</li>
-          <li>John Mulaney originally wanted to be a writer only — he didn’t plan to perform stand‑up at all.</li>
-          <li>Ralphie May lost a comedy competition to Sam Kinison — who then mentored him for years.</li>
-          <li>Hasan Minhaj’s “Homecoming King” was rejected by multiple networks before Netflix picked it up.</li>
-          <li>Fluffy (Gabriel Iglesias) owns so many Hawaiian shirts he has a warehouse section dedicated just to them.</li>
+          <li>Gabriel Iglesias owns <b>800+ Volkswagen buses</b> and a dedicated warehouse section for Hawaiian shirts.</li>
+          <li>Kevin Hart’s first comedy club paycheck was <b>$45</b>, and he spent $40 of it on gas to get home.</li>
+          <li>Robin Williams improvised so much during sets and recording sessions—including <em>Aladdin</em>—that directors used multiple cameras and scripts expanded dramatically.</li>
+          <li>Dave Chappelle walked away from a <b>$50 million</b> deal and once performed for over 4 hours onstage in Ohio with no prepared material.</li>
+          <li>Jo Koy started at a Las Vegas coffee shop open mic and once sold out an arena in Hawaii faster than Bruno Mars.</li>
+          <li>Jim Carrey performed his first stand-up set at age 15 and bombed so hard he didn’t return for two years.</li>
+          <li>Bill Burr recorded his famous “Philadelphia Rant” after being booed for 10 minutes straight—and won the crowd back.</li>
+          <li>Ali Wong wrote most of <em>Baby Cobra</em> while pregnant and filmed it at 7½ months.</li>
+          <li>George Lopez was the first Latino comedian to headline a sold-out show at the Staples Center.</li>
+          <li>John Mulaney originally wanted to be a writer only and didn’t plan to perform stand-up at all.</li>
+          <li>Ralphie May lost a comedy competition to Sam Kinison, who then mentored him for years.</li>
+          <li>Hasan Minhaj’s <em>Homecoming King</em> was rejected by multiple networks before Netflix picked it up.</li>
         </ul>
       </div>
 
-      <p class="last-updated">Last updated: December 12, 2026 — 5:51 PM MST</p>
+      <p class="last-updated">Last updated: December 13, 2026 — 7:18 AM MST</p>
 
     </div>
   </div>
 
-</div>
+</main>
 
 <!-- FOOTER CONTAINER -->
 <div id="footer-container">
-  <div id="footer"></div>
+  <footer id="footer"></footer>
 </div>
 
 <script>
