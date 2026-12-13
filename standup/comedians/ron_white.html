@@ -1,290 +1,330 @@
+<!-- https://giggle-factory.com/standup/comedians/ron_white.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Ron White — Stand-Up Comedy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Ron White stand-up comedy, videos, biography, fun facts, and tour information.">
+  <meta charset="UTF-8">
+  <title>Ron White | Stand-Up Comedians | Giggle Factory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ron White stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, tour info, fun facts, and comedy highlights.">
+  <link rel="canonical" href="https://giggle-factory.com/standup/comedians/ron_white.html">
 
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Ron White | Stand-Up Comedians | Giggle Factory">
+  <meta property="og:description" content="Ron White stand-up comedy profile featuring biography, stand-up clip, tour info, and comedy highlights.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://giggle-factory.com/standup/comedians/ron_white.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ron White",
+    "description": "American stand-up comedian, actor, and author known for storytelling routines, the Blue Collar Comedy Tour, comedy specials, and live stage tours.",
+    "url": "https://giggle-factory.com/standup/comedians/ron_white.html",
+    "sameAs": [
+      "https://tatersalad.com/",
+      "https://www.youtube.com/results?search_query=ron+white",
+      "https://www.facebook.com/TheTaterSalad",
+      "https://x.com/Ron_White",
+      "https://www.instagram.com/ronwhiteofficial/",
+      "https://www.tiktok.com/@ron_white"
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+      box-sizing: border-box;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
-
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
-
-
-  <!-- SIDEBAR (FETCHED FROM ONE FILE) -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <!-- SIDEBAR -->
+  <aside id="sidebar" class="gf-sidebar" aria-label="Comedians Sidebar"></aside>
 
   <script>
-    fetch("https://giggle-factory.com/laughs/sidebar.html")
-      .then(response => response.text())
+    fetch("https://giggle-factory.com/standup/sidebar.html")
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
+      })
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
-      .catch(error => console.error("Error loading sidebar:", error));
+      .catch(error => {
+        console.error("Error loading sidebar:", error);
+        const sb = document.getElementById("sidebar");
+        if (sb && !sb.innerHTML.trim()) {
+          sb.innerHTML = '<p style="color:#0096FF;font-size:14px;"><a href="https://giggle-factory.com/standup/index.html" style="color:#0096FF;">Browse Comedians</a></p>';
+        }
+      });
   </script>
 
-
-
-
-
-
+  <!-- PAGE CONTENT -->
+  <main class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
       <a href="https://giggle-factory.com/">
-        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
+        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" width="900" height="160" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
       </a>
     </div>
 
-
-
-
-
-<!-- BLUE TITLE BOX -->
-<div style="
-    max-width:900px;
-    margin:40px auto;
-    padding:20px;
-    background:#e8f3ff;
-    border-radius:12px;
-    border:2px solid #0096FF;
-    box-shadow:
+    <!-- BLUE TITLE BOX -->
+    <div style="
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+      background:#e8f3ff;
+      border-radius:12px;
+      border:2px solid #0096FF;
+      box-sizing:border-box;
+      box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
         0 0 140px #0096FF;
-">
-    <p style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
-              font-family:'Times New Roman', Times, serif;
-              font-style:italic;font-weight:bold;">
+    ">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Ron White
-    </p>
-</div>
+      </h1>
+    </div>
 
-
-<!-- FEATURED VIDEO -->
-<div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-    <iframe 
-        width="100%"
-        height="500"
+    <!-- FEATURED VIDEO -->
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/1HIfNI92Mjw?si=9-_pxCuErPjl76Xm"
         title="Ron White Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
-    </iframe>
-</div>
+        allowfullscreen>
+      </iframe>
+    </div>
 
+    <!-- BACK TO LIST BUTTON -->
+    <div style="text-align:center;margin:30px 0;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
+        &larr; Back to Comedians List
+      </a>
+    </div>
 
-<!-- BACK TO LIST BUTTON -->
-<div style="text-align:center;margin:30px 0;">
-    <a href="https://wepaythefreight.com/standup/standup.html"
-       style="display:inline-block;padding:12px 22px;background:#0096FF;
-              color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
-              text-decoration:none;box-shadow:0 0 12px #0096FF;">
-        ← Back to Comedians List
-    </a>
-</div>
+    <!-- TWO COLUMN WRAPPER -->
+    <div style="
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      max-width:900px;
+      margin:0 auto 40px;
+      padding:0 15px;
+    ">
 
-
-<!-- TWO COLUMN WRAPPER -->
-<div style="
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
-    max-width:900px;
-    margin:0 auto 40px;
-">
-
-    <!-- LEFT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- LEFT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Biography
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Biography
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Ron White is an American stand‑up comedian, actor, and bestselling author best known for his 
-                signature cigar, glass of scotch, and razor‑sharp storytelling. As a founding member of the 
-                Blue Collar Comedy Tour, he became a household name with his laid‑back delivery and unforgettable 
-                punchlines. His comedy blends Southern charm, real‑life stories, and a whole lot of attitude.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Ron White is an American stand-up comedian, actor, and author known for story-driven routines, deadpan punchlines, and his familiar on-stage cigar and glass of scotch.
+            <br><br>
+            He gained wide recognition as part of the <em>Blue Collar Comedy Tour</em> alongside comedy specials, albums, and acting appearances.
+            <br><br>
+            He continues to perform live comedy shows and tour theaters and venues across the country.
+          </p>
         </div>
-
 
         <!-- TOUR INFO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Tour Information
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Tour Info
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Official Website:
-                <a href="https://tatersalad.com/" target="_blank" style="color:#0096FF;">
-                    tatersalad.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Official Website:
+            <a href="https://tatersalad.com/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              tatersalad.com
+            </a>
+          </p>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Nashville, TN — July 22</li>
-                <li>Dallas, TX — August 5</li>
-                <li>Las Vegas, NV — August 19</li>
-                <li>Atlanta, GA — September 2</li>
-                <li>Denver, CO — September 16</li>
-            </ul>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Check his official website for upcoming live tour dates, venues, and ticket information.
+          </p>
 
-            <p style="color:#888;font-size:13px;font-style:italic;">
-                (Dates are approximate — check official site for updates.)
-            </p>
+          <p style="color:#888;font-size:13px;font-style:italic;">
+            (Tour dates update periodically — verify venues and times on his official site.)
+          </p>
         </div>
 
-    </div>
+      </div>
 
-
-    <!-- RIGHT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- RIGHT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Fun Facts
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Fun Facts
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Nicknamed “Tater Salad” — a story he tells on stage.</li>
-                <li>Founding member of the Blue Collar Comedy Tour.</li>
-                <li>Known for performing with a cigar and scotch in hand.</li>
-                <li>Author of the bestselling book <em>I Had the Right to Remain Silent… But I Didn’t Have the Ability</em>.</li>
-                <li>His storytelling style is considered one of the smoothest in comedy.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Often nicknamed "Tater Salad" from a well-known story in his stand-up act.</li>
+            <li>Performed as part of the <em>Blue Collar Comedy Tour</em>.</li>
+            <li>Recognizable on stage with a cigar and a drink in hand.</li>
+            <li>Authored the book <em>I Had the Right to Remain Silent... But I Didn't Have the Ability</em>.</li>
+            <li>Has toured live stand-up stages for decades.</li>
+          </ul>
         </div>
-
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
-                    border:2px solid:#0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Social Links
-            </h3>
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Social Links
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Website: <a href="https://tatersalad.com/" target="_blank" style="color:#0096FF;">
-                    tatersalad.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Website: <a href="https://tatersalad.com/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              tatersalad.com
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                YouTube: 
-                <a href="https://www.youtube.com/results?search_query=ron+white" target="_blank" style="color:#0096FF;">
-                    youtube.com (Ron White search)
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            YouTube:
+            <a href="https://www.youtube.com/results?search_query=ron+white" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              youtube.com (Ron White search)
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Facebook: 
-                <a href="https://www.facebook.com/TheTaterSalad" target="_blank" style="color:#0096FF;">
-                    facebook.com/TheTaterSalad
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Facebook:
+            <a href="https://www.facebook.com/TheTaterSalad" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              facebook.com/TheTaterSalad
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                X (Twitter): 
-                <a href="https://x.com/Ron_White" target="_blank" style="color:#0096FF;">
-                    x.com/Ron_White
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            X (Twitter):
+            <a href="https://x.com/Ron_White" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              x.com/Ron_White
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Instagram: 
-                <a href="https://www.instagram.com/ronwhiteofficial/" target="_blank" style="color:#0096FF;">
-                    instagram.com/ronwhiteofficial
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Instagram:
+            <a href="https://www.instagram.com/ronwhiteofficial/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              instagram.com/ronwhiteofficial
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                TikTok: 
-                <a href="https://www.tiktok.com/@ron_white" target="_blank" style="color:#0096FF;">
-                    tiktok.com/@ron_white
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            TikTok:
+            <a href="https://www.tiktok.com/@ron_white" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              tiktok.com/@ron_white
+            </a>
+          </p>
         </div>
 
+      </div>
+
+    </div> <!-- END TWO COLUMN WRAPPER -->
+
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;box-sizing:border-box;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Ron White Stand-Up &amp; Highlights</h2>
+
+      <p>
+        Explore Ron White stand-up clips, tour info, and comedy highlights from his storytelling sets and <em>Blue Collar Comedy Tour</em> appearances.
+      </p>
+
+      <p>
+        Visitors looking for his stage routines, comedy specials, or official tour updates can use the featured clip, links, and profile cards on this page.
+      </p>
     </div>
 
-</div> <!-- END TWO COLUMN WRAPPER -->
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 13, 2026 — 1:05 AM MST
+    </div>
 
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          const container = document.getElementById('footer');
+          container.innerHTML = html;
+          container.querySelectorAll('script').forEach(oldScript => {
+            const s = document.createElement('script');
+            Array.from(oldScript.attributes).forEach(attr => s.setAttribute(attr.name, attr.value));
+            s.textContent = oldScript.textContent;
+            document.body.appendChild(s);
+          });
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
 
-<!-- SEO BLOCK -->
-<div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-            background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
-    <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Ron White SEO</h2>
-
-    <p>
-        This page is optimized for searches such as <strong>Ron White comedian</strong>,
-        <strong>Ron White stand-up</strong>, <strong>Ron White Blue Collar Comedy</strong>,
-        <strong>Ron White jokes</strong>, and <strong>Ron White live</strong>.
-    </p>
-
-    <p>
-        Fans looking for <strong>Ron White storytelling</strong>, 
-        <strong>Ron White full sets</strong>, <strong>Ron White interviews</strong>, 
-        and <strong>Ron White classic bits</strong> will find everything they need here.
-    </p>
-
-    <p>
-        Long‑tail keywords like <strong>Ron White Tater Salad</strong>, 
-        <strong>Ron White scotch and cigar</strong>, <strong>Ron White stand-up 2024</strong>, 
-        and <strong>Ron White comedy specials</strong> help improve search visibility.
-    </p>
-</div>
-
-
-
-<!-- TIMESTAMP -->
-<div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-    last updated: July 22, 2026 — 2:01 PM MDT
-</div>
-
-  </div>
-  
-<!-- FOOTER LOADER -->
-<footer id="footer"></footer>
-<script>
-  fetch("https://giggle-factory.com/footer.html") // Or "/footer.html" depending on where the file resides
-    .then(r => {
-      if (!r.ok) throw new Error("Footer file not found");
-      return r.text();
-    })
-    .then(html => {
-      document.getElementById('footer').innerHTML = html;
-    })
-    .catch(err => console.error("Error loading footer:", err));
-</script>
-
+  </main>
 
 </body>
 </html>
-
