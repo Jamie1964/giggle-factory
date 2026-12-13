@@ -5,6 +5,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Giggle Factory | G-F</title>
+    <meta name="description" content="Explore Giggle Factory for stand-up comedy, dad jokes, home videos, oops/fails, sports bloopers, and more comedy categories.">
+    <meta name="keywords" content="Giggle Factory, stand-up comedy, dad jokes, home videos, fails, bloopers, sports bloopers, comedy clips">
+    <link rel="canonical" href="https://giggle-factory.com/">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Giggle Factory | G-F">
+    <meta property="og:description" content="Explore Giggle Factory for stand-up comedy, dad jokes, home videos, oops/fails, sports bloopers, and more comedy categories.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://giggle-factory.com/">
+    <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.jpg">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Giggle Factory",
+      "url": "https://giggle-factory.com/",
+      "description": "Stand-up comedy directory, dad jokes, home videos, fails, and sports bloopers."
+    }
+    </script>
+
     <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -83,7 +105,7 @@
         }
 
         .card h2 {
-            font-family: 'Bubblegum+Sans', cursive;
+            font-family: 'Bubblegum Sans', cursive;
             font-size: 1.8rem;
             color: #2980b9;
             margin-top: 0;
@@ -96,6 +118,19 @@
             line-height: 1.4;
             color: #333;
             margin-bottom: 20px;
+        }
+
+        .last-updated {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #555;
+            margin: 16px 0 0 0;
+            width: 100%;
+        }
+
+        #footer {
+            width: 100%;
+            max-width: 1050px;
         }
     </style>
 </head>
@@ -157,12 +192,17 @@
         </a>
     </main>
 
+    <p class="last-updated">Last updated: December 12, 2026</p>
+
     <!-- FOOTER LOADER -->
     <div id="footer"></div>
 
     <script>
       fetch('https://giggle-factory.com/footer.html')
-        .then(r => r.text())
+        .then(r => {
+          if (!r.ok) throw new Error('Footer file not found');
+          return r.text();
+        })
         .then(html => {
           document.getElementById('footer').innerHTML = html;
         })
