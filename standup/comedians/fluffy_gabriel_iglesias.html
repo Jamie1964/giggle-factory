@@ -50,6 +50,7 @@
       padding: 120px 15px 15px 15px;
       box-shadow: 0 0 20px #000;
       z-index: 9999;
+      box-sizing: border-box;
     }
     .gf-main {
       margin-left: 260px;
@@ -83,7 +84,7 @@
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
   <!-- SIDEBAR -->
-  <div id="sidebar" class="gf-sidebar"></div>
+  <aside id="sidebar" class="gf-sidebar" aria-label="Comedians Sidebar"></aside>
 
   <script>
     fetch("https://giggle-factory.com/standup/sidebar.html")
@@ -94,16 +95,22 @@
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
-      .catch(error => console.error("Error loading sidebar:", error));
+      .catch(error => {
+        console.error("Error loading sidebar:", error);
+        const sb = document.getElementById("sidebar");
+        if (sb && !sb.innerHTML.trim()) {
+          sb.innerHTML = '<p style="color:#0096FF;font-size:14px;"><a href="https://giggle-factory.com/standup/index.html" style="color:#0096FF;">Browse Comedians</a></p>';
+        }
+      });
   </script>
 
   <!-- PAGE CONTENT -->
-  <div class="gf-main">
+  <main class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
       <a href="https://giggle-factory.com/">
-        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
+        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" width="900" height="160" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
       </a>
     </div>
 
@@ -115,6 +122,7 @@
       background:#e8f3ff;
       border-radius:12px;
       border:2px solid #0096FF;
+      box-sizing:border-box;
       box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
@@ -186,7 +194,7 @@
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
             Official Tour Page:
-            <a href="https://fluffyguy.com/tour" target="_blank" style="color:#0096FF;">
+            <a href="https://fluffyguy.com/tour" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               fluffyguy.com/tour
             </a>
           </p>
@@ -243,27 +251,27 @@
           </h2>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Website: <a href="https://fluffyguy.com" target="_blank" style="color:#0096FF;">fluffyguy.com</a>
+            Website: <a href="https://fluffyguy.com" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">fluffyguy.com</a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            YouTube: <a href="https://www.youtube.com/fluffyguy" target="_blank" style="color:#0096FF;">youtube.com/fluffyguy</a>
+            YouTube: <a href="https://www.youtube.com/fluffyguy" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">youtube.com/fluffyguy</a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Facebook: <a href="https://www.facebook.com/GabrielIglesias" target="_blank" style="color:#0096FF;">facebook.com/GabrielIglesias</a>
+            Facebook: <a href="https://www.facebook.com/GabrielIglesias" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">facebook.com/GabrielIglesias</a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            X (Twitter): <a href="https://twitter.com/fluffyguy" target="_blank" style="color:#0096FF;">twitter.com/fluffyguy</a>
+            X (Twitter): <a href="https://twitter.com/fluffyguy" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">twitter.com/fluffyguy</a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Instagram: <a href="https://instagram.com/fluffyguy" target="_blank" style="color:#0096FF;">instagram.com/fluffyguy</a>
+            Instagram: <a href="https://instagram.com/fluffyguy" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">instagram.com/fluffyguy</a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            TikTok: <a href="https://www.tiktok.com/@fluffyguy" target="_blank" style="color:#0096FF;">tiktok.com/@fluffyguy</a>
+            TikTok: <a href="https://www.tiktok.com/@fluffyguy" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">tiktok.com/@fluffyguy</a>
           </p>
         </div>
 
@@ -273,7 +281,7 @@
 
     <!-- SEO BLOCK FOR FLUFFY -->
     <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;box-sizing:border-box;">
       <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Fluffy (Gabriel Iglesias) Stand-Up &amp; Highlights</h2>
 
       <p>
@@ -297,7 +305,7 @@
 
     <!-- TIMESTAMP -->
     <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-      Last updated: December 12, 2026 — 6:35 PM MST
+      Last updated: December 13, 2026 — 6:58 AM MST
     </div>
 
     <!-- FOOTER LOADER -->
@@ -321,7 +329,7 @@
         .catch(err => console.error("Error loading footer:", err));
     </script>
 
-  </div>
+  </main>
 
 </body>
 </html>
