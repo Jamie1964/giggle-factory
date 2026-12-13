@@ -55,7 +55,7 @@
   "></div>
 
   <script>
-    fetch("https://giggle-factory.com/laughs/sidebar.html")
+    fetch("https://giggle-factory.com/standup/sidebar.html")
       .then(response => {
         if (!response.ok) throw new Error("Sidebar file not found");
         return response.text();
@@ -275,7 +275,7 @@
 
     <!-- TIMESTAMP -->
     <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-      Last updated: December 12, 2026
+      Last updated: December 12, 2026 — 6:10 PM MST
     </div>
 
     <!-- FOOTER LOADER -->
@@ -287,7 +287,14 @@
           return r.text();
         })
         .then(html => {
-          document.getElementById('footer').innerHTML = html;
+          const container = document.getElementById('footer');
+          container.innerHTML = html;
+          container.querySelectorAll('script').forEach(oldScript => {
+            const s = document.createElement('script');
+            Array.from(oldScript.attributes).forEach(attr => s.setAttribute(attr.name, attr.value));
+            s.textContent = oldScript.textContent;
+            document.body.appendChild(s);
+          });
         })
         .catch(err => console.error("Error loading footer:", err));
     </script>
