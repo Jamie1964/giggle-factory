@@ -1,270 +1,340 @@
+<!-- https://giggle-factory.com/standup/comedians/richard_pryor.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Richard Pryor — Stand-Up Comedy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Richard Pryor stand-up comedy, videos, biography, fun facts, and legacy.">
+  <meta charset="UTF-8">
+  <title>Richard Pryor | Stand-Up Comedians | Giggle Factory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Richard Pryor stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, legacy, fun facts, and comedy highlights.">
+  <meta name="keywords" content="Richard Pryor, Richard Pryor comedian, Richard Pryor stand-up, Richard Pryor Live in Concert, comedy clips">
+  <link rel="canonical" href="https://giggle-factory.com/standup/comedians/richard_pryor.html">
 
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Richard Pryor | Stand-Up Comedians | Giggle Factory">
+  <meta property="og:description" content="Richard Pryor stand-up comedy profile featuring biography, stand-up clip, legacy, and comedy highlights.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://giggle-factory.com/standup/comedians/richard_pryor.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Richard Pryor",
+    "description": "American stand-up comedian and actor known for candid storytelling, concert films, comedy albums, and film roles.",
+    "url": "https://giggle-factory.com/standup/comedians/richard_pryor.html",
+    "sameAs": [
+      "https://www.richardpryor.com/",
+      "https://www.youtube.com/@OfficialRichardPryor",
+      "https://www.facebook.com/RichardPryorOfficial",
+      "https://x.com/richardpryor",
+      "https://www.instagram.com/richardpryor/",
+      "https://www.tiktok.com/search?q=richard%20pyror&t=1781361979939"
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+      box-sizing: border-box;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
-
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
-
-  <!-- SIDEBAR (FETCHED FROM ONE FILE) -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <!-- SIDEBAR -->
+  <aside id="sidebar" class="gf-sidebar" aria-label="Comedians Sidebar"></aside>
 
   <script>
-    fetch("https://giggle-factory.com/laughs/sidebar.html")
-      .then(response => response.text())
+    fetch("https://giggle-factory.com/standup/sidebar.html")
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
+      })
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
-      .catch(error => console.error("Error loading sidebar:", error));
+      .catch(error => {
+        console.error("Error loading sidebar:", error);
+        const sb = document.getElementById("sidebar");
+        if (sb && !sb.innerHTML.trim()) {
+          sb.innerHTML = '<p style="color:#0096FF;font-size:14px;"><a href="https://giggle-factory.com/standup/index.html" style="color:#0096FF;">Browse Comedians</a></p>';
+        }
+      });
   </script>
 
-
-
-
-
-
+  <!-- PAGE CONTENT -->
+  <main class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
       <a href="https://giggle-factory.com/">
-        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
+        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" width="900" height="160" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
       </a>
     </div>
 
-
-
-
-<!-- BLUE TITLE BOX -->
-<div style="
-    max-width:900px;
-    margin:40px auto;
-    padding:20px;
-    background:#e8f3ff;
-    border-radius:12px;
-    border:2px solid #0096FF;
-    box-shadow:
+    <!-- BLUE TITLE BOX -->
+    <div style="
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+      background:#e8f3ff;
+      border-radius:12px;
+      border:2px solid #0096FF;
+      box-sizing:border-box;
+      box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
         0 0 140px #0096FF;
-">
-    <p style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
-              font-family:'Times New Roman', Times, serif;
-              font-style:italic;font-weight:bold;">
+    ">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Richard Pryor
-    </p>
-</div>
+      </h1>
+    </div>
 
-
-<!-- FEATURED VIDEO -->
-<div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-    <iframe 
-        width="100%"
-        height="500"
+    <!-- FEATURED VIDEO -->
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/eYl13zsc5uM?si=8BghmTgF4bocotni"
         title="Richard Pryor Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
-    </iframe>
-</div>
+        allowfullscreen>
+      </iframe>
+    </div>
 
+    <!-- BACK TO LIST BUTTON -->
+    <div style="text-align:center;margin:30px 0;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
+        &larr; Back to Comedians List
+      </a>
+    </div>
 
-<!-- BACK TO LIST BUTTON -->
-<div style="text-align:center;margin:30px 0;">
-    <a href="https://wepaythefreight.com/standup/standup.html"
-       style="display:inline-block;padding:12px 22px;background:#0096FF;
-              color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
-              text-decoration:none;box-shadow:0 0 12px #0096FF;">
-        ← Back to Comedians List
-    </a>
-</div>
+    <!-- TWO COLUMN WRAPPER -->
+    <div style="
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      max-width:900px;
+      margin:0 auto 40px;
+      padding:0 15px;
+    ">
 
-
-<!-- TWO COLUMN WRAPPER -->
-<div style="
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
-    max-width:900px;
-    margin:0 auto 40px;
-">
-
-    <!-- LEFT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- LEFT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Biography
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Biography
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Richard Pryor is widely regarded as one of the greatest stand‑up comedians of all time. 
-                His groundbreaking comedy blended raw honesty, social commentary, personal storytelling, 
-                and fearless humor that reshaped the entire landscape of stand‑up. Pryor’s influence 
-                continues to shape generations of comedians, making him a permanent icon in comedy history.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Richard Pryor was an American stand-up comedian and actor known for personal storytelling, candid observations, and concert films.
+            <br><br>
+            Across his albums, specials, and film roles, his stand-up style shaped generations of comedians that followed.
+            <br><br>
+            His recorded sets and performances continue to be studied and enjoyed by comedy fans.
+          </p>
         </div>
-
 
         <!-- LEGACY CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Legacy
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Legacy
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Widely considered the most influential stand‑up comedian in history.</li>
-                <li>Winner of multiple Grammy Awards for Best Comedy Album.</li>
-                <li>Starred in iconic films such as <em>Silver Streak</em> and <em>Stir Crazy</em>.</li>
-                <li>Inspired countless comedians including Eddie Murphy, Chris Rock, and Dave Chappelle.</li>
-                <li>His storytelling style revolutionized modern stand‑up.</li>
-            </ul>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Official Site:
+            <a href="https://www.richardpryor.com/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              richardpryor.com
+            </a>
+          </p>
+
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Influential figure in modern stand-up storytelling.</li>
+            <li>Winner of multiple Grammy Awards for Best Comedy Album.</li>
+            <li>Appeared in major films including <em>Silver Streak</em> and <em>Stir Crazy</em>.</li>
+            <li>Known for concert films such as <em>Live in Concert</em>.</li>
+            <li>Continued to influence comedians across generations.</li>
+          </ul>
+
+          <p style="color:#888;font-size:13px;font-style:italic;">
+            (No live tour dates — legacy comedy archive.)
+          </p>
         </div>
 
-    </div>
+      </div>
 
-
-    <!-- RIGHT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- RIGHT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Fun Facts
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Fun Facts
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Born in Peoria, Illinois in 1940.</li>
-                <li>His 1979 concert film <em>Live in Concert</em> is considered one of the best ever made.</li>
-                <li>Hosted <em>Saturday Night Live</em> during its first season.</li>
-                <li>Known for his fearless honesty and emotional depth on stage.</li>
-                <li>His influence spans comedy, film, and cultural commentary.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Born in Peoria, Illinois in 1940.</li>
+            <li>Released landmark comedy albums and concert specials.</li>
+            <li>Appeared on <em>Saturday Night Live</em> early in the show's run.</li>
+            <li>Blended character work, personal stories, and stage presence.</li>
+            <li>Left a lasting imprint on stand-up and film comedy.</li>
+          </ul>
         </div>
-
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
-                    border:2px solid:#0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Social Links
-            </h3>
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Social Links
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Website: <a href="https://www.richardpryor.com/" target="_blank" style="color:#0096FF;">
-                    richardpryor.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Website: <a href="https://www.richardpryor.com/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              richardpryor.com
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                YouTube: <a href="https://www.youtube.com/@OfficialRichardPryor" target="_blank" style="color:#0096FF;">
-                    youtube.com/@OfficialRichardPryor
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            YouTube: <a href="https://www.youtube.com/@OfficialRichardPryor" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              youtube.com/@OfficialRichardPryor
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Facebook: <a href="https://www.facebook.com/RichardPryorOfficial" target="_blank" style="color:#0096FF;">
-                    facebook.com/RichardPryorOfficial
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Facebook: <a href="https://www.facebook.com/RichardPryorOfficial" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              facebook.com/RichardPryorOfficial
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                X (Twitter): <a href="https://x.com/richardpryor" target="_blank" style="color:#0096FF;">
-                    x.com/richardpryor
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            X (Twitter): <a href="https://x.com/richardpryor" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              x.com/richardpryor
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Instagram: <a href="https://www.instagram.com/richardpryor/" target="_blank" style="color:#0096FF;">
-                    instagram.com/richardpryor
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Instagram: <a href="https://www.instagram.com/richardpryor/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              instagram.com/richardpryor
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                TikTok: <a href="https://www.tiktok.com/search?q=richard%20pyror&t=1781361979939" target="_blank" style="color:#0096FF;">
-                    tiktok.com (search: Richard Pryor)
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            TikTok: <a href="https://www.tiktok.com/search?q=richard%20pyror&amp;t=1781361979939" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              tiktok.com (search: Richard Pryor)
+            </a>
+          </p>
         </div>
 
+      </div>
+
+    </div> <!-- END TWO COLUMN WRAPPER -->
+
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;box-sizing:border-box;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Richard Pryor Stand-Up &amp; Highlights</h2>
+
+      <p>
+        This page highlights searches for <strong>Richard Pryor comedian</strong>,
+        <strong>Richard Pryor stand-up</strong>, <strong>Richard Pryor Live in Concert</strong>,
+        <strong>Richard Pryor comedy specials</strong>, and <strong>Richard Pryor comedy clips</strong>.
+      </p>
+
+      <p>
+        Fans looking for <strong>Richard Pryor jokes</strong>,
+        <strong>Richard Pryor full sets</strong>, <strong>Richard Pryor interviews</strong>,
+        and <strong>Richard Pryor movies</strong> can jump right to his featured clip, legacy highlights, and profile details above.
+      </p>
+
+      <p>
+        Long-tail keywords like <strong>Richard Pryor stand-up clips</strong>,
+        <strong>Richard Pryor comedy albums</strong>, and <strong>Richard Pryor legacy</strong>
+        help connect his stage sets with his specials and clips.
+      </p>
     </div>
 
-</div> <!-- END TWO COLUMN WRAPPER -->
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 13, 2026 — 12:58 AM MST
+    </div>
 
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          const container = document.getElementById('footer');
+          container.innerHTML = html;
+          container.querySelectorAll('script').forEach(oldScript => {
+            const s = document.createElement('script');
+            Array.from(oldScript.attributes).forEach(attr => s.setAttribute(attr.name, attr.value));
+            s.textContent = oldScript.textContent;
+            document.body.appendChild(s);
+          });
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
 
-<!-- SEO BLOCK -->
-<div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-            background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
-    <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Richard Pryor SEO</h2>
-
-    <p>
-        This page is optimized for searches such as <strong>Richard Pryor comedian</strong>,
-        <strong>Richard Pryor stand-up</strong>, <strong>Richard Pryor Live in Concert</strong>,
-        <strong>Richard Pryor classic comedy</strong>, and <strong>Richard Pryor best jokes</strong>.
-    </p>
-
-    <p>
-        Fans looking for <strong>Richard Pryor full sets</strong>, 
-        <strong>Richard Pryor interviews</strong>, <strong>Richard Pryor movies</strong>, 
-        and <strong>Richard Pryor comedy specials</strong> will find everything they need here.
-    </p>
-
-    <p>
-        Long‑tail keywords like <strong>Richard Pryor influence</strong>, 
-        <strong>Richard Pryor legacy</strong>, <strong>Richard Pryor stand-up history</strong>, 
-        and <strong>Richard Pryor iconic bits</strong> help improve discoverability across search engines.
-    </p>
-</div>
-
-<!-- TIMESTAMP -->
-<div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-    last updated: July 22, 2026 — 1:01 PM MDT
-</div>
-
-  </div>
-  
-<!-- FOOTER LOADER -->
-<footer id="footer"></footer>
-<script>
-  fetch("https://giggle-factory.com/footer.html") // Or "/footer.html" depending on where the file resides
-    .then(r => {
-      if (!r.ok) throw new Error("Footer file not found");
-      return r.text();
-    })
-    .then(html => {
-      document.getElementById('footer').innerHTML = html;
-    })
-    .catch(err => console.error("Error loading footer:", err));
-</script>
-
+  </main>
 
 </body>
 </html>
-
