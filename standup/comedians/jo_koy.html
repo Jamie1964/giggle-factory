@@ -1,47 +1,103 @@
+<!-- https://giggle-factory.com/standup/comedians/jo_koy.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Jo Koy — Stand-Up Comedy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Jo Koy stand-up comedy, videos, biography, fun facts, and tour information.">
+  <meta charset="UTF-8">
+  <title>Jo Koy | Stand-Up Comedians | Giggle Factory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jo Koy stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, tour info, fun facts, and comedy highlights.">
+  <meta name="keywords" content="Jo Koy, Jo Koy comedian, Jo Koy stand-up, Koy Meets World Tour, Comin In Hot, Jo Koy tour, comedy clips">
+  <link rel="canonical" href="https://giggle-factory.com/standup/comedians/jo_koy.html">
 
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Jo Koy | Stand-Up Comedians | Giggle Factory">
+  <meta property="og:description" content="Jo Koy stand-up comedy profile featuring biography, stand-up clip, tour info, and comedy highlights.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://giggle-factory.com/standup/comedians/jo_koy.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jo Koy",
+    "description": "Stand-up comedian, actor, and author known for high-energy storytelling, family and Filipino-inspired humor, comedy specials, and live tours.",
+    "url": "https://giggle-factory.com/standup/comedians/jo_koy.html",
+    "sameAs": [
+      "https://jokoy.com/",
+      "https://www.youtube.com/@Jokoy",
+      "https://www.facebook.com/jokoy",
+      "https://x.com/Jokoy",
+      "https://www.instagram.com/jokoy/",
+      "https://www.tiktok.com/@jokoy"
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
-
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
-
-
-  <!-- SIDEBAR (FETCHED FROM ONE FILE) -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <!-- SIDEBAR -->
+  <div id="sidebar" class="gf-sidebar"></div>
 
   <script>
-    fetch("https://giggle-factory.com/laughs/sidebar.html")
-      .then(response => response.text())
+    fetch("https://giggle-factory.com/standup/sidebar.html")
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
+      })
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
       .catch(error => console.error("Error loading sidebar:", error));
   </script>
 
-
-
-
-
-
+  <!-- PAGE CONTENT -->
+  <div class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
@@ -50,239 +106,233 @@
       </a>
     </div>
 
-
-
-
-
-<!-- BLUE TITLE BOX -->
-<div style="
-    max-width:900px;
-    margin:40px auto;
-    padding:20px;
-    background:#e8f3ff;
-    border-radius:12px;
-    border:2px solid #0096FF;
-    box-shadow:
+    <!-- BLUE TITLE BOX -->
+    <div style="
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+      background:#e8f3ff;
+      border-radius:12px;
+      border:2px solid #0096FF;
+      box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
         0 0 140px #0096FF;
-">
-    <p style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
-              font-family:'Times New Roman', Times, serif;
-              font-style:italic;font-weight:bold;">
+    ">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Jo Koy
-    </p>
-</div>
+      </h1>
+    </div>
 
-
-<!-- FEATURED VIDEO -->
-<div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-    <iframe 
-        width="100%"
-        height="500"
+    <!-- FEATURED VIDEO -->
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/MfXuOCY_3Zk?si=uxtTg-yGCPv8i52D"
         title="Jo Koy Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
-    </iframe>
-</div>
+        allowfullscreen>
+      </iframe>
+    </div>
 
+    <!-- BACK TO LIST BUTTON -->
+    <div style="text-align:center;margin:30px 0;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
+        &larr; Back to Comedians List
+      </a>
+    </div>
 
-<!-- BACK TO LIST BUTTON -->
-<div style="text-align:center;margin:30px 0;">
-    <a href="https://wepaythefreight.com/standup/standup.html"
-       style="display:inline-block;padding:12px 22px;background:#0096FF;
-              color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
-              text-decoration:none;box-shadow:0 0 12px #0096FF;">
-        ← Back to Comedians List
-    </a>
-</div>
+    <!-- TWO COLUMN WRAPPER -->
+    <div style="
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      max-width:900px;
+      margin:0 auto 40px;
+      padding:0 15px;
+    ">
 
-
-<!-- TWO COLUMN WRAPPER -->
-<div style="
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
-    max-width:900px;
-    margin:0 auto 40px;
-">
-
-    <!-- LEFT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- LEFT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Biography
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Biography
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Jo Koy is an American stand‑up comedian known for his energetic storytelling, 
-                family‑centered humor, and Filipino‑inspired comedy. Rising from small clubs to 
-                sold‑out arenas, Jo Koy has become one of the most successful touring comedians 
-                in the world, with multiple Netflix specials and a global fanbase.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Jo Koy is an American stand-up comedian, actor, and author known for high-energy storytelling, family-centered humor, and Filipino-inspired comedy. Rising from small clubs to theaters and arenas, he has built a global following through comedy specials, film roles, and live tours.
+            <br><br>
+            His routines frequently draw on his upbringing, his mother and family dynamics, cultural observations, and everyday experiences.
+            <br><br>
+            Alongside stand-up specials such as <em>Comin' In Hot</em>, he continues to tour major venues and share clips online.
+          </p>
         </div>
-
 
         <!-- TOUR INFO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Tour Information
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Tour Info
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Official Website:
-                <a href="https://jokoy.com/" target="_blank" style="color:#0096FF;">
-                    jokoy.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Tour Schedule:
+            <a href="https://jokoy.com/tour-dates/" target="_blank" style="color:#0096FF;">
+              jokoy.com/tour-dates
+            </a>
+          </p>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Honolulu, HI — July 31</li>
-                <li>Seattle, WA — August 14</li>
-                <li>Houston, TX — August 28</li>
-                <li>Toronto, ON — September 11</li>
-                <li>Los Angeles, CA — September 25</li>
-            </ul>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Scheduled live dates on his <em>Koy Meets World Tour</em> include:
+          </p>
 
-            <p style="color:#888;font-size:13px;font-style:italic;">
-                (Dates are approximate — check official site for updates.)
-            </p>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Dec. 12, 2026 — San Diego, CA</li>
+            <li>Jan. 14–15, 2027 — Charlotte, NC</li>
+            <li>Jan. 16, 2027 — Norfolk, VA</li>
+            <li>Jan. 17, 2027 — Roanoke, VA</li>
+            <li>Jan. 22, 2027 — Atlanta, GA</li>
+            <li>Jan. 23, 2027 — Augusta, GA</li>
+            <li>Jan. 29–31, 2027 — Jacksonville, Orlando &amp; Estero, FL</li>
+          </ul>
+
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Visit his official website for full tour dates, venues, and tickets.
+          </p>
         </div>
 
-    </div>
+      </div>
 
-
-    <!-- RIGHT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- RIGHT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Fun Facts
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Fun Facts
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>His mom is one of the most famous characters in his comedy.</li>
-                <li>Has multiple Netflix specials including <em>Comin’ In Hot</em>.</li>
-                <li>Started his career on local Las Vegas stages.</li>
-                <li>Known for his high‑energy, physical comedy style.</li>
-                <li>One of the top‑grossing touring comedians worldwide.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>His mom is one of the most famous characters in his comedy.</li>
+            <li>Has released multiple stand-up specials including <em>Comin' In Hot</em>.</li>
+            <li>Started his career on local Las Vegas stages.</li>
+            <li>Known for high-energy physical storytelling and accents.</li>
+            <li>Tours theaters and arenas across the U.S. and internationally.</li>
+          </ul>
         </div>
-
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
-                    border:2px solid:#0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Social Links
-            </h3>
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Social Links
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Website: <a href="https://jokoy.com/" target="_blank" style="color:#0096FF;">
-                    jokoy.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Website: <a href="https://jokoy.com/" target="_blank" style="color:#0096FF;">
+              jokoy.com
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                YouTube: 
-                <a href="https://www.youtube.com/@Jokoy" target="_blank" style="color:#0096FF;">
-                    youtube.com/@Jokoy
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            YouTube: <a href="https://www.youtube.com/@Jokoy" target="_blank" style="color:#0096FF;">
+              @Jokoy
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Facebook: 
-                <a href="https://www.facebook.com/jokoy" target="_blank" style="color:#0096FF;">
-                    facebook.com/jokoy
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Facebook: <a href="https://www.facebook.com/jokoy" target="_blank" style="color:#0096FF;">
+              facebook.com/jokoy
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                X (Twitter): 
-                <a href="https://x.com/Jokoy" target="_blank" style="color:#0096FF;">
-                    x.com/Jokoy
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            X (Twitter): <a href="https://x.com/Jokoy" target="_blank" style="color:#0096FF;">
+              @Jokoy
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Instagram: 
-                <a href="https://www.instagram.com/jokoy/" target="_blank" style="color:#0096FF;">
-                    instagram.com/jokoy
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Instagram: <a href="https://www.instagram.com/jokoy/" target="_blank" style="color:#0096FF;">
+              @jokoy
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                TikTok: 
-                <a href="https://www.tiktok.com/@jokoy" target="_blank" style="color:#0096FF;">
-                    tiktok.com/@jokoy
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            TikTok: <a href="https://www.tiktok.com/@jokoy" target="_blank" style="color:#0096FF;">
+              @jokoy
+            </a>
+          </p>
         </div>
 
+      </div>
+
+    </div> <!-- END TWO COLUMN WRAPPER -->
+
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Jo Koy Stand-Up &amp; Highlights</h2>
+
+      <p>
+        This page highlights searches for <strong>Jo Koy comedian</strong>,
+        <strong>Jo Koy stand-up</strong>, <strong>Jo Koy tour dates</strong>,
+        <strong>Jo Koy specials</strong>, and <strong>Jo Koy comedy clips</strong>.
+      </p>
+
+      <p>
+        Fans looking for <strong>Jo Koy jokes</strong>,
+        <strong>Jo Koy interviews</strong>, <strong>Jo Koy full sets</strong>,
+        and <strong>Jo Koy family comedy</strong> can jump right to his featured clip, tour dates, and profile highlights above.
+      </p>
+
+      <p>
+        Long-tail keywords like <strong>Jo Koy mom jokes</strong>,
+        <strong>Koy Meets World Tour</strong>, and <strong>Jo Koy live shows</strong>
+        help connect his stage sets with his tour schedule and clips.
+      </p>
     </div>
 
-</div> <!-- END TWO COLUMN WRAPPER -->
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 12, 2026 — 6:52 PM MST
+    </div>
 
-
-<!-- SEO BLOCK -->
-<div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-            background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
-    <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Jo Koy SEO</h2>
-
-    <p>
-        This page is optimized for searches such as <strong>Jo Koy comedian</strong>,
-        <strong>Jo Koy stand-up</strong>, <strong>Jo Koy tour dates</strong>,
-        <strong>Jo Koy Netflix specials</strong>, and <strong>Jo Koy comedy clips</strong>.
-    </p>
-
-    <p>
-        Fans looking for <strong>Jo Koy jokes</strong>, 
-        <strong>Jo Koy interviews</strong>, <strong>Jo Koy full sets</strong>, 
-        and <strong>Jo Koy Filipino comedy</strong> will find everything they need here.
-    </p>
-
-    <p>
-        Long‑tail keywords like <strong>Jo Koy mom jokes</strong>, 
-        <strong>Jo Koy stand-up 2024</strong>, <strong>Jo Koy classic bits</strong>, 
-        and <strong>Jo Koy arena tour</strong> help improve search visibility.
-    </p>
-</div>
-
-<!-- TIMESTAMP -->
-<div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-    last updated: July 22, 2026 — 1:01 PM MDT
-</div>
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          const container = document.getElementById('footer');
+          container.innerHTML = html;
+          container.querySelectorAll('script').forEach(oldScript => {
+            const s = document.createElement('script');
+            Array.from(oldScript.attributes).forEach(attr => s.setAttribute(attr.name, attr.value));
+            s.textContent = oldScript.textContent;
+            document.body.appendChild(s);
+          });
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
 
   </div>
-  
-<!-- FOOTER LOADER -->
-<footer id="footer"></footer>
-<script>
-  fetch("https://giggle-factory.com/footer.html") // Or "/footer.html" depending on where the file resides
-    .then(r => {
-      if (!r.ok) throw new Error("Footer file not found");
-      return r.text();
-    })
-    .then(html => {
-      document.getElementById('footer').innerHTML = html;
-    })
-    .catch(err => console.error("Error loading footer:", err));
-</script>
-
 
 </body>
 </html>
-
