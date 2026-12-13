@@ -5,16 +5,15 @@
   <meta charset="UTF-8">
   <title>Bo Burnham | Stand-Up Comedians | Giggle Factory</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Bo Burnham stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, tour status, fun facts, and creative highlights.">
-  <meta name="keywords" content="Bo Burnham, Bo Burnham comedian, Bo Burnham stand-up, Bo Burnham Inside, Make Happy, what., Eighth Grade, musical comedy">
+  <meta name="description" content="Bo Burnham stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, tour info, fun facts, and creative highlights.">
   <link rel="canonical" href="https://giggle-factory.com/standup/comedians/bo_burnham.html">
 
   <!-- Open Graph Meta Tags -->
   <meta property="og:title" content="Bo Burnham | Stand-Up Comedians | Giggle Factory">
-  <meta property="og:description" content="Bo Burnham stand-up comedy profile featuring biography, stand-up clip, tour status, and creative highlights.">
+  <meta property="og:description" content="Bo Burnham stand-up comedy profile featuring biography, stand-up clip, tour info, and creative highlights.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://giggle-factory.com/standup/comedians/bo_burnham.html">
-  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.jpg">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
 
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
@@ -36,23 +35,54 @@
   </script>
 
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+      box-sizing: border-box;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
   <!-- SIDEBAR -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <aside id="sidebar" class="gf-sidebar" aria-label="Comedians Sidebar"></aside>
 
   <script>
     fetch("https://giggle-factory.com/standup/sidebar.html")
@@ -63,16 +93,22 @@
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
-      .catch(error => console.error("Error loading sidebar:", error));
+      .catch(error => {
+        console.error("Error loading sidebar:", error);
+        const sb = document.getElementById("sidebar");
+        if (sb && !sb.innerHTML.trim()) {
+          sb.innerHTML = '<p style="color:#0096FF;font-size:14px;"><a href="https://giggle-factory.com/standup/index.html" style="color:#0096FF;">Browse Comedians</a></p>';
+        }
+      });
   </script>
 
   <!-- PAGE CONTENT -->
-  <div style="margin-left:260px;">
+  <main class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
       <a href="https://giggle-factory.com/">
-        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
+        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" width="900" height="160" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
       </a>
     </div>
 
@@ -84,6 +120,7 @@
       background:#e8f3ff;
       border-radius:12px;
       border:2px solid #0096FF;
+      box-sizing:border-box;
       box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
@@ -97,17 +134,16 @@
     </div>
 
     <!-- FEATURED VIDEO -->
-    <div style="max-width:900px;margin:0 auto 40px;text-align:center;">
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
       <iframe
-        width="100%"
-        height="500"
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/ejc5zic4q2A?si=DDKlpmclhl2C1iKx"
         title="Bo Burnham Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
+        allowfullscreen>
       </iframe>
     </div>
 
@@ -129,29 +165,30 @@
       flex-wrap:wrap;
       max-width:900px;
       margin:0 auto 40px;
+      padding:0 15px;
     ">
 
       <!-- LEFT COLUMN -->
-      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Biography
           </h2>
 
           <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-            Bo Burnham is an American comedian, writer, director, musician, and filmmaker known for his innovative, genre-bending approach to comedy. He began his career on YouTube as a teenager, quickly gaining millions of views for his musical comedy and sharp, introspective humor.
+            Bo Burnham is an American comedian, writer, director, musician, and filmmaker known for genre-bending comedy, musical routines, and specials including <em>what.</em>, <em>Make Happy</em>, and <em>Inside</em>.
             <br><br>
-            Burnham's specials — including <em>what.</em>, <em>Make Happy</em>, and the groundbreaking <em>Inside</em> — blend music, performance art, and emotional depth, earning him widespread critical acclaim. <em>Inside</em> became a cultural phenomenon, praised for its creativity, honesty, and cinematic style.
+            He first gained wide attention with comedic songs and routines online before expanding into acclaimed specials and filmmaking, including <em>Eighth Grade</em>.
             <br><br>
-            Beyond stand-up, Burnham has written and directed films such as <em>Eighth Grade</em> and contributed to numerous creative projects across comedy, music, and film.
+            His work blends musical comedy, stagecraft, and sharp commentary on modern media and performance.
           </p>
         </div>
 
         <!-- TOUR INFO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Tour Info
@@ -159,82 +196,79 @@
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
             Official Page:
-            <a href="https://www.boburnham.com/" target="_blank" style="color:#0096FF;">
+            <a href="https://www.boburnham.com/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               boburnham.com
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-            Bo Burnham has no public tour dates scheduled for 2026–2027, keeping a low profile between film, writing, and creative projects.
+            Check his official website for any live appearances, project updates, and announcements.
           </p>
 
-          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-            Check his official website for any future announcements or releases.
+          <p style="color:#888;font-size:13px;font-style:italic;">
+            (Tour dates update periodically — verify announcements and availability on his official site.)
           </p>
         </div>
 
       </div>
 
       <!-- RIGHT COLUMN -->
-      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Fun Facts
           </h2>
 
           <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-            <li>Started his career on YouTube at age 16.</li>
-            <li>Directed the critically acclaimed film <em>Eighth Grade</em>.</li>
-            <li><em>Inside</em> won multiple awards and became a cultural milestone.</li>
-            <li>Known for blending comedy, music, and emotional storytelling.</li>
-            <li>Often incorporates themes of anxiety, performance, and identity.</li>
-            <li>Has written poetry, music, and screenplays.</li>
-            <li>One of the most influential comedic voices of his generation.</li>
+            <li>Known for musical comedy, theatrical staging, and specials including <em>Inside</em> and <em>Make Happy</em>.</li>
+            <li>Wrote and directed the film <em>Eighth Grade</em>.</li>
+            <li>Combines comedy songs, visual concepts, and introspective themes.</li>
+            <li>Shares comedy clips, music, and creative updates online.</li>
           </ul>
         </div>
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Social Links
           </h2>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Website: <a href="https://www.boburnham.com/" target="_blank" style="color:#0096FF;">
+            Website: <a href="https://www.boburnham.com/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               boburnham.com
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            YouTube: <a href="https://www.youtube.com/@boburnham" target="_blank" style="color:#0096FF;">
+            YouTube: <a href="https://www.youtube.com/@boburnham" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               @boburnham
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Facebook: <a href="https://www.facebook.com/profile.php?id=100044289496442" target="_blank" style="color:#0096FF;">
+            Facebook: <a href="https://www.facebook.com/profile.php?id=100044289496442" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               facebook.com/boburnham
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            X (Twitter): <a href="https://x.com/boburnham" target="_blank" style="color:#0096FF;">
+            X (Twitter): <a href="https://x.com/boburnham" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               @boburnham
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Instagram: <a href="https://www.instagram.com/boburnham/" target="_blank" style="color:#0096FF;">
+            Instagram: <a href="https://www.instagram.com/boburnham/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               @boburnham
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            TikTok: <a href="https://www.tiktok.com/@bo.burnham" target="_blank" style="color:#0096FF;">
+            TikTok: <a href="https://www.tiktok.com/@bo.burnham" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               @bo.burnham
             </a>
           </p>
@@ -246,31 +280,21 @@
 
     <!-- SEO BLOCK -->
     <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;box-sizing:border-box;">
       <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Bo Burnham Stand-Up &amp; Highlights</h2>
 
       <p>
-        This page highlights searches for <strong>Bo Burnham comedian</strong>,
-        <strong>Bo Burnham stand-up</strong>, <strong>Bo Burnham Inside</strong>,
-        <strong>Bo Burnham Make Happy</strong>, and <strong>Bo Burnham comedy clips</strong>.
+        Explore Bo Burnham stand-up clips, creative highlights, and official links covering his specials, musical comedy, and film work.
       </p>
 
       <p>
-        Fans looking for <strong>Bo Burnham songs</strong>,
-        <strong>Bo Burnham specials</strong>, <strong>Bo Burnham interviews</strong>,
-        and <strong>Bo Burnham full sets</strong> can jump right to his featured clip, tour status, and creative highlights above.
-      </p>
-
-      <p>
-        Musical comedy fans searching for <strong>Bo Burnham what.</strong>,
-        <strong>Bo Burnham Eighth Grade</strong>, and <strong>Bo Burnham comedy</strong>
-        will find his official links and background notes right on this page.
+        Visitors looking for his comedy routines, specials, or official pages can use the featured clip, links, and profile cards on this page.
       </p>
     </div>
 
     <!-- TIMESTAMP -->
     <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-      Last updated: December 12, 2026 — 6:06 PM MST
+      Last updated: December 13, 2026 — 2:06 AM MST
     </div>
 
     <!-- FOOTER LOADER -->
@@ -294,7 +318,7 @@
         .catch(err => console.error("Error loading footer:", err));
     </script>
 
-  </div>
+  </main>
 
 </body>
 </html>
