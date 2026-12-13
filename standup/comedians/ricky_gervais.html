@@ -1,300 +1,325 @@
+<!-- https://giggle-factory.com/standup/comedians/ricky_gervais.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Ricky Gervais — Stand-Up Comedy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Ricky Gervais stand-up comedy, videos, biography, fun facts, and tour information.">
+  <meta charset="UTF-8">
+  <title>Ricky Gervais | Stand-Up Comedians | Giggle Factory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ricky Gervais stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, tour info, fun facts, and comedy highlights.">
+  <link rel="canonical" href="https://giggle-factory.com/standup/comedians/ricky_gervais.html">
 
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Ricky Gervais | Stand-Up Comedians | Giggle Factory">
+  <meta property="og:description" content="Ricky Gervais stand-up comedy profile featuring biography, stand-up clip, tour info, and comedy highlights.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://giggle-factory.com/standup/comedians/ricky_gervais.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ricky Gervais",
+    "description": "English stand-up comedian, writer, and actor known for stand-up specials including Humanity, SuperNature, and Armageddon, as well as television series like The Office, Extras, and After Life.",
+    "url": "https://giggle-factory.com/standup/comedians/ricky_gervais.html",
+    "sameAs": [
+      "https://www.rickygervais.com/",
+      "https://www.youtube.com/@rickygervais",
+      "https://www.facebook.com/rickygervais",
+      "https://x.com/rickygervais",
+      "https://www.instagram.com/rickygervais/",
+      "https://www.tiktok.com/@rickygervais_"
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+      box-sizing: border-box;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
-
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
-
-
-  <!-- SIDEBAR (FETCHED FROM ONE FILE) -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <!-- SIDEBAR -->
+  <aside id="sidebar" class="gf-sidebar" aria-label="Comedians Sidebar"></aside>
 
   <script>
-    fetch("https://giggle-factory.com/laughs/sidebar.html")
-      .then(response => response.text())
+    fetch("https://giggle-factory.com/standup/sidebar.html")
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
+      })
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
-      .catch(error => console.error("Error loading sidebar:", error));
+      .catch(error => {
+        console.error("Error loading sidebar:", error);
+        const sb = document.getElementById("sidebar");
+        if (sb && !sb.innerHTML.trim()) {
+          sb.innerHTML = '<p style="color:#0096FF;font-size:14px;"><a href="https://giggle-factory.com/standup/index.html" style="color:#0096FF;">Browse Comedians</a></p>';
+        }
+      });
   </script>
 
-
-
-
-
-
+  <!-- PAGE CONTENT -->
+  <main class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
       <a href="https://giggle-factory.com/">
-        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
+        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" width="900" height="160" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
       </a>
     </div>
 
-
-
-
-
-
-<!-- BLUE TITLE BOX -->
-<div style="
-    max-width:900px;
-    margin:40px auto;
-    padding:20px;
-    background:#e8f3ff;
-    border-radius:12px;
-    border:2px solid #0096FF;
-    box-shadow:
+    <!-- BLUE TITLE BOX -->
+    <div style="
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+      background:#e8f3ff;
+      border-radius:12px;
+      border:2px solid #0096FF;
+      box-sizing:border-box;
+      box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
         0 0 140px #0096FF;
-">
-    <p style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
-              font-family:'Times New Roman', Times, serif;
-              font-style:italic;font-weight:bold;">
+    ">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Ricky Gervais
-    </p>
-</div>
+      </h1>
+    </div>
 
-
-<!-- FEATURED VIDEO -->
-<div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-    <iframe 
-        width="100%"
-        height="500"
+    <!-- FEATURED VIDEO -->
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/Dl5loOELgLw?si=8W3jBlNCgwsit57v"
         title="Ricky Gervais Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
-    </iframe>
-</div>
+        allowfullscreen>
+      </iframe>
+    </div>
 
+    <!-- BACK TO LIST BUTTON -->
+    <div style="text-align:center;margin:30px 0;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
+        &larr; Back to Comedians List
+      </a>
+    </div>
 
+    <!-- TWO COLUMN WRAPPER -->
+    <div style="
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      max-width:900px;
+      margin:0 auto 40px;
+      padding:0 15px;
+    ">
 
-<div style="text-align:center;margin:30px 0;">
-    <a href="https://wepaythefreight.com/standup/standup.html"
-       style="display:inline-block;padding:12px 22px;background:#0096FF;
-              color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
-              text-decoration:none;box-shadow:0 0 12px #0096FF;">
-        ← Back to Comedians List
-    </a>
-</div>
-
-
-
-
-<!-- TWO COLUMN WRAPPER -->
-<div style="
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
-    max-width:900px;
-    margin:0 auto 40px;
-">
-
-    <!-- LEFT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- LEFT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Biography
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Biography
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Ricky Gervais is an English stand‑up comedian, actor, writer, and creator known for his fearless humor, sharp social commentary, and groundbreaking work in television. He co‑created and starred in <em>The Office</em>, one of the most influential comedies of all time, and later created <em>Extras</em>, <em>Derek</em>, and <em>After Life</em>.
-                <br><br>
-                As a stand‑up, Gervais is known for his unapologetic, provocative style, blending dark humor, philosophy, and cultural critique. His specials — including <em>Humanity</em>, <em>SuperNature</em>, and <em>Armageddon</em> — have earned global acclaim.
-                <br><br>
-                With a massive international following and a reputation as one of the most influential comedic voices of the 21st century, Ricky Gervais continues to tour, write, and create new work.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Ricky Gervais is an English stand-up comedian, writer, and actor known for dark humor, sharp social commentary, and televised comedy specials including <em>Humanity</em>, <em>SuperNature</em>, and <em>Armageddon</em>.
+            <br><br>
+            Before and alongside his stand-up tours, he co-created and starred in the original UK version of <em>The Office</em> and created series such as <em>Extras</em>, <em>Derek</em>, and <em>After Life</em>.
+            <br><br>
+            His live stand-up sets regularly examine taboo subjects, science, religion, and modern culture with a confrontational stage persona.
+          </p>
         </div>
-
 
         <!-- TOUR INFO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Tour Info
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Tour Info
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Official Page:
-                <a href="https://www.rickygervais.com/" target="_blank" style="color:#0096FF;">
-                    rickygervais.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Official Page:
+            <a href="https://www.rickygervais.com/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              rickygervais.com
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Ricky Gervais tours internationally with a bold, provocative, joke‑dense stand‑up show.  
-                Here are rewritten highlights based on his publicly listed schedule:
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Check his official website for current live tour dates, arena and theater stops, and ticket details.
+          </p>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>June — London, UK</li>
-                <li>July — Dublin, Ireland</li>
-                <li>August — Toronto, Canada</li>
-                <li>September — New York, NY</li>
-                <li>October — Los Angeles, CA</li>
-                <li>November — Sydney, Australia</li>
-                <li>December — Stockholm, Sweden</li>
-            </ul>
-
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                For exact venues, times, and newly added shows, visit his official website.
-            </p>
+          <p style="color:#888;font-size:13px;font-style:italic;">
+            (Tour dates update periodically — verify venues and times on his official site.)
+          </p>
         </div>
 
-    </div>
+      </div>
 
-
-    <!-- RIGHT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- RIGHT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Fun Facts
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Fun Facts
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Co‑creator of <em>The Office</em>, one of the most influential sitcoms ever.</li>
-                <li>Known for fearless, provocative stand‑up.</li>
-                <li>Hosted the Golden Globes five times.</li>
-                <li>Massive global fanbase across TV and stand‑up.</li>
-                <li>Creator of <em>After Life</em>, a worldwide hit.</li>
-                <li>Animal rights advocate and outspoken activist.</li>
-                <li>Over 25 years of stand‑up experience.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Co-created and starred in the original UK <em>The Office</em>.</li>
+            <li>Released stand-up specials including <em>Humanity</em>, <em>SuperNature</em>, and <em>Armageddon</em>.</li>
+            <li>Hosted the Golden Globe Awards five times.</li>
+            <li>Created and starred in <em>Extras</em>, <em>Derek</em>, and <em>After Life</em>.</li>
+            <li>Began performing stand-up in his late thirties after music and TV work.</li>
+          </ul>
         </div>
-
-
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
-                    border:2px solid:#0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Social Links
-            </h3>
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Social Links
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Website: <a href="https://www.rickygervais.com/" target="_blank" style="color:#0096FF;">
-                    rickygervais.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Website: <a href="https://www.rickygervais.com/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              rickygervais.com
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                YouTube: <a href="https://www.youtube.com/@rickygervais" target="_blank" style="color:#0096FF;">
-                    @rickygervais
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            YouTube: <a href="https://www.youtube.com/@rickygervais" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              @rickygervais
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Facebook: <a href="https://www.facebook.com/rickygervais" target="_blank" style="color:#0096FF;">
-                    facebook.com/rickygervais
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Facebook: <a href="https://www.facebook.com/rickygervais" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              facebook.com/rickygervais
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                X (Twitter): <a href="https://x.com/rickygervais" target="_blank" style="color:#0096FF;">
-                    @rickygervais
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            X (Twitter): <a href="https://x.com/rickygervais" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              @rickygervais
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Instagram: <a href="https://www.instagram.com/rickygervais/" target="_blank" style="color:#0096FF;">
-                    @rickygervais
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Instagram: <a href="https://www.instagram.com/rickygervais/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              @rickygervais
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                TikTok: <a href="https://www.tiktok.com/@rickygervais_" target="_blank" style="color:#0096FF;">
-                    @rickygervais_
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            TikTok: <a href="https://www.tiktok.com/@rickygervais_" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              @rickygervais_
+            </a>
+          </p>
         </div>
 
+      </div>
+
+    </div> <!-- END TWO COLUMN WRAPPER -->
+
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;box-sizing:border-box;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Ricky Gervais Stand-Up &amp; Specials</h2>
+
+      <p>
+        Explore Ricky Gervais stand-up clips, tour info, and comedy highlights from specials such as <em>Humanity</em>, <em>SuperNature</em>, and <em>Armageddon</em>.
+      </p>
+
+      <p>
+        Visitors looking for his stand-up routines, television shows like <em>The Office</em> and <em>After Life</em>, or official tour updates can use the featured clip, links, and profile cards on this page.
+      </p>
     </div>
 
-</div> <!-- END TWO COLUMN WRAPPER -->
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 13, 2026 — 1:01 AM MST
+    </div>
 
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          const container = document.getElementById('footer');
+          container.innerHTML = html;
+          container.querySelectorAll('script').forEach(oldScript => {
+            const s = document.createElement('script');
+            Array.from(oldScript.attributes).forEach(attr => s.setAttribute(attr.name, attr.value));
+            s.textContent = oldScript.textContent;
+            document.body.appendChild(s);
+          });
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
 
-
-<!-- SEO BLOCK -->
-<div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-            background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
-    <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Ricky Gervais SEO</h2>
-
-    <p>
-        This page is optimized for searches such as <strong>Ricky Gervais comedian</strong>,
-        <strong>Ricky Gervais stand-up</strong>, <strong>Ricky Gervais Humanity</strong>,
-        <strong>Ricky Gervais SuperNature</strong>, and <strong>Ricky Gervais comedy clips</strong>.
-    </p>
-
-    <p>
-        Fans looking for <strong>Ricky Gervais jokes</strong>, 
-        <strong>Ricky Gervais specials</strong>, <strong>Ricky Gervais interviews</strong>, 
-        and <strong>Ricky Gervais full sets</strong> will find everything they need here.
-    </p>
-
-    <p>
-        Long‑tail keywords like <strong>Ricky Gervais stand-up 2024</strong>, 
-        <strong>Ricky Gervais tour</strong>, 
-        <strong>Ricky Gervais dark humor</strong>, 
-        and <strong>Ricky Gervais philosophy comedy</strong> help improve discoverability across search engines.
-    </p>
-</div>
-
-
-<!-- TIMESTAMP -->
-<div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-    last updated: July 22, 2026 — 1:01 PM MDT
-</div>
-
-  </div>
-  
-<!-- FOOTER LOADER -->
-<footer id="footer"></footer>
-<script>
-  fetch("https://giggle-factory.com/footer.html") // Or "/footer.html" depending on where the file resides
-    .then(r => {
-      if (!r.ok) throw new Error("Footer file not found");
-      return r.text();
-    })
-    .then(html => {
-      document.getElementById('footer').innerHTML = html;
-    })
-    .catch(err => console.error("Error loading footer:", err));
-</script>
-
+  </main>
 
 </body>
 </html>
-
