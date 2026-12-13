@@ -1,47 +1,100 @@
+<!-- https://giggle-factory.com/standup/comedians/mitch_hedberg.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Mitch Hedberg — Stand-Up Comedy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Mitch Hedberg stand-up comedy, videos, biography, fun facts, and tour dates.">
+  <meta charset="UTF-8">
+  <title>Mitch Hedberg | Stand-Up Comedians | Giggle Factory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mitch Hedberg stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, fun facts, and comedy highlights.">
+  <meta name="keywords" content="Mitch Hedberg, Mitch Hedberg comedian, Mitch Hedberg stand-up, one-liners, Strategic Grill Locations, comedy clips">
+  <link rel="canonical" href="https://giggle-factory.com/standup/comedians/mitch_hedberg.html">
 
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Mitch Hedberg | Stand-Up Comedians | Giggle Factory">
+  <meta property="og:description" content="Mitch Hedberg stand-up comedy profile featuring biography, stand-up clip, fun facts, and comedy highlights.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://giggle-factory.com/standup/comedians/mitch_hedberg.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mitch Hedberg",
+    "description": "American stand-up comedian known for surreal one-liners, deadpan delivery, comedy albums, and classic stand-up routines.",
+    "url": "https://giggle-factory.com/standup/comedians/mitch_hedberg.html",
+    "sameAs": [
+      "https://www.facebook.com/MitchHedbergJoke",
+      "https://www.instagram.com/mitchhedbergdaily/",
+      "https://www.tiktok.com/@mitchhedbergawakening"
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
-
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
-
-
-  <!-- SIDEBAR (FETCHED FROM ONE FILE) -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <!-- SIDEBAR -->
+  <div id="sidebar" class="gf-sidebar"></div>
 
   <script>
-    fetch("https://giggle-factory.com/laughs/sidebar.html")
-      .then(response => response.text())
+    fetch("https://giggle-factory.com/standup/sidebar.html")
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
+      })
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
       .catch(error => console.error("Error loading sidebar:", error));
   </script>
 
-
-
-
-
-
+  <!-- PAGE CONTENT -->
+  <div class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
@@ -50,217 +103,210 @@
       </a>
     </div>
 
-
-
-
-
-<!-- BLUE TITLE BOX -->
-<div style="
-    max-width:900px;
-    margin:40px auto;
-    padding:20px;
-    background:#e8f3ff;
-    border-radius:12px;
-    border:2px solid #0096FF;
-    box-shadow:
+    <!-- BLUE TITLE BOX -->
+    <div style="
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+      background:#e8f3ff;
+      border-radius:12px;
+      border:2px solid #0096FF;
+      box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
         0 0 140px #0096FF;
-">
-    <p style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
-              font-family:'Times New Roman', Times, serif;
-              font-style:italic;font-weight:bold;">
+    ">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Mitch Hedberg
-    </p>
-</div>
+      </h1>
+    </div>
 
-
-<!-- FEATURED VIDEO -->
-<div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-    <iframe 
-        width="100%"
-        height="500"
+    <!-- FEATURED VIDEO -->
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/vrIw2i4WtA4?si=l7P8hIMyxx4wN1ip"
         title="Mitch Hedberg Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
-    </iframe>
-</div>
+        allowfullscreen>
+      </iframe>
+    </div>
 
-<div style="text-align:center;margin:30px 0;">
-    <a href="https://wepaythefreight.com/standup/standup.html"
-       style="display:inline-block;padding:12px 22px;background:#0096FF;
-              color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
-              text-decoration:none;box-shadow:0 0 12px #0096FF;">
-        ← Back to Comedians List
-    </a>
-</div>
+    <!-- BACK TO LIST BUTTON -->
+    <div style="text-align:center;margin:30px 0;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
+        &larr; Back to Comedians List
+      </a>
+    </div>
 
+    <!-- TWO COLUMN WRAPPER -->
+    <div style="
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      max-width:900px;
+      margin:0 auto 40px;
+      padding:0 15px;
+    ">
 
-
-<!-- TWO COLUMN WRAPPER -->
-<div style="
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
-    max-width:900px;
-    margin:0 auto 40px;
-">
-
-    <!-- LEFT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- LEFT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Biography
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Biography
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Mitch Hedberg was an American stand‑up comedian known for his surreal one‑liners, 
-                off‑beat delivery, and cult‑favorite comedic style. His unique approach to comedy made 
-                him one of the most beloved and influential comedians of all time, with a legacy that 
-                continues to inspire new generations of stand‑ups.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Mitch Hedberg was an American stand-up comedian known for surreal one-liners, deadpan delivery, and offbeat wordplay.
+            <br><br>
+            His comedy albums and television sets—including <em>Strategic Grill Locations</em> and <em>Mitch All Together</em>—built a lasting following in stand-up history.
+            <br><br>
+            Though he passed away in 2005, his recordings and one-liners continue to resonate with comedy fans.
+          </p>
         </div>
 
-
-        <!-- TOUR DATES CARD (LEGACY COMEDIAN) -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <!-- TOUR INFO CARD -->
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Tour Dates
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Tour Info
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Mitch Hedberg passed away in 2005, but his comedy continues to live on through 
-                recordings, albums, and fan communities dedicated to preserving his work.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Mitch Hedberg passed away in 2005, so there are no active tour dates. His stand-up performances live on through comedy albums, archival recordings, and tribute sets.
+          </p>
 
-            <p style="color:#888;font-size:13px;font-style:italic;">
-                (No active tour dates — legacy comedian.)
-            </p>
+          <p style="color:#888;font-size:13px;font-style:italic;">
+            (No active tour dates — legacy comedian.)
+          </p>
         </div>
 
-    </div>
+      </div>
 
-
-    <!-- RIGHT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- RIGHT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Fun Facts
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Fun Facts
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Known for his iconic one‑liner style and deadpan delivery.</li>
-                <li>Released classic albums like <em>Strategic Grill Locations</em> and <em>Mitch All Together</em>.</li>
-                <li>Appeared on <em>Late Show with David Letterman</em> multiple times.</li>
-                <li>His jokes remain some of the most quoted in stand‑up history.</li>
-                <li>Has a massive online fanbase keeping his legacy alive.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Known for surreal one-liners and deadpan delivery.</li>
+            <li>Released comedy albums including <em>Strategic Grill Locations</em> and <em>Mitch All Together</em>.</li>
+            <li>Made multiple late-night television appearances, including <em>Late Show with David Letterman</em>.</li>
+            <li>His jokes remain widely quoted across stand-up comedy.</li>
+            <li>Continues to maintain a devoted fanbase years after his passing in 2005.</li>
+          </ul>
         </div>
-
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
-                    border:2px solid:#0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Social Links
-            </h3>
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Social Links
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Facebook: <a href="https://www.facebook.com/MitchHedbergJoke" target="_blank" style="color:#0096FF;">
-                    facebook.com/MitchHedbergJoke
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Facebook: <a href="https://www.facebook.com/MitchHedbergJoke" target="_blank" style="color:#0096FF;">
+              facebook.com/MitchHedbergJoke
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                X (Twitter): <a href="https://x.com/search?q=mitch%20hedberg&src=typed_query&f=user" target="_blank" style="color:#0096FF;">
-                    x.com (search: Mitch Hedberg)
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            X (Twitter): <a href="https://x.com/search?q=mitch%20hedberg&amp;src=typed_query&amp;f=user" target="_blank" style="color:#0096FF;">
+              x.com (search: Mitch Hedberg)
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                YouTube: <a href="https://www.youtube.com/results?search_query=mitch+hedberg" target="_blank" style="color:#0096FF;">
-                    youtube.com (search: Mitch Hedberg)
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            YouTube: <a href="https://www.youtube.com/results?search_query=mitch+hedberg" target="_blank" style="color:#0096FF;">
+              youtube.com (search: Mitch Hedberg)
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Instagram: <a href="https://www.instagram.com/mitchhedbergdaily/" target="_blank" style="color:#0096FF;">
-                    instagram.com/mitchhedbergdaily
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Instagram: <a href="https://www.instagram.com/mitchhedbergdaily/" target="_blank" style="color:#0096FF;">
+              instagram.com/mitchhedbergdaily
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                TikTok: <a href="https://www.tiktok.com/@mitchhedbergawakening" target="_blank" style="color:#0096FF;">
-                    tiktok.com/@mitchhedbergawakening
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            TikTok: <a href="https://www.tiktok.com/@mitchhedbergawakening" target="_blank" style="color:#0096FF;">
+              tiktok.com/@mitchhedbergawakening
+            </a>
+          </p>
         </div>
 
-    </div>
+      </div>
 
-</div> <!-- END TWO COLUMN WRAPPER -->
+    </div> <!-- END TWO COLUMN WRAPPER -->
 
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Mitch Hedberg Stand-Up &amp; Highlights</h2>
 
-<!-- SEO BLOCK -->
-<div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-            background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
-    <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Mitch Hedberg SEO</h2>
-
-    <p>
-        This page is optimized for searches such as <strong>Mitch Hedberg comedian</strong>,
+      <p>
+        This page highlights searches for <strong>Mitch Hedberg comedian</strong>,
         <strong>Mitch Hedberg stand-up</strong>, <strong>Mitch Hedberg jokes</strong>,
         <strong>Mitch Hedberg one-liners</strong>, and <strong>Mitch Hedberg comedy clips</strong>.
-    </p>
+      </p>
 
-    <p>
-        Fans looking for <strong>Mitch Hedberg quotes</strong>, 
-        <strong>Mitch Hedberg specials</strong>, <strong>Mitch Hedberg full sets</strong>, 
-        and <strong>Mitch Hedberg classic jokes</strong> will find everything they need here.
-    </p>
+      <p>
+        Fans looking for <strong>Mitch Hedberg quotes</strong>,
+        <strong>Mitch Hedberg albums</strong>, <strong>Mitch Hedberg sets</strong>,
+        and <strong>Mitch Hedberg classic jokes</strong> can jump right to his featured clip, bio, and profile highlights above.
+      </p>
 
-    <p>
-        Long‑tail keywords like <strong>Mitch Hedberg style</strong>, 
-        <strong>Mitch Hedberg delivery</strong>, <strong>Mitch Hedberg best jokes</strong>, 
-        and <strong>Mitch Hedberg stand-up legend</strong> help improve discoverability across search engines.
-    </p>
-</div>
+      <p>
+        Long-tail keywords like <strong>Mitch Hedberg delivery</strong>,
+        <strong>Mitch Hedberg best jokes</strong>, and <strong>Mitch Hedberg stand-up clips</strong>
+        help connect his classic routines with his featured clip and archive links.
+      </p>
+    </div>
 
-<!-- TIMESTAMP -->
-<div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-    last updated: July 22, 2026 — 1:01 PM MDT
-</div>
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 13, 2026 — 12:30 AM MST
+    </div>
+
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          const container = document.getElementById('footer');
+          container.innerHTML = html;
+          container.querySelectorAll('script').forEach(oldScript => {
+            const s = document.createElement('script');
+            Array.from(oldScript.attributes).forEach(attr => s.setAttribute(attr.name, attr.value));
+            s.textContent = oldScript.textContent;
+            document.body.appendChild(s);
+          });
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
 
   </div>
-  
-<!-- FOOTER LOADER -->
-<footer id="footer"></footer>
-<script>
-  fetch("https://giggle-factory.com/footer.html") // Or "/footer.html" depending on where the file resides
-    .then(r => {
-      if (!r.ok) throw new Error("Footer file not found");
-      return r.text();
-    })
-    .then(html => {
-      document.getElementById('footer').innerHTML = html;
-    })
-    .catch(err => console.error("Error loading footer:", err));
-</script>
-
 
 </body>
 </html>
-
