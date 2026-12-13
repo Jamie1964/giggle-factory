@@ -5,16 +5,15 @@
   <meta charset="UTF-8">
   <title>Brian Scolaro | Stand-Up Comedians | Giggle Factory</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Brian Scolaro stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, 2026-2027 tour dates, fun facts, and comedy highlights.">
-  <meta name="keywords" content="Brian Scolaro, Brian Scolaro comedian, Brian Scolaro stand-up, Brian Scolaro tour dates 2026 2027, Conan, Mad TV, Comedy Central, comedy clips">
+  <meta name="description" content="Brian Scolaro stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, tour info, fun facts, and comedy highlights.">
   <link rel="canonical" href="https://giggle-factory.com/standup/comedians/brian_scolaro.html">
 
   <!-- Open Graph Meta Tags -->
   <meta property="og:title" content="Brian Scolaro | Stand-Up Comedians | Giggle Factory">
-  <meta property="og:description" content="Brian Scolaro stand-up comedy profile featuring biography, stand-up clip, 2026-2027 tour dates, and comedy highlights.">
+  <meta property="og:description" content="Brian Scolaro stand-up comedy profile featuring biography, stand-up clip, tour info, and comedy highlights.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://giggle-factory.com/standup/comedians/brian_scolaro.html">
-  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.jpg">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
 
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
@@ -36,23 +35,54 @@
   </script>
 
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+      box-sizing: border-box;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
   <!-- SIDEBAR -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <aside id="sidebar" class="gf-sidebar" aria-label="Comedians Sidebar"></aside>
 
   <script>
     fetch("https://giggle-factory.com/standup/sidebar.html")
@@ -63,16 +93,22 @@
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
-      .catch(error => console.error("Error loading sidebar:", error));
+      .catch(error => {
+        console.error("Error loading sidebar:", error);
+        const sb = document.getElementById("sidebar");
+        if (sb && !sb.innerHTML.trim()) {
+          sb.innerHTML = '<p style="color:#0096FF;font-size:14px;"><a href="https://giggle-factory.com/standup/index.html" style="color:#0096FF;">Browse Comedians</a></p>';
+        }
+      });
   </script>
 
   <!-- PAGE CONTENT -->
-  <div style="margin-left:260px;">
+  <main class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
       <a href="https://giggle-factory.com/">
-        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
+        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" width="900" height="160" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
       </a>
     </div>
 
@@ -84,6 +120,7 @@
       background:#e8f3ff;
       border-radius:12px;
       border:2px solid #0096FF;
+      box-sizing:border-box;
       box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
@@ -97,14 +134,13 @@
     </div>
 
     <!-- FEATURED VIDEO -->
-    <div style="max-width:900px;margin:0 auto 40px;text-align:center;">
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
       <iframe
-        width="100%"
-        height="500"
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/kM9yB1KVfXY?si=2_VA1eXGP7QmDL9e"
         title="Brian Scolaro Stand-Up"
         frameborder="0"
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
         allowfullscreen>
@@ -129,111 +165,112 @@
       flex-wrap:wrap;
       max-width:900px;
       margin:0 auto 40px;
+      padding:0 15px;
     ">
 
       <!-- LEFT COLUMN -->
-      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Biography
           </h2>
 
           <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-            Brian Scolaro is a veteran stand-up comedian known for his explosive delivery,
-            physical comedy, and sharp observational humor. With appearances on Conan, Comedy Central,
-            Mad TV, and Just for Laughs, he has built a reputation as one of the funniest and most
-            underrated comics working today. His clips have gone viral across social platforms,
-            bringing his comedy to a wide audience of fans.
+            Brian Scolaro is an American stand-up comedian and actor known for high-energy physical comedy, expressive delivery, and live club performances.
+            <br><br>
+            He has appeared on television programs including <em>Conan</em>, <em>Comedy Central Presents</em>, and <em>Mad TV</em>, and shares clips widely online.
+            <br><br>
+            His live sets combine physical energy, quick reactions, and crowd engagement.
           </p>
         </div>
 
-        <!-- TOUR DATES CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <!-- TOUR INFO CARD -->
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-            Tour Dates
+            Tour Info
           </h2>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
             Official Tour Page:
-            <a href="https://www.brianscolaro.com/schedule/" target="_blank" style="color:#0096FF;">
+            <a href="https://www.brianscolaro.com/schedule/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
               brianscolaro.com/schedule
             </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-            Brian Scolaro has live comedy club dates listed from December 2026 through March 2027:
+            Check his official website for upcoming live tour dates, venues, and ticket information.
           </p>
 
-          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-            <li>Dec 12, 2026 — New York, NY (Broadway Comedy Club &amp; Gotham Comedy Club)</li>
-            <li>Dec 18, 2026 — New York, NY (Broadway Comedy Club)</li>
-            <li>Jan 8, 2027 — Bozeman, MT (Last Best Comedy Club)</li>
-            <li>Jan 15, 2027 — Waterbury, CT (Waterbury Country Club)</li>
-            <li>Jan 23, 2027 — New York, NY (Stand Up NY)</li>
-            <li>Feb 12, 2027 — Morris Plains, NJ (Dojo of Comedy)</li>
-            <li>Feb 13, 2027 — Philadelphia, PA (Claude's Comedy Club and Bar)</li>
-            <li>Mar 22–28, 2027 — Las Vegas, NV (Comedy Cellar at the Rio)</li>
-          </ul>
-
           <p style="color:#888;font-size:13px;font-style:italic;">
-            (Dates subject to change — check official site for updates.)
+            (Tour dates update periodically — verify venues and times on his official site.)
           </p>
         </div>
 
       </div>
 
       <!-- RIGHT COLUMN -->
-      <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Fun Facts
           </h2>
 
           <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-            <li>Known for his explosive physical comedy and expressive reactions.</li>
-            <li>Appeared on Conan, Mad TV, and Comedy Central Presents.</li>
-            <li>Has gone viral repeatedly on Facebook and Instagram Reels.</li>
-            <li>Worked as both a comedian and actor in TV and film.</li>
-            <li>Praised by fellow comedians for his timing and delivery.</li>
+            <li>Known for energetic physical comedy and expressive stage delivery.</li>
+            <li>Has appeared on television comedy shows and stand-up showcases.</li>
+            <li>Performs live club and comedy venue shows regularly.</li>
+            <li>Shares stand-up clips, schedules, and updates online.</li>
           </ul>
         </div>
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
           <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
             Social Links
           </h2>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Website: <a href="https://www.brianscolaro.com/" target="_blank" style="color:#0096FF;">brianscolaro.com</a>
+            Website: <a href="https://www.brianscolaro.com/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              brianscolaro.com
+            </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            YouTube: <a href="https://www.youtube.com/@brianscolaro4167" target="_blank" style="color:#0096FF;">youtube.com/@brianscolaro4167</a>
+            YouTube: <a href="https://www.youtube.com/@brianscolaro4167" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              youtube.com/@brianscolaro4167
+            </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Facebook: <a href="https://www.facebook.com/brianscolaro" target="_blank" style="color:#0096FF;">facebook.com/brianscolaro</a>
+            Facebook: <a href="https://www.facebook.com/brianscolaro" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              facebook.com/brianscolaro
+            </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            X (Twitter): <a href="https://x.com/brianscolaro" target="_blank" style="color:#0096FF;">x.com/brianscolaro</a>
+            X (Twitter): <a href="https://x.com/brianscolaro" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              x.com/brianscolaro
+            </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            Instagram: <a href="https://www.instagram.com/brianscolaro/" target="_blank" style="color:#0096FF;">instagram.com/brianscolaro</a>
+            Instagram: <a href="https://www.instagram.com/brianscolaro/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              instagram.com/brianscolaro
+            </a>
           </p>
 
           <p style="color:#ffffff;font-size:15px;font-style:italic;">
-            TikTok: <a href="https://www.tiktok.com/@brianscolaro" target="_blank" style="color:#0096FF;">tiktok.com/@brianscolaro</a>
+            TikTok: <a href="https://www.tiktok.com/@brianscolaro" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              tiktok.com/@brianscolaro
+            </a>
           </p>
         </div>
 
@@ -241,34 +278,23 @@
 
     </div> <!-- END TWO COLUMN WRAPPER -->
 
-    <!-- SEO BLOCK FOR BRIAN SCOLARO -->
+    <!-- SEO BLOCK -->
     <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;box-sizing:border-box;">
       <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Brian Scolaro Stand-Up &amp; Highlights</h2>
 
       <p>
-        Brian Scolaro is a stand-up comedian known for his explosive delivery, physical humor, and
-        unforgettable facial expressions. This page highlights searches such as
-        <strong>Brian Scolaro comedian</strong>, <strong>Brian Scolaro stand-up</strong>,
-        <strong>Brian Scolaro Comedy Central</strong>, and <strong>Brian Scolaro comedy clips</strong>.
+        Explore Brian Scolaro stand-up clips, tour info, and comedy highlights covering his physical routines, club sets, and live shows.
       </p>
 
       <p>
-        Fans looking for <strong>Brian Scolaro funny videos</strong>,
-        <strong>Brian Scolaro viral clips</strong>, <strong>Brian Scolaro tour dates 2027</strong>,
-        and <strong>Brian Scolaro comedy specials</strong> can jump straight to his featured clip, upcoming dates, and profile facts above.
-      </p>
-
-      <p>
-        This page also connects searches for <strong>Brian Scolaro jokes</strong>,
-        <strong>Brian Scolaro Mad TV</strong>, and <strong>Brian Scolaro live shows</strong>
-        with his official schedule and social channels.
+        Visitors looking for his comedy routines, live tour updates, or official links can use the featured clip, links, and profile cards on this page.
       </p>
     </div>
 
     <!-- TIMESTAMP -->
     <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-      Last updated: December 12, 2026 — 6:08 PM MST
+      Last updated: December 13, 2026 — 2:07 AM MST
     </div>
 
     <!-- FOOTER LOADER -->
@@ -292,7 +318,7 @@
         .catch(err => console.error("Error loading footer:", err));
     </script>
 
-  </div>
+  </main>
 
 </body>
 </html>
