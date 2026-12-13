@@ -1,5 +1,5 @@
 <!-- https://giggle-factory.com/footer.html -->
-<footer style="text-align: center; margin-top: 40px; padding-bottom: 30px;"> 
+<footer style="text-align: center; margin-top: 40px; padding-bottom: 30px;">
 
     <!-- JAMIESPAGES LOGO BANNER -->
     <div style="margin-bottom: 15px;">
@@ -10,10 +10,10 @@
 
     <!-- COPYRIGHT + JP LINK -->
     <div style="color: #444; font-size: 14px; margin-top: 10px;">
-        © 2026 
+        © 2026
         <a href="https://jamiespages.com" style="color: #003e92; text-decoration: underline; font-weight: bold;">
             jamiespages.com
-        </a> 
+        </a>
         All Rights Reserved
     </div>
 
@@ -23,7 +23,10 @@
         window.__jpGoatLoaded = true;
         window.goatcounter = {
           no_onload: true,
-          path: function(p) { return window.location.hostname.replace(/^www\./, '') + p; }
+          path: function(p) {
+            var host = window.location.hostname.replace(/^www\./, '');
+            return host + (p.startsWith('/') ? p : '/' + p);
+          }
         };
         var gcScript = document.createElement('script');
         gcScript.setAttribute('data-goatcounter', 'https://jamiespages.goatcounter.com/count');
