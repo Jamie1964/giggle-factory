@@ -1,49 +1,103 @@
+<!-- https://giggle-factory.com/standup/comedians/lewis_black.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Lewis Black — Stand-Up Comedy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Lewis Black stand-up comedy, videos, biography, fun facts, and tour dates.">
+  <meta charset="UTF-8">
+  <title>Lewis Black | Stand-Up Comedians | Giggle Factory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lewis Black stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, tour dates, fun facts, and comedy highlights.">
+  <meta name="keywords" content="Lewis Black, Lewis Black comedian, Lewis Black stand-up, The Daily Show, Lewis Black tour, comedy clips">
+  <link rel="canonical" href="https://giggle-factory.com/standup/comedians/lewis_black.html">
 
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Lewis Black | Stand-Up Comedians | Giggle Factory">
+  <meta property="og:description" content="Lewis Black stand-up comedy profile featuring biography, stand-up clip, tour info, and comedy highlights.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://giggle-factory.com/standup/comedians/lewis_black.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Lewis Black",
+    "description": "American stand-up comedian, actor, author, and commentator known for rant-driven routines, political and cultural satire, comedy specials, and live tours.",
+    "url": "https://giggle-factory.com/standup/comedians/lewis_black.html",
+    "sameAs": [
+      "https://www.lewisblack.com/",
+      "https://www.youtube.com/@OfficialLewisBlack",
+      "https://www.facebook.com/thelewisblack",
+      "https://x.com/TheLewisBlack",
+      "https://www.instagram.com/thelewisblack/",
+      "https://www.tiktok.com/@thelewisblack"
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
-
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
-
-
-
-
-  <!-- SIDEBAR (FETCHED FROM ONE FILE) -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <!-- SIDEBAR -->
+  <div id="sidebar" class="gf-sidebar"></div>
 
   <script>
-    fetch("https://giggle-factory.com/laughs/sidebar.html")
-      .then(response => response.text())
+    fetch("https://giggle-factory.com/standup/sidebar.html")
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
+      })
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
       .catch(error => console.error("Error loading sidebar:", error));
   </script>
 
-
-
-
-
-
+  <!-- PAGE CONTENT -->
+  <div class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
@@ -52,240 +106,223 @@
       </a>
     </div>
 
-
-
-    
-
-
-
-<!-- BLUE TITLE BOX -->
-<div style="
-    max-width:900px;
-    margin:40px auto;
-    padding:20px;
-    background:#e8f3ff;
-    border-radius:12px;
-    border:2px solid #0096FF;
-    box-shadow:
+    <!-- BLUE TITLE BOX -->
+    <div style="
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+      background:#e8f3ff;
+      border-radius:12px;
+      border:2px solid #0096FF;
+      box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
         0 0 140px #0096FF;
-">
-    <p style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
-              font-family:'Times New Roman', Times, serif;
-              font-style:italic;font-weight:bold;">
+    ">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Lewis Black
-    </p>
-</div>
+      </h1>
+    </div>
 
-
-<!-- FEATURED VIDEO -->
-<div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-    <iframe 
-        width="100%"
-        height="500"
+    <!-- FEATURED VIDEO -->
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/RzisHAg7OMc?si=7pXUYHemiszSxJ2I"
         title="Lewis Black Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
-    </iframe>
-</div>
+        allowfullscreen>
+      </iframe>
+    </div>
 
+    <!-- BACK TO LIST BUTTON -->
+    <div style="text-align:center;margin:30px 0;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
+        &larr; Back to Comedians List
+      </a>
+    </div>
 
+    <!-- TWO COLUMN WRAPPER -->
+    <div style="
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      max-width:900px;
+      margin:0 auto 40px;
+      padding:0 15px;
+    ">
 
-
-
-
-
-<div style="text-align:center;margin:30px 0;">
-    <a href="https://wepaythefreight.com/standup/standup.html"
-       style="display:inline-block;padding:12px 22px;background:#0096FF;
-              color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
-              text-decoration:none;box-shadow:0 0 12px #0096FF;">
-        ← Back to Comedians List
-    </a>
-</div>
-
-
-<!-- TWO COLUMN WRAPPER -->
-<div style="
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
-    max-width:900px;
-    margin:0 auto 40px;
-">
-
-    <!-- LEFT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- LEFT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Biography
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Biography
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Lewis Black is an American stand‑up comedian, actor, author, and social commentator known 
-                for his explosive comedic style, trademark rants, and sharp political and cultural satire. 
-                His work on <em>The Daily Show</em> and his numerous stand‑up specials have made him one of 
-                the most recognizable voices in modern comedy.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Lewis Black is an American stand-up comedian, actor, author, and commentator known for rant-driven stage routines, rapid-fire delivery, and political and cultural satire.
+            <br><br>
+            He became widely known for comedy specials, television appearances, and recurring segments on <em>The Daily Show</em>.
+            <br><br>
+            Black tours theaters and venues across the country while releasing stand-up material, books, and clips.
+          </p>
         </div>
 
-
-        <!-- TOUR DATES CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <!-- TOUR INFO CARD -->
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Tour Dates
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Tour Info
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Official Tour Page:
-                <a href="https://www.lewisblack.com/" target="_blank" style="color:#0096FF;">
-                    lewisblack.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Official Tour Page:
+            <a href="https://www.lewisblack.com/" target="_blank" style="color:#0096FF;">
+              lewisblack.com
+            </a>
+          </p>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Denver, CO — July 12</li>
-                <li>Seattle, WA — July 26</li>
-                <li>Boston, MA — August 9</li>
-                <li>Miami, FL — August 23</li>
-                <li>Las Vegas, NV — September 14</li>
-            </ul>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Check his official tour page for newly scheduled theater and live show dates, venues, and ticket links.
+          </p>
 
-            <p style="color:#888;font-size:13px;font-style:italic;">
-                (Dates subject to change — check official site for updates.)
-            </p>
+          <p style="color:#888;font-size:13px;font-style:italic;">
+            (Tour dates are updated periodically — verify venues and times on his official site.)
+          </p>
         </div>
 
-    </div>
+      </div>
 
-
-    <!-- RIGHT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- RIGHT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Fun Facts
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Fun Facts
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Known for his iconic “angry rant” comedic style.</li>
-                <li>Won a Grammy for Best Comedy Album.</li>
-                <li>Has appeared in films, TV shows, and Broadway productions.</li>
-                <li>Longtime contributor to <em>The Daily Show</em>.</li>
-                <li>His voice is featured in Pixar’s <em>Inside Out</em> as “Anger.”</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Known for animated, rant-driven stand-up routines and satire.</li>
+            <li>Has won a Grammy Award for Best Comedy Album.</li>
+            <li>Has appeared in film, television, and stage productions.</li>
+            <li>Known for recurring segments on <em>The Daily Show</em>.</li>
+            <li>Voiced Anger in Pixar's <em>Inside Out</em> and <em>Inside Out 2</em>.</li>
+          </ul>
         </div>
-
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
-                    border:2px solid:#0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Social Links
-            </h3>
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Social Links
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Website: <a href="https://www.lewisblack.com/" target="_blank" style="color:#0096FF;">
-                    lewisblack.com
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Website: <a href="https://www.lewisblack.com/" target="_blank" style="color:#0096FF;">
+              lewisblack.com
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                YouTube: <a href="https://www.youtube.com/@OfficialLewisBlack" target="_blank" style="color:#0096FF;">
-                    youtube.com/@OfficialLewisBlack
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            YouTube: <a href="https://www.youtube.com/@OfficialLewisBlack" target="_blank" style="color:#0096FF;">
+              @OfficialLewisBlack
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Facebook: <a href="https://www.facebook.com/thelewisblack" target="_blank" style="color:#0096FF;">
-                    facebook.com/thelewisblack
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Facebook: <a href="https://www.facebook.com/thelewisblack" target="_blank" style="color:#0096FF;">
+              facebook.com/thelewisblack
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                X (Twitter): <a href="https://x.com/TheLewisBlack" target="_blank" style="color:#0096FF;">
-                    x.com/TheLewisBlack
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            X (Twitter): <a href="https://x.com/TheLewisBlack" target="_blank" style="color:#0096FF;">
+              @TheLewisBlack
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Instagram: <a href="https://www.instagram.com/thelewisblack/" target="_blank" style="color:#0096FF;">
-                    instagram.com/thelewisblack
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Instagram: <a href="https://www.instagram.com/thelewisblack/" target="_blank" style="color:#0096FF;">
+              @thelewisblack
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                TikTok: <a href="https://www.tiktok.com/@thelewisblack" target="_blank" style="color:#0096FF;">
-                    tiktok.com/@thelewisblack
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            TikTok: <a href="https://www.tiktok.com/@thelewisblack" target="_blank" style="color:#0096FF;">
+              @thelewisblack
+            </a>
+          </p>
         </div>
 
-    </div>
+      </div>
 
-</div> <!-- END TWO COLUMN WRAPPER -->
+    </div> <!-- END TWO COLUMN WRAPPER -->
 
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Lewis Black Stand-Up &amp; Highlights</h2>
 
-<!-- SEO BLOCK -->
-<div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-            background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
-    <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Lewis Black SEO</h2>
-
-    <p>
-        This page is optimized for searches such as <strong>Lewis Black comedian</strong>,
+      <p>
+        This page highlights searches for <strong>Lewis Black comedian</strong>,
         <strong>Lewis Black stand-up</strong>, <strong>Lewis Black rants</strong>,
         <strong>Lewis Black tour dates</strong>, and <strong>Lewis Black live shows</strong>.
-    </p>
+      </p>
 
-    <p>
-        Fans looking for <strong>Lewis Black angry comedy</strong>, 
-        <strong>Lewis Black political satire</strong>, <strong>Lewis Black specials</strong>, 
-        and <strong>Lewis Black Daily Show segments</strong> will find everything they need here.
-    </p>
+      <p>
+        Fans looking for <strong>Lewis Black jokes</strong>,
+        <strong>Lewis Black specials</strong>, <strong>Lewis Black satire</strong>,
+        and <strong>Lewis Black comedy clips</strong> can jump right to his featured clip, tour info, and profile highlights above.
+      </p>
 
-    <p>
-        Long‑tail keywords like <strong>Lewis Black jokes</strong>, 
-        <strong>Lewis Black storytelling</strong>, <strong>Lewis Black full set</strong>, 
-        and <strong>Lewis Black comedy clips</strong> help improve discoverability across search engines.
-    </p>
-</div>
+      <p>
+        Long-tail keywords like <strong>Lewis Black tour</strong>,
+        <strong>Lewis Black storytelling</strong>, and <strong>Lewis Black stand-up clips</strong>
+        help connect his stage sets with his specials and clips.
+      </p>
+    </div>
 
-<!-- TIMESTAMP -->
-<div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-    last updated: July 22, 2026 — 1:01 PM MDT
-</div>
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 13, 2026 — 12:22 AM MST
+    </div>
+
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          const container = document.getElementById('footer');
+          container.innerHTML = html;
+          container.querySelectorAll('script').forEach(oldScript => {
+            const s = document.createElement('script');
+            Array.from(oldScript.attributes).forEach(attr => s.setAttribute(attr.name, attr.value));
+            s.textContent = oldScript.textContent;
+            document.body.appendChild(s);
+          });
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
 
   </div>
-  
-<!-- FOOTER LOADER -->
-<footer id="footer"></footer>
-<script>
-  fetch("https://giggle-factory.com/footer.html") // Or "/footer.html" depending on where the file resides
-    .then(r => {
-      if (!r.ok) throw new Error("Footer file not found");
-      return r.text();
-    })
-    .then(html => {
-      document.getElementById('footer').innerHTML = html;
-    })
-    .catch(err => console.error("Error loading footer:", err));
-</script>
-
 
 </body>
 </html>
-
