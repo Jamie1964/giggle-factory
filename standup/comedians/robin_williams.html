@@ -1,277 +1,327 @@
+<!-- https://giggle-factory.com/standup/comedians/robin_williams.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Robin Williams — Stand-Up Comedy</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Robin Williams stand-up comedy, videos, biography, fun facts, and career highlights.">
+  <meta charset="UTF-8">
+  <title>Robin Williams | Stand-Up Comedians | Giggle Factory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Robin Williams stand-up comedy profile on Giggle Factory, featuring biography, stand-up clip, career highlights, fun facts, and comedy legacy.">
+  <link rel="canonical" href="https://giggle-factory.com/standup/comedians/robin_williams.html">
 
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Robin Williams | Stand-Up Comedians | Giggle Factory">
+  <meta property="og:description" content="Robin Williams stand-up comedy profile featuring biography, stand-up clip, career highlights, and comedy legacy.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://giggle-factory.com/standup/comedians/robin_williams.html">
+  <meta property="og:image" content="https://giggle-factory.com/images/giggle-factory-logo.png">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Robin Williams",
+    "description": "American stand-up comedian and actor known for high-energy improvisation, stand-up specials including Live on Broadway, and roles in film and television.",
+    "url": "https://giggle-factory.com/standup/comedians/robin_williams.html",
+    "sameAs": [
+      "https://www.robin-williams.net/",
+      "https://www.youtube.com/results?search_query=robin+williams",
+      "https://www.facebook.com/search/people/?q=robin%20williams",
+      "https://x.com/RobinWilliamsTw",
+      "https://www.instagram.com/robin_willians/",
+      "https://www.tiktok.com/search?q=robin%20williams&t=1781384136745"
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <style>
+    .gf-sidebar {
+      width: 260px;
+      background: #e8f3ff;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow-y: auto;
+      padding: 120px 15px 15px 15px;
+      box-shadow: 0 0 20px #000;
+      z-index: 9999;
+      box-sizing: border-box;
+    }
+    .gf-main {
+      margin-left: 260px;
+    }
+    .gf-video {
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 12px;
+      border: 2px solid #0096FF;
+      box-shadow: 0 0 20px #0096FF;
+    }
+    @media (max-width: 768px) {
+      .gf-sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 15px;
+        box-shadow: none;
+        z-index: auto;
+      }
+      .gf-main {
+        margin-left: 0;
+      }
+      .gf-video {
+        height: 240px;
+      }
+    }
+  </style>
 </head>
-
 <body style="margin:0;background:#e8f3ff;color:#fff;font-family:Arial,Helvetica,sans-serif;">
 
-
-
-  <!-- SIDEBAR (FETCHED FROM ONE FILE) -->
-  <div id="sidebar" style="
-    width:260px;
-    background:#e8f3ff;
-    color:#fff;
-    position:fixed;
-    top:0;
-    left:0;
-    bottom:0;
-    overflow-y:auto;
-    padding:120px 15px 15px 15px;
-    box-shadow:0 0 20px #000;
-    z-index:9999;
-  "></div>
+  <!-- SIDEBAR -->
+  <aside id="sidebar" class="gf-sidebar" aria-label="Comedians Sidebar"></aside>
 
   <script>
-    fetch("https://giggle-factory.com/laughs/sidebar.html")
-      .then(response => response.text())
+    fetch("https://giggle-factory.com/standup/sidebar.html")
+      .then(response => {
+        if (!response.ok) throw new Error("Sidebar file not found");
+        return response.text();
+      })
       .then(data => {
         document.getElementById("sidebar").innerHTML = data;
       })
-      .catch(error => console.error("Error loading sidebar:", error));
+      .catch(error => {
+        console.error("Error loading sidebar:", error);
+        const sb = document.getElementById("sidebar");
+        if (sb && !sb.innerHTML.trim()) {
+          sb.innerHTML = '<p style="color:#0096FF;font-size:14px;"><a href="https://giggle-factory.com/standup/index.html" style="color:#0096FF;">Browse Comedians</a></p>';
+        }
+      });
   </script>
 
-
-
-
-
-
+  <!-- PAGE CONTENT -->
+  <main class="gf-main">
 
     <!-- TOP BANNER -->
     <div style="background:#e8f3ff;text-align:center;padding:0;">
       <a href="https://giggle-factory.com/">
-        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
+        <img src="https://giggle-factory.com/images/giggle-factory-logo.png" alt="giggle-factory.com Logo" width="900" height="160" style="width:100%;max-width:100%;height:160px;object-fit:contain;display:block;margin:0 auto;">
       </a>
     </div>
 
-
-
-
-
-<!-- BLUE TITLE BOX -->
-<div style="
-    max-width:900px;
-    margin:40px auto;
-    padding:20px;
-    background:#e8f3ff;
-    border-radius:12px;
-    border:2px solid #0096FF;
-    box-shadow:
+    <!-- BLUE TITLE BOX -->
+    <div style="
+      max-width:900px;
+      margin:40px auto;
+      padding:20px;
+      background:#e8f3ff;
+      border-radius:12px;
+      border:2px solid #0096FF;
+      box-sizing:border-box;
+      box-shadow:
         0 0 40px #0096FF,
         0 0 80px #0096FF,
         0 0 140px #0096FF;
-">
-    <p style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
-              font-family:'Times New Roman', Times, serif;
-              font-style:italic;font-weight:bold;">
+    ">
+      <h1 style="font-size:55px;line-height:1.2;color:#0096FF;text-align:center;
+                font-family:'Times New Roman', Times, serif;
+                font-style:italic;font-weight:bold;margin:0;">
         Robin Williams
-    </p>
-</div>
+      </h1>
+    </div>
 
-
-<!-- FEATURED VIDEO (UPDATED) -->
-<div style="max-width:900px;margin:0 auto 40px;text-align:center;">
-    <iframe 
-        width="100%"
-        height="500"
+    <!-- FEATURED VIDEO -->
+    <div style="max-width:900px;margin:0 auto 40px;padding:0 15px;text-align:center;">
+      <iframe
+        class="gf-video"
+        loading="lazy"
         src="https://www.youtube.com/embed/HC3GsO7-POE?si=o2yeC88XJFSNOSws"
         title="Robin Williams Stand-Up"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        style="border-radius:12px;border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;">
-    </iframe>
-</div>
+        allowfullscreen>
+      </iframe>
+    </div>
 
+    <!-- BACK TO LIST BUTTON -->
+    <div style="text-align:center;margin:30px 0;">
+      <a href="https://giggle-factory.com/standup/index.html"
+         style="display:inline-block;padding:12px 22px;background:#0096FF;
+                color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
+                text-decoration:none;box-shadow:0 0 12px #0096FF;">
+        &larr; Back to Comedians List
+      </a>
+    </div>
 
-<!-- BACK TO LIST BUTTON -->
-<div style="text-align:center;margin:30px 0;">
-    <a href="https://wepaythefreight.com/standup/standup.html"
-       style="display:inline-block;padding:12px 22px;background:#0096FF;
-              color:#fff;font-size:20px;font-weight:bold;border-radius:8px;
-              text-decoration:none;box-shadow:0 0 12px #0096FF;">
-        ← Back to Comedians List
-    </a>
-</div>
+    <!-- TWO COLUMN WRAPPER -->
+    <div style="
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      max-width:900px;
+      margin:0 auto 40px;
+      padding:0 15px;
+    ">
 
-
-<!-- TWO COLUMN WRAPPER -->
-<div style="
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
-    max-width:900px;
-    margin:0 auto 40px;
-">
-
-    <!-- LEFT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- LEFT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- BIO CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Biography
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Biography
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;line-height:1.5;">
-                Robin Williams was an American stand‑up comedian, actor, and one of the most electrifying performers in entertainment history. 
-                Known for his rapid‑fire improvisation, boundless energy, and unmatched comedic brilliance, Williams became a global icon through 
-                stand‑up, television, and film. His work continues to inspire comedians and audiences around the world.
-            </p>
+          <p style="color:#ffffff;font-size:15px;line-height:1.5;">
+            Robin Williams was an American stand-up comedian and actor celebrated for rapid-fire improvisation, character shifts, and high-energy stage routines.
+            <br><br>
+            He rose to widespread fame playing Mork in <em>Mork &amp; Mindy</em> and built a major career across stand-up specials such as <em>Live on Broadway</em> as well as dramatic and comedic film roles.
+            <br><br>
+            His stand-up sets, specials, and film performances remain widely watched and remembered by audiences.
+          </p>
         </div>
-
 
         <!-- CAREER HIGHLIGHTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Career Highlights
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Career Highlights
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Breakout role as Mork in <em>Mork & Mindy</em>.</li>
-                <li>Won an Academy Award for <em>Good Will Hunting</em>.</li>
-                <li>Legendary stand‑up specials including <em>Live on Broadway</em>.</li>
-                <li>Voiced the Genie in Disney’s <em>Aladdin</em>.</li>
-                <li>Starred in classics like <em>Mrs. Doubtfire</em> and <em>Dead Poets Society</em>.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Starred as Mork in the television series <em>Mork &amp; Mindy</em>.</li>
+            <li>Released stand-up specials including <em>Live on Broadway</em>.</li>
+            <li>Won an Academy Award for his performance in <em>Good Will Hunting</em>.</li>
+            <li>Voiced the Genie in Disney's <em>Aladdin</em>.</li>
+            <li>Appeared in films including <em>Mrs. Doubtfire</em> and <em>Dead Poets Society</em>.</li>
+          </ul>
+
+          <p style="color:#888;font-size:13px;font-style:italic;">
+            (No live tour dates — legacy comedy archive.)
+          </p>
         </div>
 
-    </div>
+      </div>
 
-
-    <!-- RIGHT COLUMN -->
-    <div style="width:340px;display:flex;flex-direction:column;align-items:center;gap:20px;">
-
+      <!-- RIGHT COLUMN -->
+      <div style="width:340px;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:20px;">
 
         <!-- FUN FACTS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
                     border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Fun Facts
-            </h3>
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Fun Facts
+          </h2>
 
-            <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
-                <li>Known for improvising entire scenes on the spot.</li>
-                <li>Studied at Juilliard alongside Christopher Reeve.</li>
-                <li>Was an avid gamer and loved <em>The Legend of Zelda</em>.</li>
-                <li>Performed stand‑up throughout his entire career.</li>
-                <li>Considered one of the greatest comedic minds of all time.</li>
-            </ul>
+          <ul style="color:#ffffff;font-size:15px;line-height:1.5;padding-left:20px;">
+            <li>Known for fast-paced improvisation and switching between voices and accents.</li>
+            <li>Trained at Juilliard before breaking into television and stand-up.</li>
+            <li>Enjoyed video games, including <em>The Legend of Zelda</em> series.</li>
+            <li>Performed stand-up comedy alongside film and television roles throughout his career.</li>
+            <li>Left a lasting body of stand-up recordings, specials, and movies.</li>
+          </ul>
         </div>
-
 
         <!-- SOCIAL LINKS CARD -->
-        <div style="width:300px;background:#1a0f1a;padding:20px;border-radius:10px;
-                    border:2px solid:#0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
-            <h3 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
-                Social Links
-            </h3>
+        <div style="width:300px;max-width:100%;box-sizing:border-box;background:#1a0f1a;padding:20px;border-radius:10px;
+                    border:2px solid #0096FF;box-shadow:0 0 20px #0096FF;text-align:left;">
+          <h2 style="color:#0096FF;margin:0 0 10px;font-size:26px;font-weight:bold;text-align:center;">
+            Social Links
+          </h2>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Website: <a href="https://www.robin-williams.net/" target="_blank" style="color:#0096FF;">
-                    robin-williams.net
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Website: <a href="https://www.robin-williams.net/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              robin-williams.net
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                YouTube: 
-                <a href="https://www.youtube.com/results?search_query=robin+williams" target="_blank" style="color:#0096FF;">
-                    youtube.com (Robin Williams search)
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            YouTube:
+            <a href="https://www.youtube.com/results?search_query=robin+williams" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              youtube.com (Robin Williams search)
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Facebook: 
-                <a href="https://www.facebook.com/search/people/?q=robin%20williams" target="_blank" style="color:#0096FF;">
-                    facebook.com (Robin Williams search)
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Facebook:
+            <a href="https://www.facebook.com/search/people/?q=robin%20williams" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              facebook.com (Robin Williams search)
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                X (Twitter): 
-                <a href="https://x.com/RobinWilliamsTw" target="_blank" style="color:#0096FF;">
-                    x.com/RobinWilliamsTw
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            X (Twitter):
+            <a href="https://x.com/RobinWilliamsTw" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              x.com/RobinWilliamsTw
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                Instagram: 
-                <a href="https://www.instagram.com/robin_willians/" target="_blank" style="color:#0096FF;">
-                    instagram.com/robin_willians
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            Instagram:
+            <a href="https://www.instagram.com/robin_willians/" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              instagram.com/robin_willians
+            </a>
+          </p>
 
-            <p style="color:#ffffff;font-size:15px;font-style:italic;">
-                TikTok: 
-                <a href="https://www.tiktok.com/search?q=robin%20williams&t=1781384136745" target="_blank" style="color:#0096FF;">
-                    tiktok.com (Robin Williams search)
-                </a>
-            </p>
+          <p style="color:#ffffff;font-size:15px;font-style:italic;">
+            TikTok:
+            <a href="https://www.tiktok.com/search?q=robin%20williams&amp;t=1781384136745" target="_blank" rel="noopener noreferrer" style="color:#0096FF;">
+              tiktok.com (Robin Williams search)
+            </a>
+          </p>
         </div>
 
+      </div>
+
+    </div> <!-- END TWO COLUMN WRAPPER -->
+
+    <!-- SEO BLOCK -->
+    <div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
+                background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;box-sizing:border-box;">
+      <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Robin Williams Stand-Up &amp; Highlights</h2>
+
+      <p>
+        Explore Robin Williams stand-up clips, career highlights, and comedy moments from specials such as <em>Live on Broadway</em> and television appearances like <em>Mork &amp; Mindy</em>.
+      </p>
+
+      <p>
+        Visitors looking for his improvisational stand-up sets, films like <em>Good Will Hunting</em>, <em>Mrs. Doubtfire</em>, and <em>Dead Poets Society</em>, or video links can use the featured clip and cards on this page.
+      </p>
     </div>
 
-</div> <!-- END TWO COLUMN WRAPPER -->
+    <!-- TIMESTAMP -->
+    <div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
+      Last updated: December 13, 2026 — 1:04 AM MST
+    </div>
 
+    <!-- FOOTER LOADER -->
+    <footer id="footer"></footer>
+    <script>
+      fetch("https://giggle-factory.com/footer.html")
+        .then(r => {
+          if (!r.ok) throw new Error("Footer file not found");
+          return r.text();
+        })
+        .then(html => {
+          const container = document.getElementById('footer');
+          container.innerHTML = html;
+          container.querySelectorAll('script').forEach(oldScript => {
+            const s = document.createElement('script');
+            Array.from(oldScript.attributes).forEach(attr => s.setAttribute(attr.name, attr.value));
+            s.textContent = oldScript.textContent;
+            document.body.appendChild(s);
+          });
+        })
+        .catch(err => console.error("Error loading footer:", err));
+    </script>
 
-<!-- SEO BLOCK -->
-<div style="max-width:900px;margin:40px auto;color:#333;font-size:15px;line-height:1.6;
-            background:#ffffff;padding:20px;border-radius:10px;border:2px solid #0096FF;">
-    <h2 style="color:#0096FF;font-size:26px;margin-top:0;">Robin Williams SEO</h2>
-
-    <p>
-        This page is optimized for searches such as <strong>Robin Williams comedian</strong>,
-        <strong>Robin Williams stand-up</strong>, <strong>Robin Williams comedy clips</strong>,
-        <strong>Robin Williams specials</strong>, and <strong>Robin Williams live</strong>.
-    </p>
-
-    <p>
-        Fans looking for <strong>Robin Williams jokes</strong>, 
-        <strong>Robin Williams interviews</strong>, <strong>Robin Williams full sets</strong>, 
-        and <strong>Robin Williams improv</strong> will find everything they need here.
-    </p>
-
-    <p>
-        Long‑tail keywords like <strong>Robin Williams Live on Broadway</strong>, 
-        <strong>Robin Williams classic bits</strong>, <strong>Robin Williams improv genius</strong>, 
-        and <strong>Robin Williams stand-up 1990s</strong> help improve search visibility.
-    </p>
-</div>
-
-
-<!-- TIMESTAMP -->
-<div id="page-updated" style="text-align:center;color:#888;margin-top:20px;">
-    last updated: July 22, 2026 — 2:01 PM MDT
-</div>
-
-  </div>
-  
-<!-- FOOTER LOADER -->
-<footer id="footer"></footer>
-<script>
-  fetch("https://giggle-factory.com/footer.html") // Or "/footer.html" depending on where the file resides
-    .then(r => {
-      if (!r.ok) throw new Error("Footer file not found");
-      return r.text();
-    })
-    .then(html => {
-      document.getElementById('footer').innerHTML = html;
-    })
-    .catch(err => console.error("Error loading footer:", err));
-</script>
-
+  </main>
 
 </body>
 </html>
-
